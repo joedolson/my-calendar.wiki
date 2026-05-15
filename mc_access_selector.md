@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/my-calendar-navigation.php:1020](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L1020)
+- [src/my-calendar-navigation.php:1022](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L1022)
 ```php
 apply_filters( 'mc_access_selector', $output, $access_options )
 ```
