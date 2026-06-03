@@ -6,7 +6,7 @@ Filter URL displayed for 'Add Event' link in adminbar. Return empty value to dis
 ```php
 add_filter(
    'mc_add_events_url',
-    function( {string} $url ) {
+    function( string $url ) {
         // Your code here.
         return $url;
     }
@@ -15,20 +15,20 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$url` Admin URL for adding events.
+- *`string`* `$url` Admin URL for adding events.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-core.php:1370](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L1370)
+- [my-calendar-core.php:1370](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1370)
 ```php
 apply_filters( 'mc_add_events_url', admin_url( 'admin.php?page=my-calendar' ) )
 ```
 
-- [src/my-calendar-core.php:1445](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L1445)
+- [my-calendar-core.php:1445](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1445)
 ```php
 apply_filters( 'mc_add_events_url', admin_url( 'admin.php?page=my-calendar' ) )
 ```

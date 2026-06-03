@@ -7,8 +7,8 @@ Filter HTML output for navigation 'next' link.
 add_filter(
    'mc_next_link',
     function(
-        {string} $next_link,
-        {array} $next
+        string $next_link,
+        array $next
     ) {
         // Your code here.
         return $next_link;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$next_link` HTML output for link.
-- *`{array}`* `$next` Next link parameters.
+- *`string`* `$next_link` HTML output for link.
+- *`array`* `$next` Next link parameters.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-navigation.php:335](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L335)
+- [my-calendar-navigation.php:335](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L335)
 ```php
 apply_filters( 'mc_next_link', '<li class="my-calendar-next"><button type="button" class="mc-navigation-button" id="mc_next_' . $id . '" data-href="' . $next_link . '">' . wp_kses_post( $next['label'] ) . '<span class="mc-icon" aria-hidden="true"></span></button></li>', $next )
 ```

@@ -7,10 +7,10 @@ Filter the list of users used to select authors or hosts.
 add_filter(
    'mc_custom_user_select',
     function(
-        {string} $output,
-        {string|int} $selected,
-        {string} $group,
-        {string} $return
+        string $output,
+        string|int $selected,
+        string $group,
+        string $return
     ) {
         // Your code here.
         return $output;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` Output that should replace data.
-- *`{string|int}`* `$selected` The currently selected user.
-- *`{string}`* `$group` Whether this function is returning hosts or authors.
-- *`{string}`* `$return` Whether this should return fully realized <option> values or an array of data.
+- *`string`* `$output` Output that should replace data.
+- *`string|int`* `$selected` The currently selected user.
+- *`string`* `$group` Whether this function is returning hosts or authors.
+- *`string`* `$return` Whether this should return fully realized <option> values or an array of data.
 
 ## Returns
 
-`{string|array}` 
+`string|array` 
 
 ## Files
 
-- [src/includes/general-utilities.php:417](https://github.com/joedolson/my-calendar/blob/master/src/includes/general-utilities.php#L417)
+- [includes/general-utilities.php:417](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L417)
 ```php
 apply_filters( 'mc_custom_user_select', '', $selected, $group, $return_type )
 ```

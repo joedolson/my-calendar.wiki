@@ -6,7 +6,7 @@ Default date for API 'to' parameter. Default '+ 7 days'.
 ```php
 add_filter(
    'mc_api_auto_date',
-    function( {string} $time ) {
+    function( string $time ) {
         // Your code here.
         return $time;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$time` A time string convertable using strtotime.
+- *`string`* `$time` A time string convertable using strtotime.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-api.php:53](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-api.php#L53)
+- [my-calendar-api.php:53](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L53)
 ```php
 apply_filters( 'mc_api_auto_date', $range )
 ```

@@ -7,9 +7,9 @@ Filter the HTML for the list/grid/card format switcher in navigation elements.
 add_filter(
    'mc_format_toggle_html',
     function(
-        {string} $toggle,
-        {string} $format,
-        {string} $time
+        string $toggle,
+        string $format,
+        string $time
     ) {
         // Your code here.
         return $toggle;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$toggle` HTML output for control.
-- *`{string}`* `$format` Current view format.
-- *`{string}`* `$time` Current time frame.
+- *`string`* `$toggle` HTML output for control.
+- *`string`* `$format` Current view format.
+- *`string`* `$time` Current time frame.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-navigation.php:1228](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L1228)
+- [my-calendar-navigation.php:1228](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1228)
 ```php
 apply_filters( 'mc_format_toggle_html', $toggle, $format, $time )
 ```

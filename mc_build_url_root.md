@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/urls.php:27](https://github.com/joedolson/my-calendar/blob/master/src/includes/urls.php#L27)
+- [includes/urls.php:27](https://github.com/joedolson/my-calendar/blob/master/includes/urls.php#L27)
 ```php
 apply_filters( 'mc_build_url_root', $root )
 ```

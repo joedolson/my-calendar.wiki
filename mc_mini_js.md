@@ -6,7 +6,7 @@ Filter to replace scripts used on front-end for mini calendar behavior. Default 
 ```php
 add_filter(
    'mc_mini_js',
-    function( {string} $url ) {
+    function( string $url ) {
         // Your code here.
         return $url;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$url` URL to JS to operate My Calendar mini calendar.
+- *`string`* `$url` URL to JS to operate My Calendar mini calendar.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-core.php:423](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L423)
+- [my-calendar-core.php:423](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L423)
 ```php
 apply_filters( 'mc_mini_js', '' )
 ```

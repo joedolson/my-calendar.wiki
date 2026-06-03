@@ -7,9 +7,9 @@ Filter events returned by mc_get_all_events queries. Function returns a range of
 add_filter(
    'mc_filter_events',
     function(
-        {array} $arr_events,
-        {array} $args,
-        {string} $context
+        array $arr_events,
+        array $args,
+        string $context
     ) {
         // Your code here.
         return $arr_events;
@@ -21,22 +21,22 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$arr_events` Array of event objects.
-- *`{array}`* `$args` Event query arguments.
-- *`{string}`* `$context` Current function context.
+- *`array`* `$arr_events` Array of event objects.
+- *`array`* `$args` Event query arguments.
+- *`string`* `$context` Current function context.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-events.php:327](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L327)
+- [my-calendar-events.php:327](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L327)
 ```php
 apply_filters( 'mc_filter_events', $arr_events, $args, 'my_calendar_get_events' )
 ```
 
-- [src/my-calendar-events.php:439](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L439)
+- [my-calendar-events.php:439](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L439)
 ```php
 apply_filters( 'mc_filter_events', $events, $args, 'mc_get_all_events' )
 ```

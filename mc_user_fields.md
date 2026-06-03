@@ -7,8 +7,8 @@ Add custom fields to the My Calendar section of the user profile.
 add_filter(
    'mc_user_fields',
     function(
-        {string} $output,
-        {int} $user_edit
+        string $output,
+        int $user_edit
     ) {
         // Your code here.
         return $output;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` HTML for fields.
-- *`{int}`* `$user_edit` User ID being edited.
+- *`string`* `$output` HTML for fields.
+- *`int`* `$user_edit` User ID being edited.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-categories.php:1016](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-categories.php#L1016)
+- [my-calendar-categories.php:1019](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1019)
 ```php
 apply_filters( 'mc_user_fields', '', $user_edit )
 ```

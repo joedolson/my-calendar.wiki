@@ -9,24 +9,20 @@ state and the value is an array with type and label.
 ```php
 add_filter(
    'mc_event_states',
-    function( {array} Array ) {
+    function( array $states ) {
         // Your code here.
-        return Array;
+        return $states;
     }
 );
 ```
 
 ## Parameters
 
-- *`{array}`* `Array` of states where key is the integer value of the
-
-## Returns
-
-`{array}` 
+- *`array`* `$states` Array of states where key is the integer value of the
 
 ## Files
 
-- [src/includes/event-utilities.php:164](https://github.com/joedolson/my-calendar/blob/master/src/includes/event-utilities.php#L164)
+- [includes/event-utilities.php:162](https://github.com/joedolson/my-calendar/blob/master/includes/event-utilities.php#L162)
 ```php
 apply_filters( 'mc_event_states', $states )
 ```

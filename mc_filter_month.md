@@ -7,8 +7,8 @@ Filter the starting month for the [my_calendar] shortcode.
 add_filter(
    'mc_filter_month',
     function(
-        {int} $month,
-        {array} Shortcode
+        int $month,
+        array $params
     ) {
         // Your code here.
         return $month;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$month` An integer between 1 and 12.
-- *`{array}`* `Shortcode` parameters.
+- *`int`* `$month` An integer between 1 and 12.
+- *`array`* `$params` Shortcode parameters.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 
-- [src/my-calendar-output.php:2635](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2635)
+- [my-calendar-output.php:2639](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2639)
 ```php
 apply_filters( 'mc_filter_month', $shortcode_month, $params )
 ```

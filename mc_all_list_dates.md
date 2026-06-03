@@ -7,8 +7,8 @@ Change whether list format removes dates with no events.
 add_filter(
    'mc_all_list_dates',
     function(
-        {bool} $show_all,
-        {array} $args
+        bool $show_all,
+        array $args
     ) {
         // Your code here.
         return $show_all;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$show_all` `true` to show all dates in list format.
-- *`{array}`* `$args` Array of view arguments.
+- *`bool`* `$show_all` `true` to show all dates in list format.
+- *`array`* `$args` Array of view arguments.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-output.php:2198](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2198)
+- [my-calendar-output.php:2202](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2202)
 ```php
 apply_filters( 'mc_all_list_dates', false, $args )
 ```

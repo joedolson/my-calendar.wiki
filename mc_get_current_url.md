@@ -6,7 +6,7 @@ Filter the URL returned for the current URL.
 ```php
 add_filter(
    'mc_get_current_url',
-    function( {string} $current_url ) {
+    function( string $current_url ) {
         // Your code here.
         return $current_url;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$current_url` Current URL according to wp_rewrite.
+- *`string`* `$current_url` Current URL according to wp_rewrite.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-core.php:1044](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L1044)
+- [my-calendar-core.php:1044](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1044)
 ```php
 apply_filters( 'mc_get_current_url', $current_url )
 ```

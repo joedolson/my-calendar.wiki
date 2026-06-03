@@ -6,7 +6,7 @@ Set the earliest time an event can be scheduled for.
 ```php
 add_filter(
    'mc_time_min',
-    function( {string} $min ) {
+    function( string $min ) {
         // Your code here.
         return $min;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$min` Time string. Default 00:00.
+- *`string`* `$min` Time string. Default 00:00.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:2907](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L2907)
+- [my-calendar-event-editor.php:2959](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2959)
 ```php
 apply_filters( 'mc_time_min', '00:00' )
 ```

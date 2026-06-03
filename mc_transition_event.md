@@ -7,11 +7,11 @@ Execute an action when an event changes status.
 add_action(
    'mc_transition_event',
     function(
-        {int} $prev_event_status,
-        {int} $new_event_status,
-        {string} $action,
-        {array} $update,
-        {int} $event_id
+        int $prev_event_status,
+        int $new_event_status,
+        string $action,
+        array $update,
+        int $event_id
     ) {
         // Your code here.
     },
@@ -22,15 +22,15 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$prev_event_status` Previous status.
-- *`{int}`* `$new_event_status` New status.
-- *`{string}`* `$action` Action being performed.
-- *`{array}`* `$update` Submitted event data.
-- *`{int}`* `$event_id` Event ID.
+- *`int`* `$prev_event_status` Previous status.
+- *`int`* `$new_event_status` New status.
+- *`string`* `$action` Action being performed.
+- *`array`* `$update` Submitted event data.
+- *`int`* `$event_id` Event ID.
 
 ## Files
 
-- [src/my-calendar-event-editor.php:817](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L817)
+- [my-calendar-event-editor.php:834](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L834)
 ```php
 do_action( 'mc_transition_event', (int) $post['prev_event_status'], $new_event_status, $action, $update, $event_id )
 ```

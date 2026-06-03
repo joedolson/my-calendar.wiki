@@ -7,10 +7,10 @@ Filter details output.
 add_filter(
    'mc_event_content',
     function(
-        {string} $details,
-        {object} $event,
-        {string} $type,
-        {string} $time
+        string $details,
+        object $event,
+        string $type,
+        string $time
     ) {
         // Your code here.
         return $details;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$details` HTML content.
-- *`{object}`* `$event` My Calendar event object.
-- *`{string}`* `$type` View type.
-- *`{string}`* `$time` View timeframe.
+- *`string`* `$details` HTML content.
+- *`object`* `$event` My Calendar event object.
+- *`string`* `$type` View type.
+- *`string`* `$time` View timeframe.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/templates/legacy-functions.php:357](https://github.com/joedolson/my-calendar/blob/master/src/templates/legacy-functions.php#L357)
+- [templates/legacy-functions.php:357](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L357)
 ```php
 apply_filters( 'mc_event_content', $details, $event, $type, $time )
 ```

@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/screen-options.php:36](https://github.com/joedolson/my-calendar/blob/master/src/includes/screen-options.php#L36)
+- [includes/screen-options.php:36](https://github.com/joedolson/my-calendar/blob/master/includes/screen-options.php#L36)
 ```php
 apply_filters(
 		'mc_input_defaults',

@@ -14,7 +14,7 @@ add_action(
 
 ## Files
 
-- [src/my-calendar-help.php:68](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-help.php#L68)
+- [my-calendar-help.php:68](https://github.com/joedolson/my-calendar/blob/master/my-calendar-help.php#L68)
 ```php
 do_action( 'mc_before_help' )
 ```

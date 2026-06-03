@@ -6,7 +6,7 @@ Disable scripting on mobile devices.
 ```php
 add_filter(
    'mc_disable_mobile_js',
-    function( {bool} $disable ) {
+    function( bool $disable ) {
         // Your code here.
         return $disable;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$disable` Return true to disable JS on detected mobile devices.
+- *`bool`* `$disable` Return true to disable JS on detected mobile devices.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-core.php:759](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L759)
+- [my-calendar-core.php:759](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L759)
 ```php
 apply_filters( 'mc_disable_mobile_js', false )
 ```

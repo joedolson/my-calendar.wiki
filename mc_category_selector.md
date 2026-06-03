@@ -7,8 +7,8 @@ Filter the HTML for the category filter dropdown in navigation elements.
 add_filter(
    'mc_category_selector',
     function(
-        {string} $toggle,
-        {array} $categories
+        string $toggle,
+        array $categories
     ) {
         // Your code here.
         return $toggle;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$toggle` HTML output for control.
-- *`{array}`* `$categories` Available categories.
+- *`string`* `$toggle` HTML output for control.
+- *`array`* `$categories` Available categories.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-navigation.php:941](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L941)
+- [my-calendar-navigation.php:941](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L941)
 ```php
 apply_filters( 'mc_category_selector', $output, $categories )
 ```

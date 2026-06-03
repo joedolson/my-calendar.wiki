@@ -14,24 +14,24 @@ Return custom fields for use in My Calendar locations. Fields should format like
 ```php
 add_filter(
    'mc_location_fields',
-    function( {array} Array ) {
+    function( array $fields ) {
         // Your code here.
-        return Array;
+        return $fields;
     }
 );
 ```
 
 ## Parameters
 
-- *`{array}`* `Array` of custom fields.
+- *`array`* `$fields` Array of custom fields.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-locations.php:1135](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-locations.php#L1135)
+- [my-calendar-locations.php:1135](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1135)
 ```php
 apply_filters( 'mc_location_fields', $fields )
 ```

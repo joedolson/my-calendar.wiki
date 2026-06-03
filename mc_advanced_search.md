@@ -7,8 +7,8 @@ Build the advanced search query. Default ''
 add_filter(
    'mc_advanced_search',
     function(
-        {string} $search,
-        {array|string} $query
+        string $search,
+        array|string $query
     ) {
         // Your code here.
         return $search;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$search` Placeholder to create search results.
-- *`{array|string}`* `$query` User search query parameters.
+- *`string`* `$search` Placeholder to create search results.
+- *`array|string`* `$query` User search query parameters.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-search.php:62](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-search.php#L62)
+- [my-calendar-search.php:62](https://github.com/joedolson/my-calendar/blob/master/my-calendar-search.php#L62)
 ```php
 apply_filters( 'mc_advanced_search', '', $query )
 ```

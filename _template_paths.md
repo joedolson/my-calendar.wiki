@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/class-gamajo-template-loader.php:293](https://github.com/joedolson/my-calendar/blob/master/src/includes/class-gamajo-template-loader.php#L293)
+- [includes/class-gamajo-template-loader.php:293](https://github.com/joedolson/my-calendar/blob/master/includes/class-gamajo-template-loader.php#L293)
 ```php
 apply_filters( $this->filter_prefix . '_template_paths', $file_paths )
 ```

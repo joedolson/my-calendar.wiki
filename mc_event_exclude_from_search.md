@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/post-types.php:78](https://github.com/joedolson/my-calendar/blob/master/src/includes/post-types.php#L78)
+- [includes/post-types.php:78](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L78)
 ```php
 apply_filters( 'mc_event_exclude_from_search', true )
 ```

@@ -6,20 +6,20 @@ Filter the array of icons available to My Calendar categories.
 ```php
 add_filter(
    'mc_get_core_icons',
-    function( {array} Array ) {
+    function( array $icons ) {
         // Your code here.
-        return Array;
+        return $icons;
     }
 );
 ```
 
 ## Parameters
 
-- *`{array}`* `Array` of icons where the key is the filename and the value is the SVG icon code.
+- *`array`* `$icons` Array of icons where the key is the filename and the value is the SVG icon code.
 
 ## Files
 
-- [src/includes/category-icons.php:1943](https://github.com/joedolson/my-calendar/blob/master/src/includes/category-icons.php#L1943)
+- [includes/category-icons.php:1944](https://github.com/joedolson/my-calendar/blob/master/includes/category-icons.php#L1944)
 ```php
 apply_filters( 'mc_get_core_icons', $icons )
 ```

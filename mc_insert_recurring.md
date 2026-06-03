@@ -7,10 +7,10 @@ Short circuit inserting a recurring event. Return true if event should not be in
 add_filter(
    'mc_insert_recurring',
     function(
-        {bool} $insert,
-        {array} $data,
-        {int} $id,
-        {string} $context
+        bool $insert,
+        array $data,
+        int $id,
+        string $context
     ) {
         // Your code here.
         return $insert;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$insert` True to skip inserting.
-- *`{array}`* `$data` Event date info.
-- *`{int}`* `$id` Event ID.
-- *`{string}`* `$context` Type of recurring event.
+- *`bool`* `$insert` True to skip inserting.
+- *`array`* `$data` Event date info.
+- *`int`* `$id` Event ID.
+- *`string`* `$context` Type of recurring event.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:3740](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L3740)
+- [my-calendar-event-editor.php:3792](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3792)
 ```php
 apply_filters( 'mc_insert_recurring', false, $data, $id, $context )
 ```

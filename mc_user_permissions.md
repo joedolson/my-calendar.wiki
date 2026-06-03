@@ -7,12 +7,12 @@ Filter permissions for users editing a category.
 add_filter(
    'mc_user_permissions',
     function(
-        {array},
-        {int} $category,
-        {int} $user
+        array,
+        int $category,
+        int $user
     ) {
         // Your code here.
-        return {array};
+        return array;
     },
     10,
     3
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- `{array}` $permissions User meta data for this user's category permissions. Other variable names: `$permissions`
-- *`{int}`* `$category` Category ID.
-- *`{int}`* `$user` User ID.
+- `array` $permissions User meta data for this user's category permissions. Other variable names: `$permissions`
+- *`int`* `$category` Category ID.
+- *`int`* `$user` User ID.
 
 ## Returns
 
-`{array}` Array of categories this user can edit.
+`array` Array of categories this user can edit.
 
 ## Files
 
-- [src/my-calendar-event-manager.php:1145](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-manager.php#L1145)
+- [my-calendar-event-manager.php:1145](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L1145)
 ```php
 apply_filters( 'mc_user_permissions', $permissions, $category, $user )
 ```

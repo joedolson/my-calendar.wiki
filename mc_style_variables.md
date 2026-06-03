@@ -6,7 +6,7 @@ Filter the core My Calendar CSS variables.
 ```php
 add_filter(
    'mc_style_variables',
-    function( {array} $styles ) {
+    function( array $styles ) {
         // Your code here.
         return $styles;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$styles` Array of style variables.
+- *`array`* `$styles` Array of style variables.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-core.php:262](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L262)
+- [my-calendar-core.php:262](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L262)
 ```php
 apply_filters( 'mc_style_variables', $styles )
 ```

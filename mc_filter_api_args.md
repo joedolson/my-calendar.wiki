@@ -7,11 +7,11 @@ Filter arguments submitted to the API.
 add_filter(
    'mc_filter_api_args',
     function(
-        {array},
-        {array} $request
+        array,
+        array $request
     ) {
         // Your code here.
-        return {array};
+        return array;
     },
     10,
     2
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- `{array}` $args Keys: ['from', 'to', 'category', 'ltype', 'lvalue', 'author', 'host', 'search']. Other variable names: `$args`
-- *`{array}`* `$request` $_REQUEST parameters, sanitized.
+- `array` $args Keys: ['from', 'to', 'category', 'ltype', 'lvalue', 'author', 'host', 'search']. Other variable names: `$args`
+- *`array`* `$request` $_REQUEST parameters, sanitized.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-api.php:83](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-api.php#L83)
+- [my-calendar-api.php:83](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L83)
 ```php
 apply_filters( 'mc_filter_api_args', $args, $request )
 ```

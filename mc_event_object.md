@@ -6,7 +6,7 @@ Customize the My Calendar event object.
 ```php
 add_filter(
    'mc_event_object',
-    function( {object} $object ) {
+    function( object $object ) {
         // Your code here.
         return $object;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{object}`* `$object` A My Calendar event.
+- *`object`* `$object` A My Calendar event.
 
 ## Returns
 
-`{object}` 
+`object` 
 
 ## Files
 
-- [src/my-calendar-events.php:50](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L50)
+- [my-calendar-events.php:50](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L50)
 ```php
 apply_filters( 'mc_event_object', $event )
 ```

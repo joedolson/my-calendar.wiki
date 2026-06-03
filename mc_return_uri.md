@@ -7,8 +7,8 @@ Filter URL appended on single event view to return to calendar.
 add_filter(
    'mc_return_uri',
     function(
-        {string} $url,
-        {object} $event
+        string $url,
+        object $event
     ) {
         // Your code here.
         return $url;
@@ -20,21 +20,21 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$url` Calendar URL.
-- *`{object}`* `$event` My Calendar event object.
+- *`string`* `$url` Calendar URL.
+- *`object`* `$event` My Calendar event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-templates.php:2443](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L2443)
+- [my-calendar-templates.php:2447](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2447)
 ```php
 apply_filters( 'mc_return_uri', mc_get_uri( $event ), $event )
 ```
 
-- [src/templates/legacy-functions.php:256](https://github.com/joedolson/my-calendar/blob/master/src/templates/legacy-functions.php#L256)
+- [templates/legacy-functions.php:256](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L256)
 ```php
 apply_filters( 'mc_return_uri', mc_get_uri( $event ), $event )
 ```

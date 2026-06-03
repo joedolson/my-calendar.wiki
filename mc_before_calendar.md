@@ -7,8 +7,8 @@ Prepend content before the calendar.
 add_filter(
    'mc_before_calendar',
     function(
-        {string} $before,
-        {array} $params
+        string $before,
+        array $params
     ) {
         // Your code here.
         return $before;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$before` HTML content.
-- *`{array}`* `$params` Current view arguments.
+- *`string`* `$before` HTML content.
+- *`array`* `$params` Current view arguments.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:1963](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1963)
+- [my-calendar-output.php:1967](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1967)
 ```php
 apply_filters( 'mc_before_calendar', '', $params )
 ```

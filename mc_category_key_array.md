@@ -7,9 +7,9 @@ Filter the array of categories used to generate the category legend in My Calend
 add_filter(
    'mc_category_key_array',
     function(
-        {array} $categories,
-        {string} $category,
-        {string} $id
+        array $categories,
+        string $category,
+        string $id
     ) {
         // Your code here.
         return $categories;
@@ -21,13 +21,13 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$categories` Array of category objects.
-- *`{string}`* `$category` The active categories in the view. Comma-separated string of IDs or category name.
-- *`{string}`* `$id` The calendar view ID.
+- *`array`* `$categories` Array of category objects.
+- *`string`* `$category` The active categories in the view. Comma-separated string of IDs or category name.
+- *`string`* `$id` The calendar view ID.
 
 ## Files
 
-- [src/my-calendar-navigation.php:401](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L401)
+- [my-calendar-navigation.php:401](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L401)
 ```php
 apply_filters( 'mc_category_key_array', $categories, $category, $id )
 ```

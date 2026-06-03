@@ -7,8 +7,8 @@ Text representation of a recurring event pattern.
 add_filter(
    'mc_event_recur_string',
     function(
-        {string} $event_recur,
-        {object} $event
+        string $event_recur,
+        object $event
     ) {
         // Your code here.
         return $event_recur;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$event_recur` Template HTML closing tag.
-- *`{object}`* `$event` Event object.
+- *`string`* `$event_recur` Template HTML closing tag.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-templates.php:1915](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1915)
+- [my-calendar-templates.php:1916](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1916)
 ```php
 apply_filters( 'mc_event_recur_string', $event_recur, $event )
 ```

@@ -6,7 +6,7 @@ Filter to replace scripts used on front-end for AJAX behavior. Default empty str
 ```php
 add_filter(
    'mc_ajax_js',
-    function( {string} $url ) {
+    function( string $url ) {
         // Your code here.
         return $url;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$url` URL to JS to operate My Calendar AJAX.
+- *`string`* `$url` URL to JS to operate My Calendar AJAX.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-core.php:442](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L442)
+- [my-calendar-core.php:442](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L442)
 ```php
 apply_filters( 'mc_ajax_js', '' )
 ```

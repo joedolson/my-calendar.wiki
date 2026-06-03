@@ -7,8 +7,8 @@ Filter test for whether a file exists. Return true to confirm file exists.
 add_filter(
    'mc_file_exists',
     function(
-        {bool} $path,
-        {string} $file
+        bool $path,
+        string $file
     ) {
         // Your code here.
         return $path;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$path` File path.
-- *`{string}`* `$file` File name.
+- *`bool`* `$path` File path.
+- *`string`* `$file` File name.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-core.php:107](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L107)
+- [my-calendar-core.php:107](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L107)
 ```php
 apply_filters( 'mc_file_exists', false, $file )
 ```

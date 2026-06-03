@@ -7,8 +7,8 @@ Filter classes used on the main My Calendar wrapper element.
 add_filter(
    'mc_body_classes',
     function(
-        {array} $body_classes,
-        {array} $params
+        array $body_classes,
+        array $params
     ) {
         // Your code here.
         return $body_classes;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$body_classes` Array of class strings.
-- *`{array}`* `$params` View parameter array.
+- *`array`* `$body_classes` Array of class strings.
+- *`array`* `$params` View parameter array.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-output.php:2001](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2001)
+- [my-calendar-output.php:2005](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2005)
 ```php
 apply_filters( 'mc_body_classes', $body_classes, $params )
 ```

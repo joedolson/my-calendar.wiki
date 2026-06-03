@@ -7,8 +7,8 @@ Filter array used to generate location schema. See https://schema.org/location.
 add_filter(
    'mc_location_schema',
     function(
-        {array} $schema,
-        {object} $location
+        array $schema,
+        object $location
     ) {
         // Your code here.
         return $schema;
@@ -20,8 +20,8 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$schema` Schema data for an event venue.
-- *`{object}`* `$location` My Calendar location object.
+- *`array`* `$schema` Schema data for an event venue.
+- *`object`* `$location` My Calendar location object.
 
 ## Returns
 
@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/my-calendar-templates.php:2017](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L2017)
+- [my-calendar-templates.php:2021](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2021)
 ```php
 apply_filters( 'mc_location_schema', $schema, $location )
 ```

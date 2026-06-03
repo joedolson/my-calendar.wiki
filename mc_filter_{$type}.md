@@ -7,8 +7,8 @@ Filter My Calendar admin notices.
 add_filter(
    'mc_filter_*',
     function(
-        {string} $message = null,
-        {boolean|string} $code = null
+        string $message = null,
+        string|bool $code = null
     ) {
         // Your code here.
         return null;
@@ -18,16 +18,12 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$message` Message to print.
-- *`{boolean|string}`* `$code` Message code.
-
-## Returns
-
-`{string}` 
+- *`string`* `$message` Message to print.
+- *`string|bool`* `$code` Message code.
 
 ## Files
 
-- [src/includes/general-utilities.php:504](https://github.com/joedolson/my-calendar/blob/master/src/includes/general-utilities.php#L504)
+- [includes/general-utilities.php:502](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L502)
 ```php
 apply_filters( 'mc_filter_' . $type, $message, $code )
 ```

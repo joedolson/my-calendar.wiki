@@ -6,7 +6,7 @@ Render content after settings panels have displayed. Default ''.
 ```php
 add_filter(
    'mc_after_settings',
-    function( {string} $after_settings ) {
+    function( string $after_settings ) {
         // Your code here.
         return $after_settings;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$after_settings` Output content.
+- *`string`* `$after_settings` Output content.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-settings.php:2177](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-settings.php#L2177)
+- [my-calendar-settings.php:2178](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L2178)
 ```php
 apply_filters( 'mc_after_settings', '' )
 ```

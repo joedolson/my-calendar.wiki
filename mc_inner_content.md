@@ -7,10 +7,10 @@ Filter event content inside wrapper.
 add_filter(
    'mc_inner_content',
     function(
-        {string} $detail,
-        {object} $event,
-        {string} $type,
-        {string} $time
+        string $detail,
+        object $event,
+        string $type,
+        string $time
     ) {
         // Your code here.
         return $detail;
@@ -22,23 +22,23 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$detail` HTML with event data.
-- *`{object}`* `$event` My Calendar event object.
-- *`{string}`* `$type` View type.
-- *`{string}`* `$time` View timeframe.
+- *`string`* `$detail` HTML with event data.
+- *`object`* `$event` My Calendar event object.
+- *`string`* `$type` View type.
+- *`string`* `$time` View timeframe.
 
 ## Returns
 
-`{string}` Returning any non-empty string will shortcircuit template drawing.
+`string` Returning any non-empty string will shortcircuit template drawing.
 
 ## Files
 
-- [src/my-calendar-templates.php:79](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L79)
+- [my-calendar-templates.php:77](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L77)
 ```php
 apply_filters( 'mc_inner_content', $data[ $field ], $event, $meta_type, '' )
 ```
 
-- [src/templates/legacy-functions.php:344](https://github.com/joedolson/my-calendar/blob/master/src/templates/legacy-functions.php#L344)
+- [templates/legacy-functions.php:344](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L344)
 ```php
 apply_filters( 'mc_inner_content', $details, $event, $type, $time )
 ```

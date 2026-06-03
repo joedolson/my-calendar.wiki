@@ -7,8 +7,8 @@ Enable feeds for My Calendar post types.
 add_filter(
    'mc_has_feeds',
     function(
-        {bool} $enabled,
-        {string} $key
+        bool $enabled,
+        string $key
     ) {
         // Your code here.
         return $enabled;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$enabled` Default false.
-- *`{string}`* `$key` Post type name.
+- *`bool`* `$enabled` Default false.
+- *`string`* `$key` Post type name.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/includes/post-types.php:269](https://github.com/joedolson/my-calendar/blob/master/src/includes/post-types.php#L269)
+- [includes/post-types.php:269](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L269)
 ```php
 apply_filters( 'mc_has_feeds', false, $key )
 ```

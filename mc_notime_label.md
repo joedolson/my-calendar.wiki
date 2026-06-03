@@ -7,8 +7,8 @@ Label to use in place of time for an event with no fixed time.
 add_filter(
    'mc_notime_label',
     function(
-        {string} $notime,
-        {object} $event
+        string $notime,
+        object $event
     ) {
         // Your code here.
         return $notime;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$notime` Default value from settings or event post meta.
-- *`{object}`* `$event` Event object.
+- *`string`* `$notime` Default value from settings or event post meta.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` Text describing when the event occurs. E.g. 'all day' or 'to be determined'.
+`string` Text describing when the event occurs. E.g. 'all day' or 'to be determined'.
 
 ## Files
 
-- [src/my-calendar-templates.php:994](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L994)
+- [my-calendar-templates.php:994](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L994)
 ```php
 apply_filters( 'mc_notime_label', $notime, $event )
 ```

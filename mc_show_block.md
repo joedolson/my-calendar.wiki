@@ -7,10 +7,10 @@ Filter the content of an editing block.
 add_filter(
    'mc_show_block',
     function(
-        {string} $return,
-        {object} $data,
-        {string} $field,
-        {bool} $has_data
+        string $return,
+        object $data,
+        string $field,
+        bool $has_data
     ) {
         // Your code here.
         return $return;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$return` HTML output of editing fields.
-- *`{object}`* `$data` Event object.
-- *`{string}`* `$field` Field hook.
-- *`{bool}`* `$has_data` If has data.
+- *`string`* `$return` HTML output of editing fields.
+- *`object`* `$data` Event object.
+- *`string`* `$field` Field hook.
+- *`bool`* `$has_data` If has data.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:1488](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L1488)
+- [my-calendar-event-editor.php:1535](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1535)
 ```php
 apply_filters( 'mc_show_block', $return, $data, $field, $has_data )
 ```

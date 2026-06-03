@@ -7,8 +7,8 @@ Action run just before an event is deleted.
 add_action(
    'mc_before_delete_event',
     function(
-        {int} $event_id,
-        {int} $post_id
+        int $event_id,
+        int $post_id
     ) {
         // Your code here.
     },
@@ -19,12 +19,12 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$event_id` Event ID.
-- *`{int}`* `$post_id` Event Post ID.
+- *`int`* `$event_id` Event ID.
+- *`int`* `$post_id` Event Post ID.
 
 ## Files
 
-- [src/my-calendar-event-editor.php:875](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L875)
+- [my-calendar-event-editor.php:921](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L921)
 ```php
 do_action( 'mc_before_delete_event', $event_id, $post_id )
 ```

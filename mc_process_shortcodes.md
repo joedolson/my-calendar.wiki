@@ -19,11 +19,11 @@ add_filter(
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:2679](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2679)
+- [my-calendar-output.php:2683](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2683)
 ```php
 apply_filters( 'mc_process_shortcodes', 'true' )
 ```

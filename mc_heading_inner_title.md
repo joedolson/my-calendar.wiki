@@ -7,9 +7,9 @@ Filter event title inside event heading.
 add_filter(
    'mc_heading_inner_title',
     function(
-        {string} $inner_heading,
-        {string} $event_title,
-        {object} $event
+        string $inner_heading,
+        string $event_title,
+        object $event
     ) {
         // Your code here.
         return $inner_heading;
@@ -21,19 +21,19 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$inner_heading` Heading HTML and text.
-- *`{string}`* `$event_title` Title as passed.
-- *`{object}`* `$event` My Calendar event object.
+- *`string`* `$inner_heading` Heading HTML and text.
+- *`string`* `$event_title` Title as passed.
+- *`object`* `$event` My Calendar event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:514](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L514)
+- [my-calendar-output.php:514](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L514)
 ```php
-apply_filters( 'mc_heading_inner_title', $wrap . $image . '<div>' . trim( $event_title ) . '</div>' . $balance, $event_title, $event )
+apply_filters( 'mc_heading_inner_title', $wrap . $image . '<div class="event-title-container">' . trim( $event_title ) . '</div>' . $balance, $event_title, $event )
 ```
 
 

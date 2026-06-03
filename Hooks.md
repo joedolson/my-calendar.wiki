@@ -1,184 +1,4 @@
 
-## ActionMigrator.php
-
-- [`action_scheduler/migrate_action_failed`](action_scheduler/migrate_action_failed)
-- [`action_scheduler/migrate_action_incomplete`](action_scheduler/migrate_action_incomplete)
-- [`action_scheduler/migrated_action`](action_scheduler/migrated_action)
-- [`action_scheduler/no_action_to_migrate`](action_scheduler/no_action_to_migrate)
-
-## ActionScheduler.php
-
-- [`action_scheduler_init`](action_scheduler_init) Fires when Action Scheduler is ready: it is safe to use the procedural API after this point.
-- [`action_scheduler_load_deprecated_functions`](action_scheduler_load_deprecated_functions) Fires when Action Scheduler is ready: it is safe to use the procedural API after this point.
-- [`action_scheduler_pre_init`](action_scheduler_pre_init) Fires in the early stages of Action Scheduler init hook.
-
-## ActionScheduler_Abstract_QueueRunner.php
-
-- [`action_scheduler_after_execute`](action_scheduler_after_execute)
-- [`action_scheduler_before_execute`](action_scheduler_before_execute)
-- [`action_scheduler_begin_execute`](action_scheduler_begin_execute)
-- [`action_scheduler_execution_ignored`](action_scheduler_execution_ignored)
-- [`action_scheduler_failed_execution`](action_scheduler_failed_execution) Runs when action execution fails.
-- [`action_scheduler_failed_to_schedule_next_instance`](action_scheduler_failed_to_schedule_next_instance)
-- [`action_scheduler_failed_validation`](action_scheduler_failed_validation) Runs when action validation fails.
-- [`action_scheduler_maximum_execution_time_likely_to_be_exceeded`](action_scheduler_maximum_execution_time_likely_to_be_exceeded)
-- [`action_scheduler_memory_exceeded`](action_scheduler_memory_exceeded)
-- [`action_scheduler_queue_runner_concurrent_batches`](action_scheduler_queue_runner_concurrent_batches)
-- [`action_scheduler_queue_runner_time_limit`](action_scheduler_queue_runner_time_limit)
-- [`action_scheduler_recurring_action_failure_threshold`](action_scheduler_recurring_action_failure_threshold) Controls the failure threshold for recurring actions.
-- [`action_scheduler_recurring_action_is_consistently_failing`](action_scheduler_recurring_action_is_consistently_failing) If a recurring action is assessed as consistently failing, it will not be rescheduled. This hook provides a
-- [`action_scheduler_use_cpu_execution_time`](action_scheduler_use_cpu_execution_time)
-
-## ActionScheduler_Abstract_QueueRunner_Deprecated.php
-
-- [`action_scheduler_maximum_execution_time`](action_scheduler_maximum_execution_time)
-
-## ActionScheduler_Abstract_Schema.php
-
-- [`action_scheduler/created_table`](action_scheduler/created_table)
-- [`action_scheduler_before_schema_update`](action_scheduler_before_schema_update) Allow custom processing before updating a table schema.
-
-## ActionScheduler_ActionFactory.php
-
-- [`action_scheduler_stored_action_class`](action_scheduler_stored_action_class)
-- [`action_scheduler_stored_action_instance`](action_scheduler_stored_action_instance) Allow 3rd party code to change the instantiated action for a given hook, args, schedule and group.
-
-## ActionScheduler_AdminView.php
-
-- [`action_scheduler_admin_view_class`](action_scheduler_admin_view_class)
-- [`action_scheduler_check_pastdue_actions`](action_scheduler_check_pastdue_actions)
-- [`action_scheduler_pastdue_actions_check`](action_scheduler_pastdue_actions_check)
-- [`action_scheduler_pastdue_actions_check_interval`](action_scheduler_pastdue_actions_check_interval)
-- [`action_scheduler_pastdue_actions_check_pre`](action_scheduler_pastdue_actions_check_pre)
-- [`action_scheduler_pastdue_actions_extra_notices`](action_scheduler_pastdue_actions_extra_notices)
-- [`action_scheduler_pastdue_actions_min`](action_scheduler_pastdue_actions_min)
-- [`action_scheduler_pastdue_actions_seconds`](action_scheduler_pastdue_actions_seconds)
-
-## ActionScheduler_AsyncRequest_QueueRunner.php
-
-- [`action_scheduler_allow_async_request_runner`](action_scheduler_allow_async_request_runner)
-- [`action_scheduler_async_request_sleep_seconds`](action_scheduler_async_request_sleep_seconds)
-- [`action_scheduler_run_queue`](action_scheduler_run_queue)
-
-## ActionScheduler_Compatibility.php
-
-- [`admin_memory_limit`](admin_memory_limit)
-
-## ActionScheduler_DBStore.php
-
-- [`action_scheduler_bulk_cancel_actions`](action_scheduler_bulk_cancel_actions)
-- [`action_scheduler_claim_actions_order_by`](action_scheduler_claim_actions_order_by) Sets the order-by clause used in the action claim query.
-- [`action_scheduler_db_supports_skip_locked`](action_scheduler_db_supports_skip_locked) Filter whether the database supports the SKIP LOCKED modifier for queries.
-
-## ActionScheduler_DataController.php
-
-- [`action_scheduler_migration_dependencies_met`](action_scheduler_migration_dependencies_met)
-
-## ActionScheduler_FatalErrorMonitor.php
-
-- [`action_scheduler_unexpected_shutdown`](action_scheduler_unexpected_shutdown)
-
-## ActionScheduler_ListTable.php
-
-- [`action_scheduler_admin_notice_html`](action_scheduler_admin_notice_html)
-- [`action_scheduler_enable_recreate_data_store`](action_scheduler_enable_recreate_data_store)
-- [`action_scheduler_list_table_column_args`](action_scheduler_list_table_column_args)
-
-## ActionScheduler_Lock.php
-
-- [`action_scheduler_lock_class`](action_scheduler_lock_class)
-- [`action_scheduler_lock_duration`](action_scheduler_lock_duration)
-
-## ActionScheduler_Logger.php
-
-- [`action_scheduler_logger_class`](action_scheduler_logger_class)
-
-## ActionScheduler_QueueCleaner.php
-
-- [`action_scheduler_cleanup_batch_size`](action_scheduler_cleanup_batch_size) Filter the batch size when cleaning the queue.
-- [`action_scheduler_default_cleaner_statuses`](action_scheduler_default_cleaner_statuses) Filter the statuses when cleaning the queue.
-- [`action_scheduler_failed_action`](action_scheduler_failed_action)
-- [`action_scheduler_failure_period`](action_scheduler_failure_period)
-- [`action_scheduler_reset_action`](action_scheduler_reset_action)
-- [`action_scheduler_retention_period`](action_scheduler_retention_period) Filter the minimum scheduled date age for action deletion.
-- [`action_scheduler_timeout_period`](action_scheduler_timeout_period)
-
-## ActionScheduler_QueueRunner.php
-
-- [`action_scheduler_after_process_queue`](action_scheduler_after_process_queue)
-- [`action_scheduler_before_process_queue`](action_scheduler_before_process_queue)
-- [`action_scheduler_queue_runner_batch_size`](action_scheduler_queue_runner_batch_size)
-- [`action_scheduler_queue_runner_class`](action_scheduler_queue_runner_class)
-- [`action_scheduler_queue_runner_flush_cache`](action_scheduler_queue_runner_flush_cache) When an external object cache is in use, and when wp_cache_flush_runtime() is not available, then
-- [`action_scheduler_run_schedule`](action_scheduler_run_schedule)
-
-## ActionScheduler_RecurringActionScheduler.php
-
-- [`action_scheduler_ensure_recurring_actions`](action_scheduler_ensure_recurring_actions) Fires to allow extensions to verify and ensure their recurring actions are scheduled.
-
-## ActionScheduler_Store.php
-
-- [`action_scheduler_extra_action_counts`](action_scheduler_extra_action_counts) Allows 3rd party code to add extra action counts (used in filters in the list table).
-- [`action_scheduler_store_class`](action_scheduler_store_class)
-
-## ActionScheduler_wpPostStore.php
-
-- [`action_scheduler_canceled_action`](action_scheduler_canceled_action)
-- [`action_scheduler_completed_action`](action_scheduler_completed_action) Fires after a scheduled action has been completed.
-- [`action_scheduler_deleted_action`](action_scheduler_deleted_action)
-- [`action_scheduler_failed_fetch_action`](action_scheduler_failed_fetch_action)
-- [`action_scheduler_maximum_args_length`](action_scheduler_maximum_args_length)
-- [`action_scheduler_stored_action`](action_scheduler_stored_action)
-
-## ActionScheduler_wpPostStore_PostStatusRegistrar.php
-
-- [`action_scheduler_post_status_args`](action_scheduler_post_status_args)
-- [`action_scheduler_post_status_failed_labels`](action_scheduler_post_status_failed_labels)
-- [`action_scheduler_post_status_running_labels`](action_scheduler_post_status_running_labels)
-
-## ActionScheduler_wpPostStore_PostTypeRegistrar.php
-
-- [`action_scheduler_post_type_args`](action_scheduler_post_type_args)
-
-## ActionScheduler_wpPostStore_TaxonomyRegistrar.php
-
-- [`action_scheduler_taxonomy_args`](action_scheduler_taxonomy_args)
-
-## Controller.php
-
-- [`action_scheduler/migration_config`](action_scheduler/migration_config)
-- [`action_scheduler_migrate_data_store`](action_scheduler_migrate_data_store)
-
-## DryRun_ActionMigrator.php
-
-- [`action_scheduler/migrate_action_dry_run`](action_scheduler/migrate_action_dry_run)
-
-## ProgressBar.php
-
-- [`action_scheduler/progress_tick`](action_scheduler/progress_tick)
-
-## Runner.php
-
-- [`action_scheduler/migration_batch_complete`](action_scheduler/migration_batch_complete)
-- [`action_scheduler/migration_batch_starting`](action_scheduler/migration_batch_starting)
-
-## Scheduler.php
-
-- [`action_scheduler/migration_batch_size`](action_scheduler/migration_batch_size)
-- [`action_scheduler/migration_complete`](action_scheduler/migration_complete)
-- [`action_scheduler/migration_interval`](action_scheduler/migration_interval)
-
-## WP_Async_Request.php
-
-- [`_post_args`](_post_args) Filters the post arguments used during an async request.
-- [`_query_args`](_query_args) Filters the post arguments used during an async request.
-- [`_query_url`](_query_url) Filters the post arguments used during an async request.
-- [`https_local_ssl_verify`](https_local_ssl_verify)
-
-## action-scheduler.php
-
-- [`action_scheduler_pre_theme_init`](action_scheduler_pre_theme_init)
-
 ## category-icons.php
 
 - [`mc_get_core_icon_index`](mc_get_core_icon_index) Filter the index of icons available to My Calendar categories.
@@ -191,7 +11,7 @@
 - [`_template_paths`](_template_paths) Allow ordered list of template paths to be amended.
 - [`get_template_part_{$slug}`](get_template_part_{$slug})
 
-## class-my-calendar-upcoming-widget.php
+## class-my-calendar-today-widget.php
 
 - [`widget_title`](widget_title)
 
@@ -231,13 +51,6 @@
 - [`mc_event_states_label`](mc_event_states_label) Filter the label for an event state.
 - [`mc_event_states_type`](mc_event_states_type) Filter the display conditions of an event status.
 
-## functions.php
-
-- [`pre_as_enqueue_async_action`](pre_as_enqueue_async_action) Provides an opportunity to short-circuit the default process for enqueuing async
-- [`pre_as_schedule_cron_action`](pre_as_schedule_cron_action) Provides an opportunity to short-circuit the default process for enqueuing cron
-- [`pre_as_schedule_recurring_action`](pre_as_schedule_recurring_action) Provides an opportunity to short-circuit the default process for enqueuing recurring
-- [`pre_as_schedule_single_action`](pre_as_schedule_single_action) Provides an opportunity to short-circuit the default process for enqueuing single
-
 ## general-utilities.php
 
 - [`mc_custom_user_select`](mc_custom_user_select) Filter the list of users used to select authors or hosts.
@@ -264,7 +77,6 @@
 
 - [`mc_custom_template`](mc_custom_template) Filter My Calendar view output. Returning any content will shortcircuit drawing event output.
 - [`mc_default_output_order`](mc_default_output_order) Filter the order in which event template display elements are appended.
-- [`mc_draw_upcoming_event`](mc_draw_upcoming_event) Draw a custom template for upcoming events. Returning any non-empty string short circuits other template settings.
 - [`mc_event_content`](mc_event_content) Filter details output.
 - [`mc_event_detail_`](mc_event_detail_) Filter individual display output items. Variable filter name based on `array( 'close', 'inner_title', 'list_title', 'time_html', 'img', 'description', 'short', 'location', 'access', 'link', 'status', 'tickets', 'author', 'host', 'sharing', 'return' );`
 - [`mc_event_upcoming`](mc_event_upcoming) Filter upcoming events list item output.
@@ -351,6 +163,7 @@
 - [`mc_event_details`](mc_event_details) Render custom fields in the admin.
 - [`mc_event_notices`](mc_event_notices) Filter notices. This is really handled and used as an action, but is still labeled a filter for backwards compatibility.
 - [`mc_event_permalink_slug`](mc_event_permalink_slug) Filter the permalink slug for My Calendar events. Return value will be run through `sanitize_title()`.
+- [`mc_event_registration`](mc_event_registration) Filter event registration fields.
 - [`mc_event_registration_form`](mc_event_registration_form) Filter event registration form for event input.
 - [`mc_event_saved_message`](mc_event_saved_message) Filter message returned to user after saving an event.
 - [`mc_fields_required`](mc_fields_required) Generate errors for required fields.
@@ -408,7 +221,6 @@
 
 ## my-calendar-group-manager.php
 
-- [`mc_event_registration`](mc_event_registration) Filter event registration fields.
 - [`mc_groups_pre_checkdata`](mc_groups_pre_checkdata) Filter posted event group data prior to running event data checks.
 - [`mc_save_grouped_events`](mc_save_grouped_events) Run action when a group of events are saved.
 - [`mc_update_group_data`](mc_update_group_data) Filter calendar update data before saving an individual event when managing groups.
@@ -426,7 +238,6 @@
 ## my-calendar-limits.php
 
 - [`mc_location_limit_sql`](mc_location_limit_sql) Customize location limit SQL.
-- [`mc_search_fields`](mc_search_fields) Customize admin search MATCH columns when db is MyISAM.
 
 ## my-calendar-location-manager.php
 
@@ -452,6 +263,7 @@
 - [`mc_modify_location`](mc_modify_location) Executed an action when a location is modified.
 - [`mc_order_location_fields`](mc_order_location_fields) Filter available custom fields & set display order.
 - [`mc_save_location`](mc_save_location) Execute an action when a location is saved.
+- [`mc_search_fields`](mc_search_fields) Customize admin search MATCH columns when db is MyISAM.
 - [`mc_update_location_post`](mc_update_location_post) Executed an action when a location post is updated.
 
 ## my-calendar-migrate.php
@@ -469,6 +281,7 @@
 - [`mc_format_toggle_html`](mc_format_toggle_html) Filter the HTML for the list/grid/card format switcher in navigation elements.
 - [`mc_header_navigation`](mc_header_navigation) Filter the order in which navigation elements are shown on the top of the calendar.
 - [`mc_jumpbox`](mc_jumpbox) Filter the HTML for the date jumpbox controls.
+- [`mc_jumpbox_future_years`](mc_jumpbox_future_years) How many years into the future should be shown in the navigation jumpbox. Default '5'.
 - [`mc_month_format`](mc_month_format) Filter the date format used for previous link if the previous link is in the same year.
 - [`mc_month_year_format`](mc_month_year_format) Filter the date format used for previous link if the prev link is in a different year.
 - [`mc_next_link`](mc_next_link) Filter HTML output for navigation 'next' link.
@@ -489,6 +302,8 @@
 - [`mc_body_classes`](mc_body_classes) Filter classes used on the main My Calendar wrapper element.
 - [`mc_calendar_attributes`](mc_calendar_attributes) Filter calendar view attributes.
 - [`mc_close_button`](mc_close_button) Filter event modal close button label.
+- [`mc_date_format`](mc_date_format) End date format used in 'date', 'datespan', and 'multidate' template tags. Default from My Calendar settings.
+- [`mc_default_image_size`](mc_default_image_size) Default image size used for event listings when 'large' image not available. Default 'thumbnail'.
 - [`mc_disable_link`](mc_disable_link) Display details links globally from main calendar view.
 - [`mc_display_format`](mc_display_format) Filter the display format.
 - [`mc_event_classes`](mc_event_classes) Filter event classes.
@@ -520,6 +335,7 @@
 - [`mc_location_list`](mc_location_list) Filter the output HTML of the location list.
 - [`mc_location_selector`](mc_location_selector) Filter the output HTML of the location selector.
 - [`mc_override_featured_image`](mc_override_featured_image) Fires when displaying an event image in the default template. Return false to show the template image rather than the theme's featured image.
+- [`mc_post_thumbnail_atts`](mc_post_thumbnail_atts) Attributes added to My Calendar event images. Default `array( 'class' => 'mc-image' )`. See `get_the_post_thumbnail()` docs at WordPress.org.
 - [`mc_process_shortcodes`](mc_process_shortcodes) Disable shortcode parsing in content. Default 'true'.
 - [`mc_recurring_event_limit`](mc_recurring_event_limit) How many recurring events should there be before they are not shown? Default `50`.
 - [`mc_recurring_events`](mc_recurring_events) For large lists of recurring events, recurring events are not shown by default.
@@ -536,7 +352,7 @@
 - [`my_calendar_body`](my_calendar_body) Filter the calendar shortcode main body output.
 - [`my_calendar_drawing_event`](my_calendar_drawing_event) Runs right before a calendar event template is handled.
 - [`my_calendar_event_drawn`](my_calendar_event_drawn) Runs right after a calendar event template is run.
-- [`the_content`](the_content)
+- [`the_content`](the_content) Enable running `the_content` filters on My Calendar output.
 
 ## my-calendar-print.php
 
@@ -558,25 +374,22 @@
 
 - [`mc_after_settings`](mc_after_settings) Render content after settings panels have displayed. Default ''.
 - [`mc_capabilities`](mc_capabilities) Add custom capabilities to the array of My Calendar permissions. New capabilities can be assigned to roles in the My Calendar settings.
-- [`mc_save_settings`](mc_save_settings) Run when settings are saved. Default ''.
+- [`mc_save_settings`](mc_save_settings) Run when settings are saved. Default ''. First argument is a remnant from when this was a filter.
 - [`mc_settings_section_links`](mc_settings_section_links) Add additional buttons to collection of settings tabs.
 
 ## my-calendar-shortcodes.php
 
 - [`mc_display_author`](mc_display_author) Filter the author parameter for a My Calendar view if set as 'current'. Default current user ID.
 - [`mc_display_host`](mc_display_host) Filter the host parameter for a My Calendar view if set as 'current'. Default current user ID.
-- [`mc_jumpbox_future_years`](mc_jumpbox_future_years) How many years into the future should be shown in the navigation jumpbox. Default '5'.
 
 ## my-calendar-templates.php
 
 - [`mc_create_tags`](mc_create_tags) Execute action before tags are created.
 - [`mc_customize_details_link`](mc_customize_details_link) URL to an event's permalink page.
 - [`mc_date_badge`](mc_date_badge) Filter the date badge HTML.
-- [`mc_date_format`](mc_date_format) Filter date format in main calendar view.
 - [`mc_date_utc_format`](mc_date_utc_format) End date format used in 'date_end_utc'. Default from My Calendar settings.
 - [`mc_daterange_begin_format`](mc_daterange_begin_format) Start date format used in 'date' and 'daterange' template tags. Fallback value for `datespan`. Default from My Calendar settings.
 - [`mc_daterange_end_format`](mc_daterange_end_format) End date format used in 'enddate' and 'daterange' template tags. Default from My Calendar settings.
-- [`mc_default_image_size`](mc_default_image_size) Customize default image size for event output. Default is 'large' if it exists, 'medium' if not.
 - [`mc_details_grid_link`](mc_details_grid_link) Filter link to event details in grid.
 - [`mc_details_template`](mc_details_template) Filter template for the `{details}` output. Default: `Details about {title}`.
 - [`mc_event_expired`](mc_event_expired) Execute action once an event is over.
@@ -604,7 +417,6 @@
 - [`mc_map_width`](mc_map_width) Default map width. Default value `100%`.
 - [`mc_notime_label`](mc_notime_label) Label to use in place of time for an event with no fixed time.
 - [`mc_phone_format`](mc_phone_format) Format a phone number for display in template tags.
-- [`mc_post_thumbnail_atts`](mc_post_thumbnail_atts) Customize featured image attributes.
 - [`mc_preset_template`](mc_preset_template) Filter the HTML output of default list presets.
 - [`mc_recurring_template`](mc_recurring_template) HTML format for displaying recurring events on a single event view. Default `{date}, {time}`.
 - [`mc_related_template`](mc_related_template) HTML format for displaying related events on a single event view. Default `{date}, {time}`.
@@ -618,6 +430,7 @@
 ## my-calendar-widgets.php
 
 - [`mc_draw_todays_event`](mc_draw_todays_event) Draw a custom template for today's events. Returning any non-empty string short circuits other template settings.
+- [`mc_draw_upcoming_event`](mc_draw_upcoming_event) Draw a custom template for upcoming events. Returning any non-empty string short circuits other template settings.
 - [`mc_event_today`](mc_event_today) Filter the array of events listed in today's events lists.
 - [`mc_include_today_in_total`](mc_include_today_in_total) Should today's events be counted towards total number of upcoming events. Default `yes`. Any value other than 'no' will be interpreted as 'yes'.
 - [`mc_today_attributes`](mc_today_attributes) Modify the arguments used to generate today's events.
@@ -634,7 +447,7 @@
 
 ## my-calendar.php
 
-- [`mc_custom_sidebar_panels`](mc_custom_sidebar_panels) Inject a sidebar panel in the My Calendar admin. Does not replace existing panels.
+- [`mc_custom_admin_panels`](mc_custom_admin_panels) Inject a sidebar panel in the My Calendar admin. Does not replace existing panels.
 - [`mc_ignore_404_handler`](mc_ignore_404_handler) Ignore the 404 handler that prevents access to dates outside of the calendar bounds.
 - [`mc_modify_default`](mc_modify_default)
 - [`mc_modify_default_cb`](mc_modify_default_cb)

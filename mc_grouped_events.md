@@ -7,8 +7,8 @@ For large lists of related events, related events are not shown by default. Only
 add_filter(
    'mc_grouped_events',
     function(
-        {string} $output,
-        {array} $results
+        string $output,
+        array $results
     ) {
         // Your code here.
         return $output;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` HTML output of events to shown. Default empty string.
-- *`{array}`* `$results` Array of related event objects.
+- *`string`* `$output` HTML output of events to shown. Default empty string.
+- *`array`* `$results` Array of related event objects.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-output.php:1582](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1582)
+- [my-calendar-output.php:1585](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1585)
 ```php
 apply_filters( 'mc_grouped_events', '', $results )
 ```

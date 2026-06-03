@@ -6,7 +6,7 @@ Ignore the 404 handler that prevents access to dates outside of the calendar bou
 ```php
 add_filter(
    'mc_ignore_404_handler',
-    function( {bool} $ignore_bounds ) {
+    function( bool $ignore_bounds ) {
         // Your code here.
         return $ignore_bounds;
     }
@@ -15,11 +15,11 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$ignore_bounds` Default false.
+- *`bool`* `$ignore_bounds` Default false.
 
 ## Files
 
-- [src/my-calendar.php:243](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar.php#L243)
+- [my-calendar.php:243](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L243)
 ```php
 apply_filters( 'mc_ignore_404_handler', false )
 ```

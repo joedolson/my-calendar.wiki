@@ -7,8 +7,8 @@ Alter the outer wrapper HTML element for the grid view. Default `table`.
 add_filter(
    'mc_grid_wrapper',
     function(
-        {string} $table,
-        {string} $format
+        string $table,
+        string $format
     ) {
         // Your code here.
         return $table;
@@ -20,21 +20,21 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$table` HTML element tag without `<>`.
-- *`{string}`* `$format` Viewed format.
+- *`string`* `$table` HTML element tag without `<>`.
+- *`string`* `$format` Viewed format.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:1775](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1775)
+- [my-calendar-output.php:1778](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1778)
 ```php
 apply_filters( 'mc_grid_wrapper', 'table', $params['format'] )
 ```
 
-- [src/my-calendar-output.php:2173](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2173)
+- [my-calendar-output.php:2177](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2177)
 ```php
 apply_filters( 'mc_grid_wrapper', 'table', $params['format'] )
 ```

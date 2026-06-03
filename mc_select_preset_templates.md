@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [src/my-calendar-design.php:172](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-design.php#L172)
+- [my-calendar-design.php:172](https://github.com/joedolson/my-calendar/blob/master/my-calendar-design.php#L172)
 ```php
 apply_filters( 'mc_select_preset_templates', $template_options )
 ```

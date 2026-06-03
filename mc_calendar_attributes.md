@@ -7,8 +7,8 @@ Filter calendar view attributes.
 add_filter(
    'mc_calendar_attributes',
     function(
-        {array} $query,
-        {array} $params
+        array $query,
+        array $params
     ) {
         // Your code here.
         return $query;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$query` Current view arguments.
-- *`{array}`* `$params` Shortcode parameters passed to view.
+- *`array`* `$query` Current view arguments.
+- *`array`* `$params` Shortcode parameters passed to view.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-output.php:2062](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2062)
+- [my-calendar-output.php:2066](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2066)
 ```php
 apply_filters( 'mc_calendar_attributes', $query, $params )
 ```

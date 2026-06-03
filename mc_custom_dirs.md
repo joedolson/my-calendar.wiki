@@ -7,8 +7,8 @@ Filter My Calendar's array of directories to check for custom files. Use to defi
 add_filter(
    'mc_custom_dirs',
     function(
-        {array} $dirs,
-        {string} $type
+        array $dirs,
+        string $type
     ) {
         // Your code here.
         return $dirs;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$dirs` Array of directory paths to check.
-- *`{string}`* `$type` Checking paths or URLs.
+- *`array`* `$dirs` Array of directory paths to check.
+- *`string`* `$type` Checking paths or URLs.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-core.php:83](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L83)
+- [my-calendar-core.php:83](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L83)
 ```php
 apply_filters( 'mc_custom_dirs', $dirs, $type )
 ```

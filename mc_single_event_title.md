@@ -7,8 +7,8 @@ Customize event title in single view.
 add_filter(
    'mc_single_event_title',
     function(
-        {string} $event_title,
-        {object} $event
+        string $event_title,
+        object $event
     ) {
         // Your code here.
         return $event_title;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$event_title` Event title.
-- *`{object}`* `$event` My Calendar event object.
+- *`string`* `$event_title` Event title.
+- *`object`* `$event` My Calendar event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:640](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L640)
+- [my-calendar-output.php:640](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L640)
 ```php
 apply_filters( 'mc_single_event_title', $event_title, $event )
 ```

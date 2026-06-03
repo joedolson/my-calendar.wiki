@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/urls.php:155](https://github.com/joedolson/my-calendar/blob/master/src/includes/urls.php#L155)
+- [includes/urls.php:155](https://github.com/joedolson/my-calendar/blob/master/includes/urls.php#L155)
 ```php
 apply_filters( 'wpml_home_url', home_url() )
 ```

@@ -7,8 +7,8 @@ Start date format used in 'date' and 'daterange' template tags. Fallback value f
 add_filter(
    'mc_daterange_begin_format',
     function(
-        {string} $format,
-        string {string}
+        string $format,
+        string string
     ) {
         // Your code here.
         return $format;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$format` Date Format in PHP date format.
-- *`string`* `{string}` $context 'template_begin'. Other variable names: `$template_begin`
+- *`string`* `$format` Date Format in PHP date format.
+- *`string`* `string` $context 'template_begin'. Other variable names: `$template_begin`
 
 ## Returns
 
-`{string}` Date format.
+`string` Date format.
 
 ## Files
 
-- [src/my-calendar-templates.php:663](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L663)
+- [my-calendar-templates.php:663](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L663)
 ```php
 apply_filters( 'mc_daterange_begin_format', $date_format, 'template_begin' )
 ```

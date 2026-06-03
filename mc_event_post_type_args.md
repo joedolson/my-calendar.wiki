@@ -6,7 +6,7 @@ Filter post type arguments for My Calendar events (mc-events).
 ```php
 add_filter(
    'mc_event_post_type_args',
-    function( {array} $arguments ) {
+    function( array $arguments ) {
         // Your code here.
         return $arguments;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$arguments` Post type arguments.
+- *`array`* `$arguments` Post type arguments.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/includes/post-types.php:121](https://github.com/joedolson/my-calendar/blob/master/src/includes/post-types.php#L121)
+- [includes/post-types.php:121](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L121)
 ```php
 apply_filters( 'mc_event_post_type_args', $arguments )
 ```

@@ -6,24 +6,24 @@ Add additional buttons to collection of settings tabs.
 ```php
 add_filter(
    'mc_settings_section_links',
-    function( {string} HTML ) {
+    function( string $links ) {
         // Your code here.
-        return HTML;
+        return $links;
     }
 );
 ```
 
 ## Parameters
 
-- *`{string}`* `HTML` to output.
+- *`string`* `$links` HTML to output.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-settings.php:727](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-settings.php#L727)
+- [my-calendar-settings.php:728](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L728)
 ```php
 apply_filters( 'mc_settings_section_links', '' )
 ```

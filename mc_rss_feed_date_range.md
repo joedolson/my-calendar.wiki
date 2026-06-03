@@ -6,7 +6,7 @@ Filter how many days of newly added events will be included in ICS subscription 
 ```php
 add_filter(
    'mc_rss_feed_date_range',
-    function( {int} $limit ) {
+    function( int $limit ) {
         // Your code here.
         return $limit;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$limit` Number of days. Default 90.
+- *`int`* `$limit` Number of days. Default 90.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 
-- [src/my-calendar-events.php:493](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L493)
+- [my-calendar-events.php:493](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L493)
 ```php
 apply_filters( 'mc_rss_feed_date_range', 90 )
 ```

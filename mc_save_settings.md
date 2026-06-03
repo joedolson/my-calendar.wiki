@@ -1,5 +1,5 @@
 
-Run when settings are saved. Default ''.
+Run when settings are saved. Default ''. First argument is a remnant from when this was a filter.
 
 ## Auto-generated Example
 
@@ -7,8 +7,8 @@ Run when settings are saved. Default ''.
 add_action(
    'mc_save_settings',
     function(
-        {string} Message,
-        {array} $post
+        string $message,
+        array $post
     ) {
         // Your code here.
     },
@@ -19,12 +19,12 @@ add_action(
 
 ## Parameters
 
-- *`{string}`* `Message` after updating settings sent to `mc_show_notice()`.
-- *`{array}`* `$post` Sanitized POST global.
+- *`string`* `$message` Message after updating settings sent to `mc_show_notice()`.
+- *`array`* `$post` Sanitized POST global.
 
 ## Files
 
-- [src/my-calendar-settings.php:678](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-settings.php#L678)
+- [my-calendar-settings.php:682](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L682)
 ```php
 do_action( 'mc_save_settings', '', $post )
 ```

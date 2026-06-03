@@ -7,11 +7,11 @@ Filter the display format.
 add_filter(
    'mc_display_format',
     function(
-        {string},
-        {array} $args
+        string,
+        array $args
     ) {
         // Your code here.
-        return {string};
+        return string;
     },
     10,
     2
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- `{string}` $format Current view format. E.g. 'calendar', 'list', 'card' or 'mini'. Other variable names: `$format`
-- *`{array}`* `$args` Calendar view arguments.
+- `string` $format Current view format. E.g. 'calendar', 'list', 'card' or 'mini'. Other variable names: `$format`
+- *`array`* `$args` Calendar view arguments.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:1697](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1697)
+- [my-calendar-output.php:1700](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1700)
 ```php
 apply_filters( 'mc_display_format', $format, $args )
 ```

@@ -7,8 +7,8 @@ Filter advanced search query arguments.
 add_filter(
    'mc_search_attributes',
     function(
-        {array} $args,
-        {string} $search
+        array $args,
+        string $search
     ) {
         // Your code here.
         return $args;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$args` Search query arguments.
-- *`{string}`* `$search` Search term.
+- *`array`* `$args` Search query arguments.
+- *`string`* `$search` Search term.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-events.php:612](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L612)
+- [my-calendar-events.php:612](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L612)
 ```php
 apply_filters( 'mc_search_attributes', $args, $search )
 ```

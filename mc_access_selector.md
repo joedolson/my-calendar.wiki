@@ -7,8 +7,8 @@ Filter the HTML for the accessibility feature filter in navigation elements.
 add_filter(
    'mc_access_selector',
     function(
-        {string} $output,
-        {array} $access_options
+        string $output,
+        array $access_options
     ) {
         // Your code here.
         return $output;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` HTML output for control.
-- *`{array}`* `$access_options` Available accessibility options.
+- *`string`* `$output` HTML output for control.
+- *`array`* `$access_options` Available accessibility options.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-navigation.php:1022](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L1022)
+- [my-calendar-navigation.php:1022](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1022)
 ```php
 apply_filters( 'mc_access_selector', $output, $access_options )
 ```

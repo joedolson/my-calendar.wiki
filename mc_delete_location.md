@@ -7,8 +7,8 @@ Executed an action when a location is deleted.
 add_action(
    'mc_delete_location',
     function(
-        {int|false} $results,
-        {int} $location
+        int|false $results,
+        int $location
     ) {
         // Your code here.
     },
@@ -19,12 +19,12 @@ add_action(
 
 ## Parameters
 
-- *`{int|false}`* `$results` Result of database deletion. False if error; number of rows affected if successful.
-- *`{int}`* `$location` Location ID.
+- *`int|false`* `$results` Result of database deletion. False if error; number of rows affected if successful.
+- *`int`* `$location` Location ID.
 
 ## Files
 
-- [src/my-calendar-locations.php:462](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-locations.php#L462)
+- [my-calendar-locations.php:462](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L462)
 ```php
 do_action( 'mc_delete_location', $results, $location )
 ```

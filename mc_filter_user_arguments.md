@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/general-utilities.php:474](https://github.com/joedolson/my-calendar/blob/master/src/includes/general-utilities.php#L474)
+- [includes/general-utilities.php:474](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L474)
 ```php
 apply_filters( 'mc_filter_user_arguments', $args, $count, $group )
 ```

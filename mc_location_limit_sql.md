@@ -7,9 +7,9 @@ Customize location limit SQL.
 add_filter(
    'mc_location_limit_sql',
     function(
-        {string} $limit_string,
-        {string} $ltype,
-        {string} $lvalue
+        string $limit_string,
+        string $ltype,
+        string $lvalue
     ) {
         // Your code here.
         return $limit_string;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$limit_string` SQL limit for location query.
-- *`{string}`* `$ltype` Ltype value passed.
-- *`{string}`* `$lvalue` Lvalue passed.
+- *`string`* `$limit_string` SQL limit for location query.
+- *`string`* `$ltype` Ltype value passed.
+- *`string`* `$lvalue` Lvalue passed.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-limits.php:311](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-limits.php#L311)
+- [my-calendar-limits.php:312](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L312)
 ```php
 apply_filters( 'mc_location_limit_sql', $limit_string, $ltype, $lvalue )
 ```

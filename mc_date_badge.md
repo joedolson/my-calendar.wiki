@@ -7,9 +7,9 @@ Filter the date badge HTML.
 add_filter(
    'mc_date_badge',
     function(
-        {string} $badge,
-        {int} $time,
-        {string} $date
+        string $badge,
+        int $time,
+        string $date
     ) {
         // Your code here.
         return $badge;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$badge` HTML output of the badge.
-- *`{int}`* `$time` Timestamp used.
-- *`{string}`* `$date` Date string passed into function.
+- *`string`* `$badge` HTML output of the badge.
+- *`int`* `$time` Timestamp used.
+- *`string`* `$date` Date string passed into function.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-templates.php:1185](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1185)
+- [my-calendar-templates.php:1185](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1185)
 ```php
 apply_filters( 'mc_date_badge', $badge, $time, $date )
 ```

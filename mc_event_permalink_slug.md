@@ -7,8 +7,8 @@ Filter the permalink slug for My Calendar events. Return value will be run throu
 add_filter(
    'mc_event_permalink_slug',
     function(
-        {string} $title,
-        {array} $data
+        string $title,
+        array $data
     ) {
         // Your code here.
         return $title;
@@ -20,12 +20,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$title` The event title, before sanitizing.
-- *`{array}`* `$data` Array of event data.
+- *`string`* `$title` The event title, before sanitizing.
+- *`array`* `$data` Array of event data.
 
 ## Files
 
-- [src/my-calendar-event-editor.php:294](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L294)
+- [my-calendar-event-editor.php:100](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L100)
+```php
+apply_filters( 'mc_event_permalink_slug', $title, $data )
+```
+
+- [my-calendar-event-editor.php:311](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L311)
 ```php
 apply_filters( 'mc_event_permalink_slug', $title, $data )
 ```

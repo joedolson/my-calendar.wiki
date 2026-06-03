@@ -7,8 +7,8 @@ Filter TimeZone passed to `DateTimeZone` to set event timezone in iCal.
 add_filter(
    'mc_ical_timezone',
     function(
-        {string} $tz_id,
-        {object} $event
+        string $tz_id,
+        object $event
     ) {
         // Your code here.
         return $tz_id;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$tz_id` Existing timezone identifier.
-- *`{object}`* `$event` Event object.
+- *`string`* `$tz_id` Existing timezone identifier.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/includes/ical.php:67](https://github.com/joedolson/my-calendar/blob/master/src/includes/ical.php#L67)
+- [includes/ical.php:67](https://github.com/joedolson/my-calendar/blob/master/includes/ical.php#L67)
 ```php
 apply_filters( 'mc_ical_timezone', $tz_id, $event )
 ```

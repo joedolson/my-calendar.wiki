@@ -19,11 +19,11 @@ add_filter(
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:2314](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L2314)
+- [my-calendar-event-editor.php:2362](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2362)
 ```php
 apply_filters( 'mc_default_event_length', '1 hour' )
 ```

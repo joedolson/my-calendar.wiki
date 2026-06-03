@@ -6,7 +6,7 @@ Execute action after an event has occurred.
 ```php
 add_action(
    'mc_event_over',
-    function( {object} $object ) {
+    function( object $object ) {
         // Your code here.
     }
 );
@@ -14,11 +14,11 @@ add_action(
 
 ## Parameters
 
-- *`{object}`* `$object` Event object.
+- *`object`* `$object` Event object.
 
 ## Files
 
-- [src/includes/date-utilities.php:804](https://github.com/joedolson/my-calendar/blob/master/src/includes/date-utilities.php#L804)
+- [includes/date-utilities.php:803](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L803)
 ```php
 do_action( 'mc_event_over', $event )
 ```

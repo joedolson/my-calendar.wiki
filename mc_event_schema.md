@@ -7,12 +7,12 @@ Filter JSON/LD event schema data. https://schema.org/event.
 add_filter(
    'mc_event_schema',
     function(
-        {array },
-        {object} $e,
-        {array} $event
+        array $schema,
+        object $e,
+        array $event
     ) {
         // Your code here.
-        return };
+        return $schema;
     },
     10,
     3
@@ -21,9 +21,9 @@ add_filter(
 
 ## Parameters
 
-- *`{array`* `}` $schema Schema data.
-- *`{object}`* `$e` Event data.
-- *`{array}`* `$event` Event tag array.
+- *`array`* `$schema` Schema data.
+- *`object`* `$e` Event data.
+- *`array`* `$event` Event tag array.
 
 ## Returns
 
@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/my-calendar-templates.php:1971](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1971)
+- [my-calendar-templates.php:1972](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1972)
 ```php
 apply_filters( 'mc_event_schema', $schema, $e, $event )
 ```

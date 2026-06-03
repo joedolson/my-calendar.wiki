@@ -7,10 +7,10 @@ Filter container before event details when view details panel is disabled.
 add_filter(
    'mc_before_event_no_details',
     function(
-        {string} $container,
-        {object} $event,
-        {string} $type,
-        {string} $time
+        string $container,
+        object $event,
+        string $type,
+        string $time
     ) {
         // Your code here.
         return $container;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$container` HTML string.
-- *`{object}`* `$event` My Calendar event.
-- *`{string}`* `$type` View type.
-- *`{string}`* `$time` View timeframe.
+- *`string`* `$container` HTML string.
+- *`object`* `$event` My Calendar event.
+- *`string`* `$type` View type.
+- *`string`* `$time` View timeframe.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:266](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L266)
+- [my-calendar-output.php:266](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L266)
 ```php
 apply_filters( 'mc_before_event_no_details', '', $event, $type, $time )
 ```

@@ -7,10 +7,10 @@ Draw a custom template for today's events. Returning any non-empty string short 
 add_filter(
    'mc_draw_todays_event',
     function(
-        {string} $item,
-        {array} $event_details,
-        {string} $template,
-        {array} $args
+        string $item,
+        array $event_details,
+        string $template,
+        array $args
     ) {
         // Your code here.
         return $item;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$item` Empty string before event template is drawn.
-- *`{array}`* `$event_details` Associative array of event template tags.
-- *`{string}`* `$template` Template string passed from widget or shortcode.
-- *`{array}`* `$args` Associative array holding the arguments used to generate this list of events.
+- *`string`* `$item` Empty string before event template is drawn.
+- *`array`* `$event_details` Associative array of event template tags.
+- *`string`* `$template` Template string passed from widget or shortcode.
+- *`array`* `$args` Associative array holding the arguments used to generate this list of events.
 
 ## Returns
 
-`{string}` Event output details.
+`string` Event output details.
 
 ## Files
 
-- [src/my-calendar-widgets.php:824](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-widgets.php#L824)
+- [my-calendar-widgets.php:826](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L826)
 ```php
 apply_filters( 'mc_draw_todays_event', '', $event_details, $args['template'], $args )
 ```

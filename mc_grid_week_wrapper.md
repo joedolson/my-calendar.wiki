@@ -7,8 +7,8 @@ Change the element wrapping a week of events in grid view. Default `tr`.
 add_filter(
    'mc_grid_week_wrapper',
     function(
-        {string} $format,
-        {string} $format
+        string $format,
+        string $format
     ) {
         // Your code here.
         return $format;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$format` Date format per PHP date formatting.
-- *`{string}`* `$format` Current view format.
+- *`string`* `$format` Date format per PHP date formatting.
+- *`string`* `$format` Current view format.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:2184](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2184)
+- [my-calendar-output.php:2188](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2188)
 ```php
 apply_filters( 'mc_grid_week_wrapper', 'tr', $params['format'] )
 ```

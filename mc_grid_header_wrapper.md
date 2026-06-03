@@ -7,8 +7,8 @@ Alter the HTML date header element for the grid view. Default `th`
 add_filter(
    'mc_grid_header_wrapper',
     function(
-        {string} $th,
-        {string} $format
+        string $th,
+        string $format
     ) {
         // Your code here.
         return $th;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$th` HTML element tag without `<>`.
-- *`{string}`* `$format` Viewed format.
+- *`string`* `$th` HTML element tag without `<>`.
+- *`string`* `$format` Viewed format.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:1760](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1760)
+- [my-calendar-output.php:1763](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1763)
 ```php
 apply_filters( 'mc_grid_header_wrapper', 'th', $params['format'] )
 ```

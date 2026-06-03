@@ -6,7 +6,7 @@ Filter post type arguments for My Calendar locations (mc-locations).
 ```php
 add_filter(
    'mc_location_post_type_args',
-    function( {array} $loc_arguments ) {
+    function( array $loc_arguments ) {
         // Your code here.
         return $loc_arguments;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$loc_arguments` Post type arguments.
+- *`array`* `$loc_arguments` Post type arguments.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/includes/post-types.php:132](https://github.com/joedolson/my-calendar/blob/master/src/includes/post-types.php#L132)
+- [includes/post-types.php:132](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L132)
 ```php
 apply_filters( 'mc_location_post_type_args', $loc_arguments )
 ```

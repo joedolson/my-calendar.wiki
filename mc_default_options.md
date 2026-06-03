@@ -6,7 +6,7 @@ Filter the default values for My Calendar settings.
 ```php
 add_filter(
    'mc_default_options',
-    function( {array} $options ) {
+    function( array $options ) {
         // Your code here.
         return $options;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$options` Array of My Calendar settings.
+- *`array`* `$options` Array of My Calendar settings.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-install.php:455](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-install.php#L455)
+- [my-calendar-install.php:450](https://github.com/joedolson/my-calendar/blob/master/my-calendar-install.php#L450)
 ```php
 apply_filters( 'mc_default_options', $options )
 ```

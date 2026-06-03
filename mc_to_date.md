@@ -7,9 +7,9 @@ Filter the calendar end date.
 add_filter(
    'mc_to_date',
     function(
-        {string} $to,
-        {string} $from,
-        {array} $params
+        string $to,
+        string $from,
+        array $params
     ) {
         // Your code here.
         return $to;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$to` End date of events shown in main calendar shortcode in format `yyyy-mm-dd`.
-- *`{string}`* `$from` Starting date of current view in format `yyyy-mm-dd`.
-- *`{array}`* `$params` Calendar view parameters.
+- *`string`* `$to` End date of events shown in main calendar shortcode in format `yyyy-mm-dd`.
+- *`string`* `$from` Starting date of current view in format `yyyy-mm-dd`.
+- *`array`* `$params` Calendar view parameters.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/includes/date-utilities.php:759](https://github.com/joedolson/my-calendar/blob/master/src/includes/date-utilities.php#L759)
+- [includes/date-utilities.php:758](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L758)
 ```php
 apply_filters( 'mc_to_date', $dates['to'], $dates['from'], $params )
 ```

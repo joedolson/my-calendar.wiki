@@ -6,7 +6,7 @@ Filter location access taxonomy slug. Default 'mc-location-access'.
 ```php
 add_filter(
    'mc_location_access_slug',
-    function( {string} $slug ) {
+    function( string $slug ) {
         // Your code here.
         return $slug;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$slug` Default slug.
+- *`string`* `$slug` Default slug.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/includes/post-types.php:417](https://github.com/joedolson/my-calendar/blob/master/src/includes/post-types.php#L417)
+- [includes/post-types.php:417](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L417)
 ```php
 apply_filters( 'mc_location_access_slug', 'mc-location-access' )
 ```

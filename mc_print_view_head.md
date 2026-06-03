@@ -6,7 +6,7 @@ Execute action in the `head` element of the My Calendar print view, where wp_hea
 ```php
 add_action(
    'mc_print_view_head',
-    function( {string} $output ) {
+    function( string $output ) {
         // Your code here.
     }
 );
@@ -14,11 +14,11 @@ add_action(
 
 ## Parameters
 
-- *`{string}`* `$output` Potential output for My Calendar; default empty string.
+- *`string`* `$output` Potential output for My Calendar; default empty string.
 
 ## Files
 
-- [src/my-calendar-print.php:104](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-print.php#L104)
+- [my-calendar-print.php:105](https://github.com/joedolson/my-calendar/blob/master/my-calendar-print.php#L105)
 ```php
 do_action( 'mc_print_view_head', '' )
 ```

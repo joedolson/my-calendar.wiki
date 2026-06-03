@@ -6,7 +6,7 @@ Filter URL displayed for 'My Calendar' link in adminbar.
 ```php
 add_filter(
    'mc_adminbar_uri',
-    function( {string} $url ) {
+    function( string $url ) {
         // Your code here.
         return $url;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$url` Front-end URL for viewing events.
+- *`string`* `$url` Front-end URL for viewing events.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-core.php:1386](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L1386)
+- [my-calendar-core.php:1386](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1386)
 ```php
 apply_filters( 'mc_adminbar_uri', mc_get_uri() )
 ```

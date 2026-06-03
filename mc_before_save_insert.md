@@ -6,7 +6,7 @@ Filter updated event data prior to saving.
 ```php
 add_filter(
    'mc_before_save_insert',
-    function( {array} $add ) {
+    function( array $add ) {
         // Your code here.
         return $add;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$add` Newly added event data.
+- *`array`* `$add` Newly added event data.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:610](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L610)
+- [my-calendar-event-editor.php:627](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L627)
 ```php
 apply_filters( 'mc_before_save_insert', $add )
 ```

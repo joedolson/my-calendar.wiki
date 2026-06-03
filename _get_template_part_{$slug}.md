@@ -19,7 +19,7 @@ add_action(
 
 ## Files
 
-- [src/includes/class-gamajo-template-loader.php:113](https://github.com/joedolson/my-calendar/blob/master/src/includes/class-gamajo-template-loader.php#L113)
+- [includes/class-gamajo-template-loader.php:113](https://github.com/joedolson/my-calendar/blob/master/includes/class-gamajo-template-loader.php#L113)
 ```php
 do_action( $this->filter_prefix . '_get_template_part_' . $slug, $slug, $name )
 ```

@@ -6,24 +6,24 @@ Filter legacy templates status. New templates are intended for release with vers
 ```php
 add_filter(
    'mc_legacy_templates_enabled',
-    function( {bool} ) {
+    function( bool ) {
         // Your code here.
-        return {bool};
+        return bool;
     }
 );
 ```
 
 ## Parameters
 
-- `{bool}` $enabled Return 'true' to use legacy templates. Other variable names: `$legacy`
+- `bool` $enabled Return 'true' to use legacy templates. Other variable names: `$legacy`
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-output.php:349](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L349)
+- [my-calendar-output.php:349](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L349)
 ```php
 apply_filters( 'mc_legacy_templates_enabled', $legacy )
 ```

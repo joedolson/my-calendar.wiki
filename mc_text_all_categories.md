@@ -6,7 +6,7 @@ Filter text label for 'All Categories'.
 ```php
 add_filter(
    'mc_text_all_categories',
-    function( {string} $all ) {
+    function( string $all ) {
         // Your code here.
         return $all;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$all` Text for link to show all categories.
+- *`string`* `$all` Text for link to show all categories.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-navigation.php:461](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L461)
+- [my-calendar-navigation.php:461](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L461)
 ```php
 apply_filters( 'mc_text_all_categories', __( 'All Categories', 'my-calendar' ) )
 ```

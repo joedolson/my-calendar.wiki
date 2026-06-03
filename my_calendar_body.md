@@ -6,7 +6,7 @@ Filter the calendar shortcode main body output.
 ```php
 add_filter(
    'my_calendar_body',
-    function( {string} $body ) {
+    function( string $body ) {
         // Your code here.
         return $body;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$body` HTML output.
+- *`string`* `$body` HTML output.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:2473](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2473)
+- [my-calendar-output.php:2477](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2477)
 ```php
 apply_filters( 'my_calendar_body', $body )
 ```

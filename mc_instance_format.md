@@ -7,9 +7,9 @@ Filter recurring event instance database format array.
 add_filter(
    'mc_instance_format',
     function(
-        {array} $format,
-        {string} $begin,
-        {array} $instances
+        array $format,
+        string $begin,
+        array $instances
     ) {
         // Your code here.
         return $format;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$format` Array of placeholder formats in insert query.
-- *`{string}`* `$begin` Beginning date.
-- *`{array}`* `$instances` Original instances.
+- *`array`* `$format` Array of placeholder formats in insert query.
+- *`string`* `$begin` Beginning date.
+- *`array`* `$instances` Original instances.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:3765](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L3765)
+- [my-calendar-event-editor.php:3817](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3817)
 ```php
 apply_filters( 'mc_instance_format', $format, $begin, $instances )
 ```

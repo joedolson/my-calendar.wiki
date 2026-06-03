@@ -7,13 +7,13 @@ Filter default event heading when in a table.
 add_filter(
    'mc_heading_level_table',
     function(
-        {string},
-        {string} $type,
-        {string} $time,
-        {string} $template
+        string,
+        string $type,
+        string $time,
+        string $template
     ) {
         // Your code here.
-        return {string};
+        return string;
     },
     10,
     4
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- `{string}` $hlevel HTML element. Default 'h3'. Other variable names: `$hlevel`
-- *`{string}`* `$type` View type.
-- *`{string}`* `$time` View timeframe.
-- *`{string}`* `$template` Current template.
+- `string` $hlevel HTML element. Default 'h3'. Other variable names: `$hlevel`
+- *`string`* `$type` View type.
+- *`string`* `$time` View timeframe.
+- *`string`* `$template` Current template.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:498](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L498)
+- [my-calendar-output.php:498](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L498)
 ```php
 apply_filters( 'mc_heading_level_table', $hlevel, $type, $time, $template )
 ```

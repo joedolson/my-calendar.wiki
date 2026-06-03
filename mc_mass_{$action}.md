@@ -6,7 +6,7 @@ Dynamic action executed when a group of events is bulk modified.
 ```php
 add_action(
    'mc_mass_*',
-    function( {array} $ids = null ) {
+    function( array $ids = null ) {
         // Your code here.
     }
 );
@@ -14,11 +14,11 @@ add_action(
 
 ## Parameters
 
-- *`{array}`* `$ids` Array of event IDs being handled.
+- *`array`* `$ids` Array of event IDs being handled.
 
 ## Files
 
-- [src/my-calendar-event-manager.php:211](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-manager.php#L211)
+- [my-calendar-event-manager.php:211](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L211)
 ```php
 do_action( 'mc_mass_' . $action . '_events', $ids )
 ```

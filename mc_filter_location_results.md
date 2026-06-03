@@ -7,8 +7,8 @@ Filter returned results when searching locations.
 add_filter(
    'mc_filter_location_results',
     function(
-        {array} $results,
-        {array} $args
+        array $results,
+        array $args
     ) {
         // Your code here.
         return $results;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$results` Array of IDs or objects.
-- *`{array}`* `$args` Query arguments.
+- *`array`* `$results` Array of IDs or objects.
+- *`array`* `$args` Query arguments.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-locations.php:1434](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-locations.php#L1434)
+- [my-calendar-locations.php:1434](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1434)
 ```php
 apply_filters( 'mc_filter_location_results', $results, $args )
 ```

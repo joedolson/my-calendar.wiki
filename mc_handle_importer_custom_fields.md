@@ -6,7 +6,7 @@ Handle custom fields passed from the importer before doing the import.
 ```php
 add_action(
    'mc_handle_importer_custom_fields',
-    function( {string} $source ) {
+    function( string $source ) {
         // Your code here.
     }
 );
@@ -14,11 +14,11 @@ add_action(
 
 ## Parameters
 
-- *`{string}`* `$source` Importer source name.
+- *`string`* `$source` Importer source name.
 
 ## Files
 
-- [src/my-calendar-migrate.php:43](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-migrate.php#L43)
+- [my-calendar-migrate.php:43](https://github.com/joedolson/my-calendar/blob/master/my-calendar-migrate.php#L43)
 ```php
 do_action( 'mc_handle_importer_custom_fields', $source )
 ```

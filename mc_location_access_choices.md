@@ -6,7 +6,7 @@ Filter choices available for location accessibility services.
 ```php
 add_filter(
    'mc_location_access_choices',
-    function( {array} Array ) {
+    function( array Array ) {
         // Your code here.
         return Array;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `Array` of location choices (numeric keys, string values.)
+- *`array`* `Array` of location choices (numeric keys, string values.)
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/includes/deprecated.php:190](https://github.com/joedolson/my-calendar/blob/master/src/includes/deprecated.php#L190)
+- [includes/deprecated.php:190](https://github.com/joedolson/my-calendar/blob/master/includes/deprecated.php#L190)
 ```php
 apply_filters( 'mc_location_access_choices', $location_access )
 ```

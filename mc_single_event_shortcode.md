@@ -6,7 +6,7 @@ Filter shortcode before appending to single event content.
 ```php
 add_filter(
    'mc_single_event_shortcode',
-    function( {string} $shortcode ) {
+    function( string $shortcode ) {
         // Your code here.
         return $shortcode;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$shortcode` Shortcode for single event.
+- *`string`* `$shortcode` Shortcode for single event.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:1429](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1429)
+- [my-calendar-output.php:1432](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1432)
 ```php
 apply_filters( 'mc_single_event_shortcode', $shortcode )
 ```

@@ -6,7 +6,7 @@ Runs right after a calendar event template is run.
 ```php
 add_action(
    'my_calendar_event_drawn',
-    function( {object} My ) {
+    function( object $event ) {
         // Your code here.
     }
 );
@@ -14,11 +14,11 @@ add_action(
 
 ## Parameters
 
-- *`{object}`* `My` Calendar event object.
+- *`object`* `$event` My Calendar event object.
 
 ## Files
 
-- [src/my-calendar-output.php:319](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L319)
+- [my-calendar-output.php:319](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L319)
 ```php
 do_action( 'my_calendar_event_drawn', $event )
 ```

@@ -6,7 +6,7 @@ Filter which categories are considered private.
 ```php
 add_filter(
    'mc_private_categories',
-    function( {array} $categories ) {
+    function( array $categories ) {
         // Your code here.
         return $categories;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$categories` Array of category objects.
+- *`array`* `$categories` Array of category objects.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-categories.php:137](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-categories.php#L137)
+- [my-calendar-categories.php:137](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L137)
 ```php
 apply_filters( 'mc_private_categories', $categories )
 ```

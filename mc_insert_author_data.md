@@ -7,8 +7,8 @@ Filter template tag array and add author data. Runs before other template tags a
 add_filter(
    'mc_insert_author_data',
     function(
-        {array} $e,
-        {object} $event
+        array $e,
+        object $event
     ) {
         // Your code here.
         return $e;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$e` Array to hold event template tags.
-- *`{object}`* `$event` Event object.
+- *`array`* `$e` Array to hold event template tags.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{array}` Template tag array.
+`array` Template tag array.
 
 ## Files
 
-- [src/my-calendar-templates.php:583](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L583)
+- [my-calendar-templates.php:583](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L583)
 ```php
 apply_filters( 'mc_insert_author_data', $e, $event )
 ```

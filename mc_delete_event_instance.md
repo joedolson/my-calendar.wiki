@@ -7,9 +7,9 @@ Action run when a single date of an event is deleted.
 add_action(
    'mc_delete_event_instance',
     function(
-        {int} $event_id,
-        {int} $post_id,
-        {int} $event_in
+        int $event_id,
+        int $post_id,
+        int $event_in
     ) {
         // Your code here.
     },
@@ -20,13 +20,13 @@ add_action(
 
 ## Parameters
 
-- *`{int}`* `$event_id` Event ID.
-- *`{int}`* `$post_id` Post ID.
-- *`{int}`* `$event_in` Event instance ID.
+- *`int`* `$event_id` Event ID.
+- *`int`* `$post_id` Post ID.
+- *`int`* `$event_in` Event instance ID.
 
 ## Files
 
-- [src/my-calendar-event-editor.php:900](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L900)
+- [my-calendar-event-editor.php:946](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L946)
 ```php
 do_action( 'mc_delete_event_instance', $event_id, $post_id, $event_in )
 ```

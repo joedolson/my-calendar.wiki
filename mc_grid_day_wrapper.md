@@ -7,8 +7,8 @@ Alter the date wrapper HTML element for the grid view. Default `td`.
 add_filter(
    'mc_grid_day_wrapper',
     function(
-        {string} $td,
-        {string} $format
+        string $td,
+        string $format
     ) {
         // Your code here.
         return $td;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$td` HTML element tag without `<>`.
-- *`{string}`* `$format` Viewed format.
+- *`string`* `$td` HTML element tag without `<>`.
+- *`string`* `$format` Viewed format.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:2271](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2271)
+- [my-calendar-output.php:2275](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2275)
 ```php
 apply_filters( 'mc_grid_day_wrapper', 'td', $params['format'] )
 ```

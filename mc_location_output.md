@@ -7,8 +7,8 @@ Filter the HTML output for single location details.
 add_filter(
    'mc_location_output',
     function(
-        {string} $content,
-        {object} $location
+        string $content,
+        object $location
     ) {
         // Your code here.
         return $content;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$content` Full HTML output.
-- *`{object}`* `$location` Calendar location object.
+- *`string`* `$content` Full HTML output.
+- *`object`* `$location` Calendar location object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-locations.php:1907](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-locations.php#L1907)
+- [my-calendar-locations.php:1907](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1907)
 ```php
 apply_filters( 'mc_location_output', $content, $location )
 ```

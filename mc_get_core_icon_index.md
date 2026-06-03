@@ -6,20 +6,20 @@ Filter the index of icons available to My Calendar categories.
 ```php
 add_filter(
    'mc_get_core_icon_index',
-    function( {array} Array ) {
+    function( array $icons ) {
         // Your code here.
-        return Array;
+        return $icons;
     }
 );
 ```
 
 ## Parameters
 
-- *`{array}`* `Array` of icons where the key is the filename and the value is a text description used for search.
+- *`array`* `$icons` Array of icons where the key is the filename and the value is a text description used for search.
 
 ## Files
 
-- [src/includes/category-icons.php:978](https://github.com/joedolson/my-calendar/blob/master/src/includes/category-icons.php#L978)
+- [includes/category-icons.php:979](https://github.com/joedolson/my-calendar/blob/master/includes/category-icons.php#L979)
 ```php
 apply_filters( 'mc_get_core_icon_index', $icons )
 ```

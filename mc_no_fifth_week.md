@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/general-utilities.php:188](https://github.com/joedolson/my-calendar/blob/master/src/includes/general-utilities.php#L188)
+- [includes/general-utilities.php:188](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L188)
 ```php
 apply_filters( 'mc_no_fifth_week', $return )
 ```

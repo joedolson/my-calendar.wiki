@@ -7,8 +7,8 @@ Execute action before tags are created.
 add_action(
    'mc_create_tags',
     function(
-        {object} $object,
-        {string} $context
+        object $object,
+        string $context
     ) {
         // Your code here.
     },
@@ -19,12 +19,12 @@ add_action(
 
 ## Parameters
 
-- *`{object}`* `$object` Event object.
-- *`{string}`* `$context` Current execution context.
+- *`object`* `$object` Event object.
+- *`string`* `$context` Current execution context.
 
 ## Files
 
-- [src/my-calendar-templates.php:565](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L565)
+- [my-calendar-templates.php:565](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L565)
 ```php
 do_action( 'mc_create_tags', $event, $context )
 ```

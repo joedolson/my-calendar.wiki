@@ -6,24 +6,24 @@ Add custom capabilities to the array of My Calendar permissions. New capabilitie
 ```php
 add_filter(
    'mc_capabilities',
-    function( {array} ) {
+    function( array ) {
         // Your code here.
-        return {array};
+        return array;
     }
 );
 ```
 
 ## Parameters
 
-- `{array}` Array of My Calendar capabilities in format ['capability' => 'Visible Label']. Other variable names: `$caps`
+- `array` $caps Array of My Calendar capabilities in format ['capability' => 'Visible Label']. Other variable names: `$caps`
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-settings.php:327](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-settings.php#L327)
+- [my-calendar-settings.php:331](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L331)
 ```php
 apply_filters( 'mc_capabilities', $caps )
 ```

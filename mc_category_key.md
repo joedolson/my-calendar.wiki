@@ -7,8 +7,8 @@ Filter the category key output in navigation.
 add_filter(
    'mc_category_key',
     function(
-        {string} $key,
-        {array} $categories
+        string $key,
+        array $categories
     ) {
         // Your code here.
         return $key;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$key` Key HTML output.
-- *`{array}`* `$categories` Categories in key.
+- *`string`* `$key` Key HTML output.
+- *`array`* `$categories` Categories in key.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-navigation.php:480](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-navigation.php#L480)
+- [my-calendar-navigation.php:480](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L480)
 ```php
 apply_filters( 'mc_category_key', $key, $categories )
 ```

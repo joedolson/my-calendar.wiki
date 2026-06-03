@@ -14,7 +14,7 @@ add_action(
 
 ## Files
 
-- [src/my-calendar-help.php:143](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-help.php#L143)
+- [my-calendar-help.php:143](https://github.com/joedolson/my-calendar/blob/master/my-calendar-help.php#L143)
 ```php
 do_action( 'mc_after_help' )
 ```

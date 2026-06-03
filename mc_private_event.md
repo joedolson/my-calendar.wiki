@@ -7,8 +7,8 @@ Filter the privacy status of an event or category.
 add_filter(
    'mc_private_event',
     function(
-        {bool} $status,
-        {object} $event
+        bool $status,
+        object $event
     ) {
         // Your code here.
         return $status;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$status` true if an event is private, false if it is public.
-- *`{object}`* `$event` A category or event object to test.
+- *`bool`* `$status` true if an event is private, false if it is public.
+- *`object`* `$event` A category or event object to test.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/includes/date-utilities.php:449](https://github.com/joedolson/my-calendar/blob/master/src/includes/date-utilities.php#L449)
+- [includes/date-utilities.php:449](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L449)
 ```php
 apply_filters( 'mc_private_event', $status, $event )
 ```

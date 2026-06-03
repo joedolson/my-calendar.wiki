@@ -7,8 +7,8 @@ Source HTML for a single location marker.
 add_filter(
    'mc_map_html',
     function(
-        {string} $marker,
-        {object} $location
+        string $marker,
+        object $location
     ) {
         // Your code here.
         return $marker;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$marker` Formatted HTML to be returned.
-- *`{object}`* `$location` Event object containing location information.
+- *`string`* `$marker` Formatted HTML to be returned.
+- *`object`* `$location` Event object containing location information.
 
 ## Returns
 
-`{string}` Formatted HTML to be parsed by Google Maps JS.
+`string` Formatted HTML to be parsed by Google Maps JS.
 
 ## Files
 
-- [src/my-calendar-templates.php:1445](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1445)
+- [my-calendar-templates.php:1447](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1447)
 ```php
 apply_filters( 'mc_map_html', $marker, $location )
 ```

@@ -7,8 +7,8 @@ Set primary sort for getting happening events. Default 'occur_begin'.
 add_filter(
    'mc_primary_sort',
     function(
-        {string} $primary_sort,
-        {string} $context
+        string $primary_sort,
+        string $context
     ) {
         // Your code here.
         return $primary_sort;
@@ -20,21 +20,21 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$primary_sort` SQL sort column.
-- *`{string}`* `$context` Current function.
+- *`string`* `$primary_sort` SQL sort column.
+- *`string`* `$context` Current function.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-events.php:233](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L233)
+- [my-calendar-events.php:233](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L233)
 ```php
 apply_filters( 'mc_primary_sort', 'occur_begin', 'my_calendar_get_events' )
 ```
 
-- [src/my-calendar-events.php:865](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L865)
+- [my-calendar-events.php:865](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L865)
 ```php
 apply_filters( 'mc_primary_sort', 'occur_begin', 'my_calendar_events_now' )
 ```

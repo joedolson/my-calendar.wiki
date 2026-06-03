@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/my-calendar-search.php:168](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-search.php#L168)
+- [my-calendar-search.php:168](https://github.com/joedolson/my-calendar/blob/master/my-calendar-search.php#L168)
 ```php
 apply_filters( 'mc_search_before', '<h2>%s</h2><ol class="mc-event-list mc-search-results" role="list">', $term, $count )
 ```

@@ -6,7 +6,7 @@ Filter message returned to user after saving an event.
 ```php
 add_filter(
    'mc_event_saved_message',
-    function( {array} $saved_response ) {
+    function( array $saved_response ) {
         // Your code here.
         return $saved_response;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$saved_response` Array with event ID and message text.
+- *`array`* `$saved_response` Array with event ID and message text.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:846](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L846)
+- [my-calendar-event-editor.php:863](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L863)
 ```php
 apply_filters( 'mc_event_saved_message', $saved_response )
 ```

@@ -7,8 +7,8 @@ Filter `details` parameter added to Google Calendar link. Default `&details=$des
 add_filter(
    'mc_gcal_description',
     function(
-        {string} $param,
-        {string} $description
+        string $param,
+        string $description
     ) {
         // Your code here.
         return $param;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$param` Encoded parameter.
-- *`{string}`* `$description` Unencoded original description.
+- *`string`* `$param` Encoded parameter.
+- *`string`* `$description` Unencoded original description.
 
 ## Returns
 
-`{string}` Encoded parameter.
+`string` Encoded parameter.
 
 ## Files
 
-- [src/my-calendar-templates.php:361](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L361)
+- [my-calendar-templates.php:361](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L361)
 ```php
 apply_filters( 'mc_gcal_description', '&details=' . urlencode( wp_unslash( trim( $description ) ) ), $description )
 ```

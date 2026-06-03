@@ -1,22 +1,27 @@
+
+Enable running `the_content` filters on My Calendar output.
+
+Allows oembed and block articulation, but may cause other problems.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
    'the_content',
-    function( $content ) {
+    function( bool $execute ) {
         // Your code here.
-        return $content;
+        return $execute;
     }
 );
 ```
 
 ## Parameters
 
-- `$content`
+- *`bool`* `$execute` Whether `the_content` will be run. Default false.
 
 ## Files
 
-- [src/my-calendar-output.php:1475](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1475)
+- [my-calendar-output.php:1478](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1478)
 ```php
 apply_filters( 'the_content', $content )
 ```

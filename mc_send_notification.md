@@ -7,8 +7,8 @@ Filter whether email notifications should be sent.
 add_filter(
    'mc_send_notification',
     function(
-        {bool} $send_email,
-        {array} $details
+        bool $send_email,
+        array $details
     ) {
         // Your code here.
         return $send_email;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$send_email` Boolean equivalent of value of event email setting.
-- *`{array}`* `$details` Event details for notifications.
+- *`bool`* `$send_email` Boolean equivalent of value of event email setting.
+- *`array`* `$details` Event details for notifications.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-core.php:1563](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L1563)
+- [my-calendar-core.php:1563](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1563)
 ```php
 apply_filters( 'mc_send_notification', $send_email_option, $details )
 ```

@@ -6,24 +6,24 @@ Should today's events be counted towards total number of upcoming events. Defaul
 ```php
 add_filter(
    'mc_include_today_in_total',
-    function( string {string} ) {
+    function( string string ) {
         // Your code here.
-        return {string};
+        return string;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `{string}` $in_total Return 'no' to exclude today's events from event count. Default 'yes'. Other variable names: `$yes`
+- *`string`* `string` $in_total Return 'no' to exclude today's events from event count. Default 'yes'. Other variable names: `$yes`
 
 ## Returns
 
-`{string}` 'yes' or 'no'.
+`string` 'yes' or 'no'.
 
 ## Files
 
-- [src/my-calendar-widgets.php:444](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-widgets.php#L444)
+- [my-calendar-widgets.php:445](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L445)
 ```php
 apply_filters( 'mc_include_today_in_total', 'yes' )
 ```

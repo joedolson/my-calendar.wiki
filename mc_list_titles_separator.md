@@ -6,7 +6,7 @@ Filter separator used to separate a collection of event titles on the list view 
 ```php
 add_filter(
    'mc_list_titles_separator',
-    function( {string} $separator ) {
+    function( string $separator ) {
         // Your code here.
         return $separator;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$separator` Separator between titles in list view titles.
+- *`string`* `$separator` Separator between titles in list view titles.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:1203](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1203)
+- [my-calendar-output.php:1205](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1205)
 ```php
 apply_filters( 'mc_list_titles_separator', ', ' )
 ```

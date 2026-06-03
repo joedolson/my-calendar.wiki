@@ -7,8 +7,8 @@ Default map height. Default value `300px`.
 add_filter(
    'mc_map_height',
     function(
-        {string} $height,
-        {object} $event
+        string $height,
+        object $event
     ) {
         // Your code here.
         return $height;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$height` Height parameter passed to map container style attribute.
-- *`{object}`* `$event` Event or location object containing location information.
+- *`string`* `$height` Height parameter passed to map container style attribute.
+- *`object`* `$event` Event or location object containing location information.
 
 ## Returns
 
-`{string}` Value.
+`string` Value.
 
 ## Files
 
-- [src/my-calendar-templates.php:1395](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1395)
+- [my-calendar-templates.php:1395](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1395)
 ```php
 apply_filters( 'mc_map_height', '300px', $event )
 ```

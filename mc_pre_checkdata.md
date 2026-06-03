@@ -7,9 +7,9 @@ Filter posted data before performing event data checks.
 add_filter(
    'mc_pre_checkdata',
     function(
-        {array} $post,
-        {string} $action,
-        {int} $i
+        array $post,
+        string $action,
+        int $i
     ) {
         // Your code here.
         return $post;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$post` Post data.
-- *`{string}`* `$action` Action performed (edit, copy, add).
-- *`{int}`* `$i` Current event index if parsing multiple events.
+- *`array`* `$post` Post data.
+- *`string`* `$action` Action performed (edit, copy, add).
+- *`int`* `$i` Current event index if parsing multiple events.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:2207](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L2207)
+- [my-calendar-event-editor.php:2255](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2255)
 ```php
 apply_filters( 'mc_pre_checkdata', $post, $action, $i )
 ```

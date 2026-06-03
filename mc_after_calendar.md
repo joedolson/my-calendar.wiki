@@ -7,8 +7,8 @@ Append content after the calendar.
 add_filter(
    'mc_after_calendar',
     function(
-        {string} $after,
-        {array} $args
+        string $after,
+        array $args
     ) {
         // Your code here.
         return $after;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$after` HTML content.
-- *`{array}`* `$args` Current view arguments.
+- *`string`* `$after` HTML content.
+- *`array`* `$args` Current view arguments.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:2451](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2451)
+- [my-calendar-output.php:2455](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2455)
 ```php
 apply_filters( 'mc_after_calendar', '', $args )
 ```

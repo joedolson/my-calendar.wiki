@@ -7,8 +7,8 @@ Filter event notification email headers.
 add_filter(
    'mc_customize_email_headers',
     function(
-        {array} $headers,
-        {object} $event
+        array $headers,
+        object $event
     ) {
         // Your code here.
         return $headers;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$headers` Email headers.
-- *`{object}`* `$event` Event object.
+- *`array`* `$headers` Email headers.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-core.php:1622](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L1622)
+- [my-calendar-core.php:1622](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1622)
 ```php
 apply_filters( 'mc_customize_email_headers', $headers, $event )
 ```

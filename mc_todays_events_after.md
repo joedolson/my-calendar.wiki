@@ -6,7 +6,7 @@ Closing elements for today's events list items. Default `</li>`.
 ```php
 add_filter(
    'mc_todays_events_after',
-    function( {string} $item ) {
+    function( string $item ) {
         // Your code here.
         return $item;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$item` Template HTML closing tag.
+- *`string`* `$item` Template HTML closing tag.
 
 ## Returns
 
-`{string}` HTML following each event in today's events lists.
+`string` HTML following each event in today's events lists.
 
 ## Files
 
-- [src/my-calendar-widgets.php:810](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-widgets.php#L810)
+- [my-calendar-widgets.php:812](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L812)
 ```php
 apply_filters( 'mc_todays_events_after', '</li>' )
 ```

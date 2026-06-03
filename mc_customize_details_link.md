@@ -7,8 +7,8 @@ URL to an event's permalink page.
 add_filter(
    'mc_customize_details_link',
     function(
-        {string} $permalink,
-        {object} $event
+        string $permalink,
+        object $event
     ) {
         // Your code here.
         return $permalink;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$permalink` Link to event details page/permalink.
-- *`{object}`* `$event` Event object.
+- *`string`* `$permalink` Link to event details page/permalink.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` URL.
+`string` URL.
 
 ## Files
 
-- [src/my-calendar-templates.php:1085](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1085)
+- [my-calendar-templates.php:1085](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1085)
 ```php
 apply_filters( 'mc_customize_details_link', $permalink, $event )
 ```

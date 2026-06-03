@@ -7,8 +7,8 @@ Google maps URL.
 add_filter(
    'mc_map_url',
     function(
-        {string} $url,
-        {object} $event
+        string $url,
+        object $event
     ) {
         // Your code here.
         return $url;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$url` Link to event location on Google Maps.
-- *`{object}`* `$event` Event object.
+- *`string`* `$url` Link to event location on Google Maps.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` Link.
+`string` Link.
 
 ## Files
 
-- [src/my-calendar-templates.php:306](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L306)
+- [my-calendar-templates.php:306](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L306)
 ```php
 apply_filters( 'mc_map_url', $map_url, $event )
 ```

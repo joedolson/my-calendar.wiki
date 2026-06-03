@@ -7,8 +7,8 @@ Filter time block output.
 add_filter(
    'mcs_time_block',
     function(
-        {string} $time,
-        {object} $event
+        string $time,
+        object $event
     ) {
         // Your code here.
         return $time;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$time` HTML time block output.
-- *`{object}`* `$event` Event object.
+- *`string`* `$time` HTML time block output.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:91](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L91)
+- [my-calendar-output.php:91](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L91)
 ```php
 apply_filters( 'mcs_time_block', $time, $event )
 ```

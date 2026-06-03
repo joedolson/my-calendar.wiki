@@ -7,8 +7,8 @@ Add custom column table cells to Location Manager.
 add_filter(
    'mc_location_manager_cells',
     function(
-        {string} $custom_location_cells,
-        {object} $location
+        string $custom_location_cells,
+        object $location
     ) {
         // Your code here.
         return $custom_location_cells;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$custom_location_cells` HTML output. Appends HTML in the end column of the location manager table row.
-- *`{object}`* `$location` Locatino object.
+- *`string`* `$custom_location_cells` HTML output. Appends HTML in the end column of the location manager table row.
+- *`object`* `$location` Locatino object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-location-manager.php:489](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-location-manager.php#L489)
+- [my-calendar-location-manager.php:489](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L489)
 ```php
 apply_filters( 'mc_location_manager_cells', '', $location )
 ```

@@ -1,5 +1,5 @@
 
-Customize featured image attributes.
+Attributes added to My Calendar event images. Default `array( 'class' => 'mc-image' )`. See `get_the_post_thumbnail()` docs at WordPress.org.
 
 ## Auto-generated Example
 
@@ -7,8 +7,8 @@ Customize featured image attributes.
 add_filter(
    'mc_post_thumbnail_atts',
     function(
-        {array} $atts,
-        {object} $event = null
+        array $atts,
+        object $event = null
     ) {
         // Your code here.
         return $atts;
@@ -18,23 +18,23 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$atts` Array of attributes passed to `get_the_post_thumbnail`
-- *`{object}`* `$event` Event object.
+- *`array`* `$atts` Array of image attributes.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{array}` Array of image attributes.
+`array` 
 
 ## Files
 
-- [src/my-calendar-templates.php:1798](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1798)
-```php
-apply_filters( 'mc_post_thumbnail_atts', array( 'class' => 'mc-image' ) )
-```
-
-- [src/my-calendar-output.php:803](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L803)
+- [my-calendar-output.php:804](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L804)
 ```php
 apply_filters( 'mc_post_thumbnail_atts', array( 'class' => 'mc-image photo ' . $shape ), $event )
+```
+
+- [my-calendar-templates.php:1799](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1799)
+```php
+apply_filters( 'mc_post_thumbnail_atts', array( 'class' => 'mc-image' ) )
 ```
 
 

@@ -21,7 +21,7 @@ add_filter(
 
 ## Files
 
-- [src/my-calendar-output.php:1471](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1471)
+- [my-calendar-output.php:1474](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1474)
 ```php
 apply_filters( 'mc_execute_the_content', false )
 ```

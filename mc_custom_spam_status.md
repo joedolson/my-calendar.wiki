@@ -7,8 +7,8 @@ Test spam status before Akismet runs. Returns immediately and shortcircuits test
 add_filter(
    'mc_custom_spam_status',
     function(
-        {int} $status,
-        {array} $post
+        int $status,
+        array $post
     ) {
         // Your code here.
         return $status;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$status` Numeric status. 0 for valid, 1 for spam.
-- *`{array}`* `$post` Submitted data from POST.
+- *`int`* `$status` Numeric status. 0 for valid, 1 for spam.
+- *`array`* `$post` Submitted data from POST.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 
-- [src/my-calendar-core.php:1686](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L1686)
+- [my-calendar-core.php:1686](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1686)
 ```php
 apply_filters( 'mc_custom_spam_status', 0, $post )
 ```

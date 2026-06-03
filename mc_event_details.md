@@ -7,10 +7,10 @@ Render custom fields in the admin.
 add_filter(
    'mc_event_details',
     function(
-        {string} $output,
-        {bool} $has_data,
-        {object} $data,
-        {string} $context
+        string $output,
+        bool $has_data,
+        object $data,
+        string $context
     ) {
         // Your code here.
         return $output;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` HTML output. Default empty string.
-- *`{bool}`* `$has_data` If event has data.
-- *`{object}`* `$data` Event object.
-- *`{string}`* `$context` Admin context.
+- *`string`* `$output` HTML output. Default empty string.
+- *`bool`* `$has_data` If event has data.
+- *`object`* `$data` Event object.
+- *`string`* `$context` Admin context.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:1844](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L1844)
+- [my-calendar-event-editor.php:1892](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1892)
 ```php
 apply_filters( 'mc_event_details', '', $has_data, $data, 'admin' )
 ```

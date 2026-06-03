@@ -7,8 +7,8 @@ Filter event notification email body.
 add_filter(
    'mc_event_mail_body',
     function(
-        {string} $body,
-        {array} $details
+        string $body,
+        array $details
     ) {
         // Your code here.
         return $body;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$body` Email body.
-- *`{array}`* `$details` Array of details passed to email function.
+- *`string`* `$body` Email body.
+- *`array`* `$details` Array of details passed to email function.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-core.php:1644](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-core.php#L1644)
+- [my-calendar-core.php:1644](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1644)
 ```php
 apply_filters( 'mc_event_mail_body', mc_get_option( 'event_mail_message' ), $details )
 ```

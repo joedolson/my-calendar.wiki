@@ -7,8 +7,8 @@ Filter fields that `mc_inner_content` runs on in templates.
 add_filter(
    'mc_inner_content_template_fields',
     function(
-        {array} $description_fields,
-        {object} $event
+        array $description_fields,
+        object $event
     ) {
         // Your code here.
         return $description_fields;
@@ -20,16 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$description_fields` Array of template tags containing event description data.
-- *`{object}`* `$event` Event object.
-
-## Returns
-
-`{array}` 
+- *`array`* `$description_fields` Array of template tags containing event description data.
+- *`object`* `$event` Event object.
 
 ## Files
 
-- [src/my-calendar-templates.php:64](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L64)
+- [my-calendar-templates.php:62](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L62)
 ```php
 apply_filters( 'mc_inner_content_template_fields', $description_fields, $event )
 ```

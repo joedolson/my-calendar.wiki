@@ -6,7 +6,7 @@ Length of My Calendar generated excerpts in words. Default 55.
 ```php
 add_filter(
    'mc_excerpt_length',
-    function( {int} $num_words ) {
+    function( int $num_words ) {
         // Your code here.
         return $num_words;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$num_words` Number of words to use.
+- *`int`* `$num_words` Number of words to use.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 
-- [src/my-calendar-templates.php:1649](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1649)
+- [my-calendar-templates.php:1650](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1650)
 ```php
 apply_filters( 'mc_excerpt_length', 55 )
 ```

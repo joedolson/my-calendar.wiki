@@ -7,11 +7,11 @@ Filter URLS that should be refreshed in caches.
 add_filter(
    'mc_cached_pages_to_refresh',
     function(
-        {array} $to_refresh,
-        {string} $action,
-        {array} $data,
-        {int} $event_id,
-        {int} $result
+        array $to_refresh,
+        string $action,
+        array $data,
+        int $event_id,
+        int $result
     ) {
         // Your code here.
         return $to_refresh;
@@ -23,19 +23,19 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$to_refresh` Array of post IDs to clear cache on.
-- *`{string}`* `$action` My Calendar action executing.
-- *`{array}`* `$data` Data passed from event.
-- *`{int}`* `$event_id` Event ID.
-- *`{int}`* `$result` Result of calendar database query.
+- *`array`* `$to_refresh` Array of post IDs to clear cache on.
+- *`string`* `$action` My Calendar action executing.
+- *`array`* `$data` Data passed from event.
+- *`int`* `$event_id` Event ID.
+- *`int`* `$result` Result of calendar database query.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:3825](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L3825)
+- [my-calendar-event-editor.php:3877](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3877)
 ```php
 apply_filters( 'mc_cached_pages_to_refresh', array( $mc_uri_id ), $action, $data, $event_id, $result )
 ```

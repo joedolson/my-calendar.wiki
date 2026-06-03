@@ -7,8 +7,8 @@ Filter the days of the week as used for column headings in grid format.
 add_filter(
    'mc_get_week_days',
     function(
-        {array} $return,
-        {array} $params
+        array $return,
+        array $params
     ) {
         // Your code here.
         return $return;
@@ -20,16 +20,12 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$return` Array of full names and abbreviations.
-- *`{array}`* `$params` Array of parameters for this calendar view.
-
-## Returns
-
-`{array}` 
+- *`array`* `$return` Array of full names and abbreviations.
+- *`array`* `$params` Array of parameters for this calendar view.
 
 ## Files
 
-- [src/includes/date-utilities.php:572](https://github.com/joedolson/my-calendar/blob/master/src/includes/date-utilities.php#L572)
+- [includes/date-utilities.php:571](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L571)
 ```php
 apply_filters( 'mc_get_week_days', $return, $params )
 ```

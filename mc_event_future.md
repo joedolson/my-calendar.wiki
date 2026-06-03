@@ -6,7 +6,7 @@ Execute action before an event will occur.
 ```php
 add_action(
    'mc_event_future',
-    function( {object} $object ) {
+    function( object $object ) {
         // Your code here.
     }
 );
@@ -14,11 +14,11 @@ add_action(
 
 ## Parameters
 
-- *`{object}`* `$object` Event object.
+- *`object`* `$object` Event object.
 
 ## Files
 
-- [src/includes/date-utilities.php:794](https://github.com/joedolson/my-calendar/blob/master/src/includes/date-utilities.php#L794)
+- [includes/date-utilities.php:793](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L793)
 ```php
 do_action( 'mc_event_future', $event )
 ```

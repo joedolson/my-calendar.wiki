@@ -7,8 +7,8 @@ Filter whether a personal event is visible.
 add_filter(
    'mc_user_can_see_this_event',
     function(
-        {bool} $can_see,
-        {object} $event
+        bool $can_see,
+        object $event
     ) {
         // Your code here.
         return $can_see;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$can_see` true if the event should be shown.
-- *`{object}`* `$event` Event object.
+- *`bool`* `$can_see` true if the event should be shown.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/includes/conditionals.php:291](https://github.com/joedolson/my-calendar/blob/master/src/includes/conditionals.php#L291)
+- [includes/conditionals.php:291](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L291)
 ```php
 apply_filters( 'mc_user_can_see_this_event', $can_see, $event )
 ```

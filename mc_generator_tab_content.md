@@ -7,8 +7,8 @@ Insert a tab panel into the shortcode generator tabs.
 add_filter(
    'mc_generator_tab_content',
     function(
-        {string} $tabs,
-        {array} $data
+        string $tabs,
+        array $data
     ) {
         // Your code here.
         return $tabs;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$tabs` Tab HTML content.
-- *`{array}`* `$data` Data from last generator submission.
+- *`string`* `$tabs` Tab HTML content.
+- *`array`* `$data` Data from last generator submission.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-generator.php:190](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-generator.php#L190)
+- [my-calendar-generator.php:190](https://github.com/joedolson/my-calendar/blob/master/my-calendar-generator.php#L190)
 ```php
 apply_filters( 'mc_generator_tab_content', '', $data )
 ```

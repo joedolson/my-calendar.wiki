@@ -7,8 +7,8 @@ Filter template tag array and add image data. Runs before other template tags ar
 add_filter(
    'mc_filter_image_data',
     function(
-        {array} $e,
-        {object} $event
+        array $e,
+        object $event
     ) {
         // Your code here.
         return $e;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$e` Array to hold event template tags.
-- *`{object}`* `$event` Event object.
+- *`array`* `$e` Array to hold event template tags.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{array}` Template tag array.
+`array` Template tag array.
 
 ## Files
 
-- [src/my-calendar-templates.php:594](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L594)
+- [my-calendar-templates.php:594](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L594)
 ```php
 apply_filters( 'mc_filter_image_data', $e, $event )
 ```

@@ -7,8 +7,8 @@ Filter registration status of event. Default empty.
 add_filter(
    'mc_registration_state',
     function(
-        {string} $status,
-        {object} $event
+        string $status,
+        object $event
     ) {
         // Your code here.
         return $status;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$status` String.
-- *`{object}`* `$event` My Calendar event object.
+- *`string`* `$status` String.
+- *`object`* `$event` My Calendar event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/templates/legacy-functions.php:245](https://github.com/joedolson/my-calendar/blob/master/src/templates/legacy-functions.php#L245)
+- [templates/legacy-functions.php:245](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L245)
 ```php
 apply_filters( 'mc_registration_state', '', $event )
 ```

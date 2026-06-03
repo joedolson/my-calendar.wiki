@@ -6,24 +6,24 @@ Replace the list footer for today's events lists. Default value `</ul>`.
 ```php
 add_filter(
    'mc_todays_events_footer',
-    function( {string} ) {
+    function( string ) {
         // Your code here.
-        return {string};
+        return string;
     }
 );
 ```
 
 ## Parameters
 
-- `{string}` $header Existing today's events header HTML. Other variable names: `$footer`
+- `string` $header Existing today's events header HTML. Other variable names: `$footer`
 
 ## Returns
 
-`{string}` List header HTML.
+`string` List header HTML.
 
 ## Files
 
-- [src/my-calendar-widgets.php:869](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-widgets.php#L869)
+- [my-calendar-widgets.php:871](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L871)
 ```php
 apply_filters( 'mc_todays_events_footer', $footer )
 ```

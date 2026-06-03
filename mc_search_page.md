@@ -6,7 +6,7 @@ Filter the target action URL for search query form. Should target a page with a 
 ```php
 add_filter(
    'mc_search_page',
-    function( {string} $url ) {
+    function( string $url ) {
         // Your code here.
         return $url;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$url` Target URL.
+- *`string`* `$url` Target URL.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:2732](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2732)
+- [my-calendar-output.php:2736](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2736)
 ```php
 apply_filters( 'mc_search_page', $url )
 ```

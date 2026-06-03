@@ -1,5 +1,5 @@
 
-Filter date format in main calendar view.
+End date format used in 'date', 'datespan', and 'multidate' template tags. Default from My Calendar settings.
 
 ## Auto-generated Example
 
@@ -7,12 +7,12 @@ Filter date format in main calendar view.
 add_filter(
    'mc_date_format',
     function(
-        {string} $date_format,
-        {string} $format,
-        {string} $time = null
+        string $format,
+        string $format,
+        string $time = null
     ) {
         // Your code here.
-        return $date_format;
+        return $format;
     },
     10,
     2
@@ -21,29 +21,29 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$date_format` Date format in PHP date format structure.
-- *`{string}`* `$format` Current view format.
-- *`{string}`* `$time` Current view time frame.
+- *`string`* `$format` Date Format in PHP date format.
+- *`string`* `$format` Current view format.
+- *`string`* `$time` Current view time frame.
 
 ## Returns
 
-`{string}` Date format.
+`string` 
 
 ## Files
 
-- [src/my-calendar-templates.php:1536](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1536)
+- [my-calendar-output.php:2023](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2023)
+```php
+apply_filters( 'mc_date_format', $date_format, $params['format'], $params['time'] )
+```
+
+- [my-calendar-templates.php:1537](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1537)
 ```php
 apply_filters( 'mc_date_format', mc_date_format(), 'date_span_begin' )
 ```
 
-- [src/my-calendar-templates.php:1547](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1547)
+- [my-calendar-templates.php:1548](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1548)
 ```php
 apply_filters( 'mc_date_format', mc_date_format(), 'date_span_end' )
-```
-
-- [src/my-calendar-output.php:2019](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2019)
-```php
-apply_filters( 'mc_date_format', $date_format, $params['format'], $params['time'] )
 ```
 
 

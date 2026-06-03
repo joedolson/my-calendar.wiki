@@ -7,8 +7,8 @@ Filter the HTML output for a category icon.
 add_filter(
    'mc_category_icon',
     function(
-        {string} $image,
-        {object} $event
+        string $image,
+        object $event
     ) {
         // Your code here.
         return $image;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$image` Image HTML.
-- *`{object}`* `$event` Event object.
+- *`string`* `$image` Image HTML.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-categories.php:1545](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-categories.php#L1545)
+- [my-calendar-categories.php:1548](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1548)
 ```php
 apply_filters( 'mc_category_icon', $image, $event_or_category )
 ```

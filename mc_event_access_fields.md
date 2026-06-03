@@ -7,9 +7,9 @@ Custom fields after event accessibility selections.
 add_filter(
    'mc_event_access_fields',
     function(
-        {string} $output,
-        {bool} $has_data,
-        {object} $data
+        string $output,
+        bool $has_data,
+        object $data
     ) {
         // Your code here.
         return $output;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` HTML output.
-- *`{bool}`* `$has_data` Has Data.
-- *`{object}`* `$data` Event object.
+- *`string`* `$output` HTML output.
+- *`bool`* `$has_data` Has Data.
+- *`object`* `$data` Event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:1440](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L1440)
+- [my-calendar-event-editor.php:1487](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1487)
 ```php
 apply_filters( 'mc_event_access_fields', '', $has_data, $data )
 ```

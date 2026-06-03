@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/includes/urls.php:119](https://github.com/joedolson/my-calendar/blob/master/src/includes/urls.php#L119)
+- [includes/urls.php:119](https://github.com/joedolson/my-calendar/blob/master/includes/urls.php#L119)
 ```php
 apply_filters( 'mc_modify_day_uri', $mini_uri, $args )
 ```

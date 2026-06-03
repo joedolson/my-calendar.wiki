@@ -7,9 +7,9 @@ Container for custom fields inserted after the event title field.
 add_filter(
    'mc_insert_custom_fields',
     function(
-        {string} $output,
-        {bool} $has_data,
-        {object} $data
+        string $output,
+        bool $has_data,
+        object $data
     ) {
         // Your code here.
         return $output;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` Output HTML.
-- *`{bool}`* `$has_data` Has data.
-- *`{object}`* `$data` Event object.
+- *`string`* `$output` Output HTML.
+- *`bool`* `$has_data` Has data.
+- *`object`* `$data` Event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:1702](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L1702)
+- [my-calendar-event-editor.php:1750](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1750)
 ```php
 apply_filters( 'mc_insert_custom_fields', '', $has_data, $data )
 ```

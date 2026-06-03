@@ -7,8 +7,8 @@ Should the number of the week (1-52) appear in the calendar grid.
 add_filter(
    'mc_show_week_number',
     function(
-        {bool} $show,
-        {array} $params
+        bool $show,
+        array $params
     ) {
         // Your code here.
         return $show;
@@ -20,21 +20,21 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$show` `true` to add a column with the week number.
-- *`{array}`* `$params` Calendar view arguments.
+- *`bool`* `$show` `true` to add a column with the week number.
+- *`array`* `$params` Calendar view arguments.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-output.php:1794](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1794)
+- [my-calendar-output.php:1797](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1797)
 ```php
 apply_filters( 'mc_show_week_number', false, $params )
 ```
 
-- [src/my-calendar-output.php:2504](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2504)
+- [my-calendar-output.php:2508](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2508)
 ```php
 apply_filters( 'mc_show_week_number', false, $args )
 ```

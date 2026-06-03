@@ -7,9 +7,9 @@ Execute an action when a location is saved.
 add_filter(
    'mc_save_location',
     function(
-        {int|false} $results,
-        {array} $add,
-        {array} $post
+        int|false $results,
+        array $add,
+        array $post
     ) {
         // Your code here.
         return $results;
@@ -21,9 +21,9 @@ add_filter(
 
 ## Parameters
 
-- *`{int|false}`* `$results` Result of database insertion. Row ID or false.
-- *`{array}`* `$add` Array of location parameters to add.
-- *`{array}`* `$post` POST array.
+- *`int|false`* `$results` Result of database insertion. Row ID or false.
+- *`array`* `$add` Array of location parameters to add.
+- *`array`* `$post` POST array.
 
 ## Returns
 
@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/my-calendar-locations.php:355](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-locations.php#L355)
+- [my-calendar-locations.php:355](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L355)
 ```php
 apply_filters( 'mc_save_location', $insert_id, $add, $post )
 ```

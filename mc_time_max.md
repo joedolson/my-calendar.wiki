@@ -6,7 +6,7 @@ Set the latest time an event can be scheduled for.
 ```php
 add_filter(
    'mc_time_max',
-    function( {string} $max ) {
+    function( string $max ) {
         // Your code here.
         return $max;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$max` Time string. Default 00:00.
+- *`string`* `$max` Time string. Default 00:00.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:2897](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L2897)
+- [my-calendar-event-editor.php:2949](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2949)
 ```php
 apply_filters( 'mc_time_max', '00:00' )
 ```

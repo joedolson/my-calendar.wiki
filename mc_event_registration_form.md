@@ -7,10 +7,10 @@ Filter event registration form for event input.
 add_filter(
    'mc_event_registration_form',
     function(
-        {string} $form,
-        {bool} $has_data,
-        {object} $data,
-        {string} $context
+        string $form,
+        bool $has_data,
+        object $data,
+        string $context
     ) {
         // Your code here.
         return $form;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$form` Default form HTML output.
-- *`{bool}`* `$has_data` If this event has data.
-- *`{object}`* `$data` Event object.
-- *`{string}`* `$context` Admin context.
+- *`string`* `$form` Default form HTML output.
+- *`bool`* `$has_data` If this event has data.
+- *`object`* `$data` Event object.
+- *`string`* `$context` Admin context.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:3093](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L3093)
+- [my-calendar-event-editor.php:3145](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3145)
 ```php
 apply_filters( 'mc_event_registration_form', $form, $has_data, $data, 'admin' )
 ```

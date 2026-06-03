@@ -7,8 +7,8 @@ Filter to enable or disable avatars.
 add_filter(
    'mc_use_avatars',
     function(
-        {bool} $avatars,
-        {object} $event
+        bool $avatars,
+        object $event
     ) {
         // Your code here.
         return $avatars;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$avatars` false to disable avatars.
-- *`{object}`* `$event` My Calendar event object.
+- *`bool`* `$avatars` false to disable avatars.
+- *`object`* `$event` My Calendar event object.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/my-calendar-templates.php:2039](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L2039)
+- [my-calendar-templates.php:2043](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2043)
 ```php
 apply_filters( 'mc_use_avatars', true, $event )
 ```

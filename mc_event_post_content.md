@@ -7,9 +7,9 @@ Filter single event content prior to running shortcodes.
 add_filter(
    'mc_event_post_content',
     function(
-        {string} $new_content,
-        {string} $content,
-        {WP_Post} $post
+        string $new_content,
+        string $content,
+        WP_Post $post
     ) {
         // Your code here.
         return $new_content;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$new_content` Event content with event shortcode appended.
-- *`{string}`* `$content` Original event content.
-- *`{WP_Post}`* `$post` Post object.
+- *`string`* `$new_content` Event content with event shortcode appended.
+- *`string`* `$content` Original event content.
+- *`WP_Post`* `$post` Post object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:1459](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1459)
+- [my-calendar-output.php:1462](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1462)
 ```php
 apply_filters( 'mc_event_post_content', $new_content, $content, $post )
 ```

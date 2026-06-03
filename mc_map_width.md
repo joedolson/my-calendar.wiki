@@ -7,8 +7,8 @@ Default map width. Default value `100%`.
 add_filter(
    'mc_map_width',
     function(
-        {string} $width,
-        {object} $event
+        string $width,
+        object $event
     ) {
         // Your code here.
         return $width;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$width` Width parameter passed to map container style attribute.
-- *`{object}`* `$event` Event or location object containing location information.
+- *`string`* `$width` Width parameter passed to map container style attribute.
+- *`object`* `$event` Event or location object containing location information.
 
 ## Returns
 
-`{string}` Value.
+`string` Value.
 
 ## Files
 
-- [src/my-calendar-templates.php:1384](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1384)
+- [my-calendar-templates.php:1384](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1384)
 ```php
 apply_filters( 'mc_map_width', '100%', $event )
 ```

@@ -7,10 +7,10 @@ Main heading level. Default `h2`.
 add_filter(
    'mc_heading_level',
     function(
-        {string} $hlevel,
-        {string} $format,
-        {string} $time,
-        {string} $template
+        string $hlevel,
+        string $format,
+        string $time,
+        string $template
     ) {
         // Your code here.
         return $hlevel;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$hlevel` Main heading level.
-- *`{string}`* `$format` Current view format.
-- *`{string}`* `$time` Current view time frame.
-- *`{string}`* `$template` Current view template.
+- *`string`* `$hlevel` Main heading level.
+- *`string`* `$format` Current view format.
+- *`string`* `$time` Current view time frame.
+- *`string`* `$template` Current view template.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:1868](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L1868)
+- [my-calendar-output.php:1871](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1871)
 ```php
 apply_filters( 'mc_heading_level', 'h2', $params['format'], $params['time'], $template )
 ```

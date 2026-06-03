@@ -7,10 +7,10 @@ Filter event classes.
 add_filter(
    'mc_event_classes',
     function(
-        {array} $classes,
-        {object} $event,
-        {string} $uid,
-        {string} $type
+        array $classes,
+        object $event,
+        string $uid,
+        string $type
     ) {
         // Your code here.
         return $classes;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$classes` Array of classes for event.
-- *`{object}`* `$event` Event object.
-- *`{string}`* `$uid` Unique ID for this event.
-- *`{string}`* `$type` View type.
+- *`array`* `$classes` Array of classes for event.
+- *`object`* `$event` Event object.
+- *`string`* `$uid` Unique ID for this event.
+- *`string`* `$type` View type.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-output.php:970](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L970)
+- [my-calendar-output.php:972](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L972)
 ```php
 apply_filters( 'mc_event_classes', array_unique( $classes ), $event, $uid, $type )
 ```

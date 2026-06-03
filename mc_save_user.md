@@ -7,8 +7,8 @@ Execute action when saving My Calendar data in a user profile.
 add_action(
    'mc_save_user',
     function(
-        {object} $int,
-        {array} $_POST
+        object $int,
+        array $_POST
     ) {
         // Your code here.
     },
@@ -19,12 +19,12 @@ add_action(
 
 ## Parameters
 
-- *`{object}`* `$int` Edited user ID.
-- *`{array}`* `$_POST` POST data.
+- *`object`* `$int` Edited user ID.
+- *`array`* `$_POST` POST data.
 
 ## Files
 
-- [src/my-calendar-categories.php:1049](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-categories.php#L1049)
+- [my-calendar-categories.php:1052](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1052)
 ```php
 do_action( 'mc_save_user', $edit_id, $_POST )
 ```

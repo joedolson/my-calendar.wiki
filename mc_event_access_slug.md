@@ -6,7 +6,7 @@ Filter event access taxonomy slug. Default 'mc-event-access'.
 ```php
 add_filter(
    'mc_event_access_slug',
-    function( {string} $slug ) {
+    function( string $slug ) {
         // Your code here.
         return $slug;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$slug` Default slug.
+- *`string`* `$slug` Default slug.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/includes/post-types.php:393](https://github.com/joedolson/my-calendar/blob/master/src/includes/post-types.php#L393)
+- [includes/post-types.php:393](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L393)
 ```php
 apply_filters( 'mc_event_access_slug', 'mc-event-access' )
 ```

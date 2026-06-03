@@ -7,8 +7,8 @@ Filter individual display output items. Variable filter name based on `array( 'c
 add_filter(
    'mc_event_detail_',
     function(
-        {string} $details,
-        {object} $event
+        string $details,
+        object $event
     ) {
         // Your code here.
         return $details;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$details` HTML content for section.
-- *`{object}`* `$event` My Calendar event object.
+- *`string`* `$details` HTML content for section.
+- *`object`* `$event` My Calendar event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/templates/legacy-functions.php:327](https://github.com/joedolson/my-calendar/blob/master/src/templates/legacy-functions.php#L327)
+- [templates/legacy-functions.php:327](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L327)
 ```php
 apply_filters( 'mc_event_detail_' . sanitize_title( $value ), ${$value}, $event )
 ```

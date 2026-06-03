@@ -6,7 +6,7 @@ Filter arguments used to display the calendar grid view for admins.
 ```php
 add_filter(
    'mc_filter_admin_grid_args',
-    function( {array} $calendar ) {
+    function( array $calendar ) {
         // Your code here.
         return $calendar;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$calendar` Calendar display arguments.
+- *`array`* `$calendar` Calendar display arguments.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-event-manager.php:413](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-manager.php#L413)
+- [my-calendar-event-manager.php:413](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L413)
 ```php
 apply_filters( 'mc_filter_admin_grid_args', $calendar )
 ```

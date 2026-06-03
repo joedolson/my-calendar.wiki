@@ -7,8 +7,8 @@ Filter the starting day for the [my_calendar] shortcode.
 add_filter(
    'mc_filter_day',
     function(
-        {int} $day,
-        {array} Shortcode
+        int $day,
+        array $params
     ) {
         // Your code here.
         return $day;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$day` An integer between 1 and 31.
-- *`{array}`* `Shortcode` parameters.
+- *`int`* `$day` An integer between 1 and 31.
+- *`array`* `$params` Shortcode parameters.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 
-- [src/my-calendar-output.php:2646](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L2646)
+- [my-calendar-output.php:2650](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2650)
 ```php
 apply_filters( 'mc_filter_day', $shortcode_day, $params )
 ```

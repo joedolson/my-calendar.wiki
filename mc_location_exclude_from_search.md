@@ -6,7 +6,7 @@ Should location posts be excluded from search? Default true.
 ```php
 add_filter(
    'mc_location_exclude_from_search',
-    function( {bool} $exclude ) {
+    function( bool $exclude ) {
         // Your code here.
         return $exclude;
     }
@@ -15,15 +15,15 @@ add_filter(
 
 ## Parameters
 
-- *`{bool}`* `$exclude` True to exclude.
+- *`bool`* `$exclude` True to exclude.
 
 ## Returns
 
-`{bool}` 
+`bool` 
 
 ## Files
 
-- [src/includes/post-types.php:106](https://github.com/joedolson/my-calendar/blob/master/src/includes/post-types.php#L106)
+- [includes/post-types.php:106](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L106)
 ```php
 apply_filters( 'mc_location_exclude_from_search', true )
 ```

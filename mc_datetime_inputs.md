@@ -7,10 +7,10 @@ Filter My Calendar default date/time inputs.
 add_filter(
    'mc_datetime_inputs',
     function(
-        {string} $output,
-        {bool} $has_data,
-        {object} $data,
-        {string} $context
+        string $output,
+        bool $has_data,
+        object $data,
+        string $context
     ) {
         // Your code here.
         return $output;
@@ -22,18 +22,18 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$output` HTML output.
-- *`{bool}`* `$has_data` If event has data.
-- *`{object}`* `$data` Event object.
-- *`{string}`* `$context` Admin context.
+- *`string`* `$output` HTML output.
+- *`bool`* `$has_data` If event has data.
+- *`object`* `$data` Event object.
+- *`string`* `$context` Admin context.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:1756](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L1756)
+- [my-calendar-event-editor.php:1804](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1804)
 ```php
 apply_filters( 'mc_datetime_inputs', '', $has_data, $data, 'admin' )
 ```

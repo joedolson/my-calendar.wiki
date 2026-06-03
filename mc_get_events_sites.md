@@ -7,8 +7,8 @@ Filter site parameter in queries on a multisite network. Allows a query to show 
 add_filter(
    'mc_get_events_sites',
     function(
-        {array} $site,
-        {array} $args
+        array $site,
+        array $args
     ) {
         // Your code here.
         return $site;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$site` Array of sites or a single site if displaying events from a different site on the network.
-- *`{array}`* `$args` Shortcode arguments.
+- *`array`* `$site` Array of sites or a single site if displaying events from a different site on the network.
+- *`array`* `$args` Shortcode arguments.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-events.php:257](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L257)
+- [my-calendar-events.php:257](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L257)
 ```php
 apply_filters( 'mc_get_events_sites', $site, $args )
 ```

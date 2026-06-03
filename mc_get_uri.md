@@ -7,9 +7,9 @@ Link to the My Calendar main calendar view.
 add_filter(
    'mc_get_uri',
     function(
-        {string} $link,
-        {object|string|bool} $event,
-        {array} $args
+        string $link,
+        object|string|bool $event,
+        array $args
     ) {
         // Your code here.
         return $link;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$link` String to return if event link is expired.
-- *`{object|string|bool}`* `$event` Event object, string requesting boolean result, or boolean false.
-- *`{array}`* `$args` Current view arguments. (Optional).
+- *`string`* `$link` String to return if event link is expired.
+- *`object|string|bool`* `$event` Event object, string requesting boolean result, or boolean false.
+- *`array`* `$args` Current view arguments. (Optional).
 
 ## Returns
 
-`{string}` URL.
+`string` URL.
 
 ## Files
 
-- [src/my-calendar-templates.php:1134](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-templates.php#L1134)
+- [my-calendar-templates.php:1134](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1134)
 ```php
 apply_filters( 'mc_get_uri', $uri, $event, $args )
 ```

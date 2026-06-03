@@ -7,8 +7,8 @@ Template for outputting search results. Default `<strong>{date}</strong> {title}
 add_filter(
    'mc_search_template',
     function(
-        {string} $template,
-        {string|array} $term
+        string $template,
+        string|array $term
     ) {
         // Your code here.
         return $template;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$template` String with HTML and template tags.
-- *`{string|array}`* `$term` The search query arguments. Can be a string or an array of search parameters.
+- *`string`* `$template` String with HTML and template tags.
+- *`string|array`* `$term` The search query arguments. Can be a string or an array of search parameters.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-search.php:116](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-search.php#L116)
+- [my-calendar-search.php:116](https://github.com/joedolson/my-calendar/blob/master/my-calendar-search.php#L116)
 ```php
 apply_filters( 'mc_search_template', $template_pre_filter, $term )
 ```

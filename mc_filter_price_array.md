@@ -7,8 +7,8 @@ Filter My Tickets pricing array for a single ticket.
 add_filter(
    'mc_filter_price_array',
     function(
-        {array} $title_array,
-        {int} $ticket_id
+        array $title_array,
+        int $ticket_id
     ) {
         // Your code here.
         return $title_array;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$title_array` Pricing array for one Tribe ticket.
-- *`{int}`* `$ticket_id` Tribe ticket ID.
+- *`array`* `$title_array` Pricing array for one Tribe ticket.
+- *`int`* `$ticket_id` Tribe ticket ID.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/includes/tribe.php:360](https://github.com/joedolson/my-calendar/blob/master/src/includes/tribe.php#L360)
+- [includes/tribe.php:359](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L359)
 ```php
 apply_filters( 'mc_filter_price_array', $title_array, $ticket_id )
 ```

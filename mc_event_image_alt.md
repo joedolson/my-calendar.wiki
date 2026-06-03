@@ -7,8 +7,8 @@ Customize alt attribute for an event featured image that is not attached to a po
 add_filter(
    'mc_event_image_alt',
     function(
-        {string} $alt,
-        {object} $event
+        string $alt,
+        object $event
     ) {
         // Your code here.
         return $alt;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{string}`* `$alt` Empty string or user submitted alt attribute.
-- *`{object}`* `$event` Event object.
+- *`string`* `$alt` Empty string or user submitted alt attribute.
+- *`object`* `$event` Event object.
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-output.php:824](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-output.php#L824)
+- [my-calendar-output.php:825](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L825)
 ```php
 apply_filters( 'mc_event_image_alt', $alt, $event )
 ```

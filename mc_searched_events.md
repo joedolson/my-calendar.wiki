@@ -7,8 +7,8 @@ Filter search events.
 add_filter(
    'mc_searched_events',
     function(
-        {array} $event_array,
-        {array} $args
+        array $event_array,
+        array $args
     ) {
         // Your code here.
         return $event_array;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$event_array` Array of found event objects.
-- *`{array}`* `$args` Search query arguments.
+- *`array`* `$event_array` Array of found event objects.
+- *`array`* `$args` Search query arguments.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-events.php:647](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-events.php#L647)
+- [my-calendar-events.php:647](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L647)
 ```php
 apply_filters( 'mc_searched_events', $event_array, $args )
 ```

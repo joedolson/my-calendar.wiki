@@ -7,8 +7,8 @@ Filter the arguments used to generate upcoming events for a location. Default ['
 add_filter(
    'mc_display_location_events',
     function(
-        {array} $args,
-        {object} $location
+        array $args,
+        object $location
     ) {
         // Your code here.
         return $args;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{array}`* `$args` Array of upcoming events arguments.
-- *`{object}`* `$location` Location object.
+- *`array`* `$args` Array of upcoming events arguments.
+- *`object`* `$location` Location object.
 
 ## Returns
 
-`{array}` 
+`array` 
 
 ## Files
 
-- [src/my-calendar-locations.php:1874](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-locations.php#L1874)
+- [my-calendar-locations.php:1874](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1874)
 ```php
 apply_filters( 'mc_display_location_events', $args, $location )
 ```

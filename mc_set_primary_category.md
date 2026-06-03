@@ -7,9 +7,9 @@ Filter primary category decision. Primary category is normally the alphabeticall
 add_filter(
    'mc_set_primary_category',
     function(
-        {int} $primary,
-        {array} $cats,
-        {array} $post
+        int $primary,
+        array $cats,
+        array $post
     ) {
         // Your code here.
         return $primary;
@@ -21,17 +21,17 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$primary` Primary category ID.
-- *`{array}`* `$cats` All selected categories.
-- *`{array}`* `$post` Submitted query.
+- *`int`* `$primary` Primary category ID.
+- *`array`* `$cats` All selected categories.
+- *`array`* `$post` Submitted query.
 
 ## Returns
 
-`{int}` 
+`int` 
 
 ## Files
 
-- [src/my-calendar-event-editor.php:2390](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-event-editor.php#L2390)
+- [my-calendar-event-editor.php:2438](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2438)
 ```php
 apply_filters( 'mc_set_primary_category', $primary, $cats, $post )
 ```

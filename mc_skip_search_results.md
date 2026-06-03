@@ -7,8 +7,8 @@ Number of results to skip. Default `0`. Used for pagination.
 add_filter(
    'mc_skip_search_results',
     function(
-        {int} $after,
-        string {string}
+        int $after,
+        string string
     ) {
         // Your code here.
         return $after;
@@ -20,16 +20,16 @@ add_filter(
 
 ## Parameters
 
-- *`{int}`* `$after` Number of results to skip.
-- *`string`* `{string}` $context 'advanced' for advanced search results. Other variable names: `$advanced`
+- *`int`* `$after` Number of results to skip.
+- *`string`* `string` $context 'advanced' for advanced search results. Other variable names: `$advanced`
 
 ## Returns
 
-`{string}` 
+`string` 
 
 ## Files
 
-- [src/my-calendar-search.php:74](https://github.com/joedolson/my-calendar/blob/master/src/my-calendar-search.php#L74)
+- [my-calendar-search.php:74](https://github.com/joedolson/my-calendar/blob/master/my-calendar-search.php#L74)
 ```php
 apply_filters( 'mc_skip_search_results', 0, 'advanced' )
 ```
