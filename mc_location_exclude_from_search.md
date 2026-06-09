@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:106](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L106)
+- [includes/post-types.php:115](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L115)
 ```php
 apply_filters( 'mc_location_exclude_from_search', true )
 ```

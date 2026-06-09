@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:269](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L269)
+- [includes/post-types.php:278](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L278)
 ```php
 apply_filters( 'mc_has_feeds', false, $key )
 ```

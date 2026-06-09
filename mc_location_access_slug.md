@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:417](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L417)
+- [includes/post-types.php:426](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L426)
 ```php
 apply_filters( 'mc_location_access_slug', 'mc-location-access' )
 ```

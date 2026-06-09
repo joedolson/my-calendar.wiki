@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:326](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L326)
+- [includes/post-types.php:335](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L335)
 ```php
 apply_filters( 'mc_autoclose_comments', true, $post )
 ```

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:258](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L258)
+- [includes/post-types.php:267](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L267)
 ```php
 apply_filters( 'mc_event_slug', $key )
 ```

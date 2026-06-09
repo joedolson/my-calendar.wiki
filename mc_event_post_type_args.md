@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:121](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L121)
+- [includes/post-types.php:130](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L130)
 ```php
 apply_filters( 'mc_event_post_type_args', $arguments )
 ```
