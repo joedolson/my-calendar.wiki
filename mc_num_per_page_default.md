@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/screen-options.php:150](https://github.com/joedolson/my-calendar/blob/master/includes/screen-options.php#L150)
+- [includes/screen-options.php:151](https://github.com/joedolson/my-calendar/blob/master/includes/screen-options.php#L151)
 ```php
 apply_filters( 'mc_num_per_page_default', 50 )
 ```

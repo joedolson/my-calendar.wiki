@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-categories.php:558](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L558)
+- [my-calendar-categories.php:563](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L563)
 ```php
 apply_filters( 'mc_category_fields', '', $cur_cat )
 ```
