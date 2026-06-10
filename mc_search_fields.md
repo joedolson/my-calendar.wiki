@@ -1,21 +1,21 @@
 
-Customize the MATCH fields for a MyISAM boolean search query.
+Customize admin search MATCH columns when db is MyISAM.
 
 ## Auto-generated Example
 
 ```php
 add_filter(
    'mc_search_fields',
-    function( string $values ) {
+    function( string $fields ) {
         // Your code here.
-        return $values;
+        return $fields;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$values` Comma-separated list of columns.
+- *`string`* `$fields` Comma-separated list of column names.
 
 ## Returns
 
@@ -28,14 +28,14 @@ add_filter(
 apply_filters( 'mc_search_fields', 'location_label' )
 ```
 
-- [my-calendar-location-manager.php:288](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L288)
-```php
-apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,location_region,location_country,location_street,location_street2,location_phone' )
-```
-
 - [my-calendar-limits.php:39](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L39)
 ```php
 apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
+```
+
+- [my-calendar-location-manager.php:288](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L288)
+```php
+apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,location_region,location_country,location_street,location_street2,location_phone' )
 ```
 
 
