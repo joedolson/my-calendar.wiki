@@ -11,7 +11,7 @@
 - [`_template_paths`](_template_paths) Allow ordered list of template paths to be amended.
 - [`get_template_part_{$slug}`](get_template_part_{$slug})
 
-## class-my-calendar-today-widget.php
+## class-my-calendar-simple-search.php
 
 - [`widget_title`](widget_title)
 
@@ -77,13 +77,16 @@
 
 - [`mc_custom_template`](mc_custom_template) Filter My Calendar view output. Returning any content will shortcircuit drawing event output.
 - [`mc_default_output_order`](mc_default_output_order) Filter the order in which event template display elements are appended.
+- [`mc_details_grid_link`](mc_details_grid_link) Filter link to event details in grid.
 - [`mc_event_content`](mc_event_content) Filter details output.
 - [`mc_event_detail_`](mc_event_detail_) Filter individual display output items. Variable filter name based on `array( 'close', 'inner_title', 'list_title', 'time_html', 'img', 'description', 'short', 'location', 'access', 'link', 'status', 'tickets', 'author', 'host', 'sharing', 'return' );`
 - [`mc_event_upcoming`](mc_event_upcoming) Filter upcoming events list item output.
 - [`mc_event_upcoming_after`](mc_event_upcoming_after) Closing elements for today's events list items. Default `</li>`.
 - [`mc_event_upcoming_before`](mc_event_upcoming_before) Opening elements for today's events list items. Default `<li class="$classes">`.
 - [`mc_heading_level_list`](mc_heading_level_list) Filter list event heading level. Default 'h3'.
+- [`mc_inner_content`](mc_inner_content) Filter event content inside wrapper.
 - [`mc_registration_state`](mc_registration_state) Filter registration status of event. Default empty.
+- [`mc_return_uri`](mc_return_uri) Filter URL appended on single event view to return to calendar.
 - [`mc_use_custom_template`](mc_use_custom_template) Filter My Calendar view template.
 
 ## my-calendar-access-terms.php
@@ -163,7 +166,6 @@
 - [`mc_event_details`](mc_event_details) Render custom fields in the admin.
 - [`mc_event_notices`](mc_event_notices) Filter notices. This is really handled and used as an action, but is still labeled a filter for backwards compatibility.
 - [`mc_event_permalink_slug`](mc_event_permalink_slug) Filter the permalink slug for My Calendar events. Return value will be run through `sanitize_title()`.
-- [`mc_event_registration`](mc_event_registration) Filter event registration fields.
 - [`mc_event_registration_form`](mc_event_registration_form) Filter event registration form for event input.
 - [`mc_event_saved_message`](mc_event_saved_message) Filter message returned to user after saving an event.
 - [`mc_fields_required`](mc_fields_required) Generate errors for required fields.
@@ -183,6 +185,7 @@
 - [`mc_transition_event`](mc_transition_event) Execute an action when an event changes status.
 - [`mc_twitter_text`](mc_twitter_text)
 - [`mc_update_event_post`](mc_update_event_post) Execute action when an event's post is updated.
+- [`mc_use_permalinks`](mc_use_permalinks) Check whether permalinks are enabled.
 - [`mcs_check_conflicts`](mcs_check_conflicts) Filter the results of a check for time/location conflicts.
 
 ## my-calendar-event-manager.php
@@ -221,6 +224,7 @@
 
 ## my-calendar-group-manager.php
 
+- [`mc_event_registration`](mc_event_registration) Filter event registration fields.
 - [`mc_groups_pre_checkdata`](mc_groups_pre_checkdata) Filter posted event group data prior to running event data checks.
 - [`mc_save_grouped_events`](mc_save_grouped_events) Run action when a group of events are saved.
 - [`mc_update_group_data`](mc_update_group_data) Filter calendar update data before saving an individual event when managing groups.
@@ -263,7 +267,7 @@
 - [`mc_modify_location`](mc_modify_location) Executed an action when a location is modified.
 - [`mc_order_location_fields`](mc_order_location_fields) Filter available custom fields & set display order.
 - [`mc_save_location`](mc_save_location) Execute an action when a location is saved.
-- [`mc_search_fields`](mc_search_fields) Customize admin search MATCH columns when db is MyISAM.
+- [`mc_search_fields`](mc_search_fields) Customize the MATCH fields for a MyISAM boolean search query.
 - [`mc_update_location_post`](mc_update_location_post) Executed an action when a location post is updated.
 
 ## my-calendar-migrate.php
@@ -390,7 +394,6 @@
 - [`mc_date_utc_format`](mc_date_utc_format) End date format used in 'date_end_utc'. Default from My Calendar settings.
 - [`mc_daterange_begin_format`](mc_daterange_begin_format) Start date format used in 'date' and 'daterange' template tags. Fallback value for `datespan`. Default from My Calendar settings.
 - [`mc_daterange_end_format`](mc_daterange_end_format) End date format used in 'enddate' and 'daterange' template tags. Default from My Calendar settings.
-- [`mc_details_grid_link`](mc_details_grid_link) Filter link to event details in grid.
 - [`mc_details_template`](mc_details_template) Filter template for the `{details}` output. Default: `Details about {title}`.
 - [`mc_event_expired`](mc_event_expired) Execute action once an event is over.
 - [`mc_event_expired_link`](mc_event_expired_link) Link to return if an event's link has expired. Default empty string.
@@ -404,7 +407,6 @@
 - [`mc_get_uri`](mc_get_uri) Link to the My Calendar main calendar view.
 - [`mc_gmap_html`](mc_gmap_html) Source HTML for generating a map of calendar locations.
 - [`mc_hcard`](mc_hcard) Filter location hcard HTML output.
-- [`mc_inner_content`](mc_inner_content) Filter event content inside wrapper.
 - [`mc_inner_content_template_fields`](mc_inner_content_template_fields) Filter fields that `mc_inner_content` runs on in templates.
 - [`mc_insert_author_data`](mc_insert_author_data) Filter template tag array and add author data. Runs before other template tags are created. Use `mc_filter_shortcodes` to modify existing template tags.
 - [`mc_location_events_link`](mc_location_events_link) Filter link to location-specific events in hcard.
@@ -420,12 +422,10 @@
 - [`mc_preset_template`](mc_preset_template) Filter the HTML output of default list presets.
 - [`mc_recurring_template`](mc_recurring_template) HTML format for displaying recurring events on a single event view. Default `{date}, {time}`.
 - [`mc_related_template`](mc_related_template) HTML format for displaying related events on a single event view. Default `{date}, {time}`.
-- [`mc_return_uri`](mc_return_uri) Filter URL appended on single event view to return to calendar.
 - [`mc_subheading_level`](mc_subheading_level) Filter subheading levels inside event content.
 - [`mc_tags_created`](mc_tags_created) Execute action when tags are created.
 - [`mc_template`](mc_template) Filter a rendered My Calendar template after parsing.
 - [`mc_use_avatars`](mc_use_avatars) Filter to enable or disable avatars.
-- [`mc_use_permalinks`](mc_use_permalinks) Check whether permalinks are enabled.
 
 ## my-calendar-widgets.php
 
