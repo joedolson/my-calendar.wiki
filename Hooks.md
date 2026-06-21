@@ -32,7 +32,8 @@
 - [`mc_get_week_days`](mc_get_week_days) Filter the days of the week as used for column headings in grid format.
 - [`mc_hide_additional_days`](mc_hide_additional_days) Hide subsequent days of events crossing multiple days.
 - [`mc_ordinal`](mc_ordinal)
-- [`mc_private_event`](mc_private_event) Filter the privacy status of an event or category.
+- [`mc_private_category`](mc_private_category) Filter the privacy status of an event.
+- [`mc_private_event`](mc_private_event) Filter the privacy status of an event.
 - [`mc_to_date`](mc_to_date) Filter the calendar end date.
 
 ## db.php

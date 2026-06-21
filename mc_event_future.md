@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [includes/date-utilities.php:793](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L793)
+- [includes/date-utilities.php:835](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L835)
 ```php
 do_action( 'mc_event_future', $event )
 ```
