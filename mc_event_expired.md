@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-templates.php:1307](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1307)
+- [my-calendar-templates.php:1325](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1325)
 ```php
 do_action( 'mc_event_expired', $event )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1465](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1465)
+- [my-calendar-templates.php:1483](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1483)
 ```php
 apply_filters( 'mc_gmap_html', $markers, $event )
 ```
