@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-location-manager.php:170](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L170)
+- [my-calendar-location-manager.php:171](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L171)
 ```php
 do_action( 'mc_clean_duplicate_locations', $deleted, $failed )
 ```
