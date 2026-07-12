@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:1047](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1047)
+- [my-calendar-locations.php:1048](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1048)
 ```php
 apply_filters( 'mc_location_container_primary', '', $data, $context )
 ```

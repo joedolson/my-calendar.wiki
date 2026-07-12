@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:1465](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1465)
+- [my-calendar-locations.php:1466](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1466)
 ```php
 apply_filters( 'mc_search_fields', 'location_label' )
 ```
