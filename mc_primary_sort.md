@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mc_primary_sort', 'occur_begin', 'my_calendar_get_events' )
 ```
 
-- [my-calendar-events.php:865](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L865)
+- [my-calendar-events.php:870](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L870)
 ```php
 apply_filters( 'mc_primary_sort', 'occur_begin', 'my_calendar_events_now' )
 ```
