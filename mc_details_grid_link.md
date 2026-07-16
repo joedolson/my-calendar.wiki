@@ -23,18 +23,14 @@ add_filter(
 - *`string`* `$more` More link.
 - *`object`* `$event` My Calendar event object.
 
-## Returns
-
-`string` 
-
 ## Files
 
-- [templates/legacy-functions.php:176](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L176)
+- [my-calendar-templates.php:2339](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2339)
 ```php
 apply_filters( 'mc_details_grid_link', $more, $event )
 ```
 
-- [my-calendar-templates.php:2339](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2339)
+- [templates/legacy-functions.php:176](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L176)
 ```php
 apply_filters( 'mc_details_grid_link', $more, $event )
 ```

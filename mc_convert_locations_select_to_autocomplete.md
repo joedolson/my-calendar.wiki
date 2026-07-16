@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1987](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1987)
+- [my-calendar-core.php:1990](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1990)
 ```php
 apply_filters( 'mc_convert_locations_select_to_autocomplete', 90 )
 ```
