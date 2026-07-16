@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:2581](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2581)
+- [my-calendar-event-editor.php:2584](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2584)
 ```php
 apply_filters( 'mcs_check_conflicts', $conflicts, $post )
 ```
