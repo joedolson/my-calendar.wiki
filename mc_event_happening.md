@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [includes/date-utilities.php:825](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L825)
+- [includes/date-utilities.php:827](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L827)
 ```php
 do_action( 'mc_event_happening', $event )
 ```
