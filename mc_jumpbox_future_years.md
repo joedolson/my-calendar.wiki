@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`int`* `$future` Number of years ahead.
-- *`string`* `string` $cid Current calendar ID. '' when running in the shortcode generator. Other variable names: `$cid`, `$value`
+- *`string`* `string` $cid Current calendar ID. '' when running in the shortcode generator. Other variable names: `$value`, `$cid`
 
 ## Returns
 
@@ -29,14 +29,14 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:1107](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1107)
-```php
-apply_filters( 'mc_jumpbox_future_years', $future, $cid )
-```
-
 - [my-calendar-shortcodes.php:705](https://github.com/joedolson/my-calendar/blob/master/my-calendar-shortcodes.php#L705)
 ```php
 apply_filters( 'mc_jumpbox_future_years', 5, '' )
+```
+
+- [my-calendar-navigation.php:1107](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1107)
+```php
+apply_filters( 'mc_jumpbox_future_years', $future, $cid )
 ```
 
 

@@ -7,13 +7,13 @@ Filter event registration fields.
 add_filter(
    'mc_event_registration',
     function(
-        string $event_registration_output,
+        string $output,
         bool $has_data,
         object $data,
         string $context
     ) {
         // Your code here.
-        return $event_registration_output;
+        return $output;
     },
     10,
     4
@@ -22,7 +22,7 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$event_registration_output` HTML output. Default empty.
+- *`string`* `$output` HTML output. Default empty.
 - *`bool`* `$has_data` Whether this event has data.
 - *`object`* `$data` Event data object.
 - *`string`* `$context` Indicates this is running in the admin.
@@ -33,12 +33,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1509](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1509)
+- [my-calendar-group-manager.php:572](https://github.com/joedolson/my-calendar/blob/master/my-calendar-group-manager.php#L572)
 ```php
 apply_filters( 'mc_event_registration', '', $has_data, $data, 'admin' )
 ```
 
-- [my-calendar-group-manager.php:572](https://github.com/joedolson/my-calendar/blob/master/my-calendar-group-manager.php#L572)
+- [my-calendar-event-editor.php:1509](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1509)
 ```php
 apply_filters( 'mc_event_registration', '', $has_data, $data, 'admin' )
 ```

@@ -11,7 +11,7 @@
 - [`_template_paths`](_template_paths) Allow ordered list of template paths to be amended.
 - [`get_template_part_{$slug}`](get_template_part_{$slug})
 
-## class-my-calendar-filters.php
+## class-my-calendar-today-widget.php
 
 - [`widget_title`](widget_title)
 
@@ -164,7 +164,6 @@
 - [`mc_event_details`](mc_event_details) Render custom fields in the admin.
 - [`mc_event_notices`](mc_event_notices) Filter notices. This is really handled and used as an action, but is still labeled a filter for backwards compatibility.
 - [`mc_event_permalink_slug`](mc_event_permalink_slug) Filter the permalink slug for My Calendar events. Return value will be run through `sanitize_title()`.
-- [`mc_event_registration`](mc_event_registration) Filter event registration fields.
 - [`mc_event_registration_form`](mc_event_registration_form) Filter event registration form for event input.
 - [`mc_event_saved_message`](mc_event_saved_message) Filter message returned to user after saving an event.
 - [`mc_fields_required`](mc_fields_required) Generate errors for required fields.
@@ -202,11 +201,9 @@
 - [`mc_event_object`](mc_event_object) Customize the My Calendar event object.
 - [`mc_filter_events`](mc_filter_events) Filter events returned by mc_get_all_events queries. Function returns a range of events based on proximity to the current date using parameters for number of days/events before or after today.
 - [`mc_filter_offset`](mc_filter_offset) Filter timezone offset applied when displaying events. Can fix issues with an incorrect server time.
-- [`mc_future_search_results`](mc_future_search_results) Number of future results to show. Default `20`.
 - [`mc_get_events_sites`](mc_get_events_sites) Filter site parameter in queries on a multisite network. Allows a query to show events merged from multiple sites using a single shortcode.
 - [`mc_happening_next_template`](mc_happening_next_template) Customize the template used to draw the next event shortcode output.
 - [`mc_happening_now_template`](mc_happening_now_template) Customize the template used to draw the "happening now" shortcode output.
-- [`mc_past_search_results`](mc_past_search_results) Number of past results to show. Default `0`.
 - [`mc_primary_sort`](mc_primary_sort) Set primary sort for getting happening events. Default 'occur_begin'.
 - [`mc_rss_feed_date_range`](mc_rss_feed_date_range) Filter how many days of newly added events will be included in ICS subscription links.
 - [`mc_search_attributes`](mc_search_attributes) Filter advanced search query arguments.
@@ -222,6 +219,7 @@
 
 ## my-calendar-group-manager.php
 
+- [`mc_event_registration`](mc_event_registration) Filter event registration fields.
 - [`mc_groups_pre_checkdata`](mc_groups_pre_checkdata) Filter posted event group data prior to running event data checks.
 - [`mc_save_grouped_events`](mc_save_grouped_events) Run action when a group of events are saved.
 - [`mc_update_group_data`](mc_update_group_data) Filter calendar update data before saving an individual event when managing groups.
@@ -239,7 +237,6 @@
 ## my-calendar-limits.php
 
 - [`mc_location_limit_sql`](mc_location_limit_sql) Customize location limit SQL.
-- [`mc_search_fields`](mc_search_fields) Filter the fields used to handle MATCH queries in location searches on MyISAM dbs.
 
 ## my-calendar-location-manager.php
 
@@ -247,6 +244,7 @@
 - [`mc_location_manager_cells`](mc_location_manager_cells) Add custom column table cells to Location Manager.
 - [`mc_location_manager_headers`](mc_location_manager_headers) Add custom column table headers to Location Manager.
 - [`mc_mass_delete_locations`](mc_mass_delete_locations) Run when multiple locations are deleted.
+- [`mc_search_fields`](mc_search_fields) Customize the MATCH fields for a MyISAM boolean search query.
 
 ## my-calendar-locations.php
 
@@ -282,7 +280,6 @@
 - [`mc_format_toggle_html`](mc_format_toggle_html) Filter the HTML for the list/grid/card format switcher in navigation elements.
 - [`mc_header_navigation`](mc_header_navigation) Filter the order in which navigation elements are shown on the top of the calendar.
 - [`mc_jumpbox`](mc_jumpbox) Filter the HTML for the date jumpbox controls.
-- [`mc_jumpbox_future_years`](mc_jumpbox_future_years) How many years into the future should be shown in the navigation jumpbox. Default '5'.
 - [`mc_month_format`](mc_month_format) Filter the date format used for previous link if the previous link is in the same year.
 - [`mc_month_year_format`](mc_month_year_format) Filter the date format used for previous link if the prev link is in a different year.
 - [`mc_next_link`](mc_next_link) Filter HTML output for navigation 'next' link.
@@ -361,6 +358,8 @@
 ## my-calendar-search.php
 
 - [`mc_advanced_search`](mc_advanced_search) Build the advanced search query. Default ''
+- [`mc_future_search_results`](mc_future_search_results) Filter number of future search results to return. Default 15.
+- [`mc_past_search_results`](mc_past_search_results) Filter number of past search results to return. Default 0.
 - [`mc_search_after`](mc_search_after) HTML template after the search results. Default `</ol>`.
 - [`mc_search_before`](mc_search_before) HTML template before the search results. Default `<ol class="mc-event-list mc-search-results">`.
 - [`mc_search_exportlinks`](mc_search_exportlinks) Filter that inserts search export links. Default empty string.
@@ -379,6 +378,7 @@
 
 - [`mc_display_author`](mc_display_author) Filter the author parameter for a My Calendar view if set as 'current'. Default current user ID.
 - [`mc_display_host`](mc_display_host) Filter the host parameter for a My Calendar view if set as 'current'. Default current user ID.
+- [`mc_jumpbox_future_years`](mc_jumpbox_future_years) How many years into the future should be shown in the navigation jumpbox. Default '5'.
 
 ## my-calendar-templates.php
 
