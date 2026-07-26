@@ -9,7 +9,7 @@ add_filter(
     function(
         string $limit_string,
         string $ltype,
-        string $lvalue
+        array $lvalue
     ) {
         // Your code here.
         return $limit_string;
@@ -23,7 +23,7 @@ add_filter(
 
 - *`string`* `$limit_string` SQL limit for location query.
 - *`string`* `$ltype` Ltype value passed.
-- *`string`* `$lvalue` Lvalue passed.
+- *`array`* `$lvalue` Lvalues passed.
 
 ## Returns
 

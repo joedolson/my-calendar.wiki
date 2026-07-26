@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1781](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1781)
+- [my-calendar-output.php:1779](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1779)
 ```php
 apply_filters( 'mc_grid_wrapper', 'table', $params['format'] )
 ```
 
-- [my-calendar-output.php:2180](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2180)
+- [my-calendar-output.php:2178](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2178)
 ```php
 apply_filters( 'mc_grid_wrapper', 'table', $params['format'] )
 ```

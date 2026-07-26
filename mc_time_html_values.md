@@ -8,8 +8,8 @@ add_filter(
    'mc_time_html_values',
     function(
         array $times,
-        string $event->occur_begin,
-        string $event->occur_end,
+        string $event_occur_begin,
+        string $event_occur_end,
         object $event
     ) {
         // Your code here.
@@ -23,8 +23,8 @@ add_filter(
 ## Parameters
 
 - *`array`* `$times` Array with formatted `time_start`, `time_end`, `date_start`, and `date_end`.
-- *`string`* `$event->occur_begin` Beginning datetime for this event.
-- *`string`* `$event->occur_end` End datetime for this event.
+- *`string`* `$event_occur_begin` Beginning datetime for this event.
+- *`string`* `$event_occur_end` End datetime for this event.
 - *`object`* `$event` Event object.
 
 ## Returns

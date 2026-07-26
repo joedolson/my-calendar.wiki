@@ -38,7 +38,7 @@ add_filter(
 apply_filters( 'mc_before_event', $container, $event, $type, $time )
 ```
 
-- [my-calendar-output.php:1420](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1420)
+- [my-calendar-output.php:1418](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1418)
 ```php
 apply_filters( 'mc_before_event', '', $event, 'single', $time )
 ```

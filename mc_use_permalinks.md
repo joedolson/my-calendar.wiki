@@ -19,7 +19,7 @@ add_filter(
 
 ## Returns
 
-`bool` True value if permalinks are enabled.
+`bool` Truthy value if permalinks are enabled.
 
 ## Files
 

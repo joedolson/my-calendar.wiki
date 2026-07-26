@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1939](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1939)
+- [my-calendar-output.php:1937](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1937)
 ```php
 apply_filters( 'mc_show_months', mc_get_option( 'show_months' ), $args )
 ```

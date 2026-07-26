@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mc_disable_link', false, $tags )
 ```
 
-- [my-calendar-output.php:1000](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1000)
+- [my-calendar-output.php:998](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L998)
 ```php
 apply_filters( 'mc_disable_link', false, array() )
 ```
