@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-output.php:322](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L322)
+- [my-calendar-output.php:320](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L320)
 ```php
 do_action( 'my_calendar_event_drawn', $event )
 ```

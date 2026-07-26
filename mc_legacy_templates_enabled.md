@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:352](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L352)
+- [my-calendar-output.php:350](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L350)
 ```php
 apply_filters( 'mc_legacy_templates_enabled', $legacy )
 ```

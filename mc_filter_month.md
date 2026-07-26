@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2640](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2640)
+- [my-calendar-output.php:2638](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2638)
 ```php
 apply_filters( 'mc_filter_month', $shortcode_month, $params )
 ```

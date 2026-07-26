@@ -32,7 +32,7 @@ add_filter(
 apply_filters( 'mc_post_thumbnail_atts', array( 'class' => 'mc-image' ) )
 ```
 
-- [my-calendar-output.php:807](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L807)
+- [my-calendar-output.php:805](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L805)
 ```php
 apply_filters( 'mc_post_thumbnail_atts', array( 'class' => 'mc-image photo ' . $shape ), $event )
 ```
