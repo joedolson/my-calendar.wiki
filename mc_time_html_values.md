@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:72](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L72)
+- [my-calendar-output.php:75](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L75)
 ```php
 apply_filters( 'mc_time_html_values', $times, $event->occur_begin, $event->occur_end, $event )
 ```

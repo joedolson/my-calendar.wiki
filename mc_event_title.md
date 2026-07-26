@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:654](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L654)
+- [my-calendar-output.php:657](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L657)
 ```php
 apply_filters( 'mc_event_title', $event_title, $event, $tags['title'], $image )
 ```
