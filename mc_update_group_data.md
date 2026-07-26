@@ -8,7 +8,7 @@ add_filter(
    'mc_update_group_data',
     function(
         array $update,
-        string $event_author,
+        int $event_author,
         string $action,
         int $event_id
     ) {
@@ -23,7 +23,7 @@ add_filter(
 ## Parameters
 
 - *`array`* `$update` Event update data for groups.
-- *`string`* `$event_author` Author for these events.
+- *`int`* `$event_author` Author for these events.
 - *`string`* `$action` Action performed.
 - *`int`* `$event_id` Event ID being updated.
 

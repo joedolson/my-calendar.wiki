@@ -8,7 +8,7 @@ add_filter(
    'mc_shortcode_generator',
     function(
         string $output,
-        string $post
+        array $post
     ) {
         // Your code here.
         return $output;
@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`string`* `$output` Output from handling a POST request.
-- *`string`* `$post` $_POST input.
+- *`array`* `$post` $_POST input.
 
 ## Returns
 

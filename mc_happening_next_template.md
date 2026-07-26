@@ -8,7 +8,7 @@ add_filter(
    'mc_happening_next_template',
     function(
         string $template,
-        object $event
+        array $event
     ) {
         // Your code here.
         return $template;
@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`string`* `$template` HTML and template tags.
-- *`object`* `$event` Event object to draw.
+- *`array`* `$event` Array of event tags to draw.
 
 ## Returns
 
@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:1021](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L1021)
+- [my-calendar-events.php:1024](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L1024)
 ```php
 apply_filters( 'mc_happening_next_template', $template, $event )
 ```
