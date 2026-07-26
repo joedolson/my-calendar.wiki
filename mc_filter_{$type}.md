@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/general-utilities.php:502](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L502)
+- [includes/general-utilities.php:505](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L505)
 ```php
 apply_filters( 'mc_filter_' . $type, $message, $code )
 ```

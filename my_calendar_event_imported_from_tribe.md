@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [includes/tribe.php:139](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L139)
+- [includes/tribe.php:137](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L137)
 ```php
 do_action( 'my_calendar_event_imported_from_tribe', $tribe_id, $event_id, $response['event_post'] )
 ```

@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/tribe.php:255](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L255)
+- [includes/tribe.php:253](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L253)
 ```php
 apply_filters( 'mc_format_tribe_event_for_import', $my_calendar_event, $event, $type )
 ```

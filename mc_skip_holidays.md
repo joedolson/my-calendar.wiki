@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/general-utilities.php:203](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L203)
+- [includes/general-utilities.php:206](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L206)
 ```php
 apply_filters( 'mc_skip_holidays', $return )
 ```

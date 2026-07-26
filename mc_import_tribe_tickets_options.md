@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [includes/tribe.php:394](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L394)
+- [includes/tribe.php:392](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L392)
 ```php
 apply_filters( 'mc_import_tribe_tickets_options', $registration_options, $tribe_id, $ticket_id, $event_post )
 ```

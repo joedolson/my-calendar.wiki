@@ -8,7 +8,7 @@ add_filter(
    'mc_event_states_label',
     function(
         string $return,
-        int $states
+        int $state
     ) {
         // Your code here.
         return $return;
@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`string`* `$return` Type for the current status.
-- *`int`* `$states` An integer representation of a status.
+- *`int`* `$state` An integer representation of a status.
 
 ## Returns
 
@@ -31,7 +31,7 @@ add_filter(
 
 - [includes/event-utilities.php:242](https://github.com/joedolson/my-calendar/blob/master/includes/event-utilities.php#L242)
 ```php
-apply_filters( 'mc_event_states_label', $return, $states )
+apply_filters( 'mc_event_states_label', $return, $state )
 ```
 
 

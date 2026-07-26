@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/tribe.php:359](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L359)
+- [includes/tribe.php:357](https://github.com/joedolson/my-calendar/blob/master/includes/tribe.php#L357)
 ```php
 apply_filters( 'mc_filter_price_array', $title_array, $ticket_id )
 ```

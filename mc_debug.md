@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [includes/general-utilities.php:390](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L390)
+- [includes/general-utilities.php:393](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L393)
 ```php
 do_action( 'mc_debug', $subject, $body )
 ```

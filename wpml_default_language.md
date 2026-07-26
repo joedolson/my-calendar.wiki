@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/urls.php:156](https://github.com/joedolson/my-calendar/blob/master/includes/urls.php#L156)
+- [includes/urls.php:157](https://github.com/joedolson/my-calendar/blob/master/includes/urls.php#L157)
 ```php
 apply_filters( 'wpml_default_language', null )
 ```

@@ -8,7 +8,7 @@ add_filter(
    'mc_filter_user_arguments',
     function(
         array $args,
-        int $count,
+        array $count,
         string
     ) {
         // Your code here.
@@ -22,12 +22,12 @@ add_filter(
 ## Parameters
 
 - *`array`* `$args` Array of arguments.
-- *`int`* `$count` The count of total users.
+- *`array`* `$count` The counts of total users by type.
 - `string` $group Either 'authors' or 'hosts'. Other variable names: `$group`
 
 ## Files
 
-- [includes/general-utilities.php:474](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L474)
+- [includes/general-utilities.php:477](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L477)
 ```php
 apply_filters( 'mc_filter_user_arguments', $args, $count, $group )
 ```
