@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```
 
-- [my-calendar-event-editor.php:3224](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3224)
+- [my-calendar-event-editor.php:3196](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3196)
 ```php
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```

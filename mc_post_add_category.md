@@ -9,7 +9,7 @@ add_action(
     function(
         array $add,
         int $cat_id,
-        string $category
+        array $category
     ) {
         // Your code here.
     },
@@ -22,7 +22,7 @@ add_action(
 
 - *`array`* `$add` Category data array used for DB insert.
 - *`int`* `$cat_id` ID of new category.
-- *`string`* `$category` Original array sent to function.
+- *`array`* `$category` Original array sent to function.
 
 ## Files
 

@@ -8,7 +8,7 @@ add_filter(
    'mc_category_list',
     function(
         array $cats,
-        object $data
+        object|false|int|null|array $data
     ) {
         // Your code here.
         return $cats;
@@ -21,7 +21,7 @@ add_filter(
 ## Parameters
 
 - *`array`* `$cats` Array of categories.
-- *`object`* `$data` An object with selected category data.
+- *`object|false|int|null|array`* `$data` object with event_category value, empty value, or a category ID.
 
 ## Returns
 

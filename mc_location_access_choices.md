@@ -6,16 +6,16 @@ Filter choices available for location accessibility services.
 ```php
 add_filter(
    'mc_location_access_choices',
-    function( array Array ) {
+    function( array $location_access ) {
         // Your code here.
-        return Array;
+        return $location_access;
     }
 );
 ```
 
 ## Parameters
 
-- *`array`* `Array` of location choices (numeric keys, string values.)
+- *`array`* `$location_access` Array of location choices (numeric keys, string values.)
 
 ## Returns
 
