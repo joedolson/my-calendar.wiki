@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2065](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2065)
+- [my-calendar-output.php:2066](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2066)
 ```php
 apply_filters( 'mc_calendar_attributes', $query, $params )
 ```

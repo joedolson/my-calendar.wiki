@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:515](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L515)
+- [my-calendar-output.php:516](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L516)
 ```php
 apply_filters( 'mc_heading_inner_title', $wrap . $image . '<div class="event-title-container">' . trim( $event_title ) . '</div>' . $balance, $event_title, $event )
 ```

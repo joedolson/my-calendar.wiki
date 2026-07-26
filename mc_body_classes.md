@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2004](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2004)
+- [my-calendar-output.php:2005](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2005)
 ```php
 apply_filters( 'mc_body_classes', $body_classes, $params )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1584](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1584)
+- [my-calendar-output.php:1585](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1585)
 ```php
 apply_filters( 'mc_grouped_events', '', $results )
 ```

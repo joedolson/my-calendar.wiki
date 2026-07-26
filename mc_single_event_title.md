@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:641](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L641)
+- [my-calendar-output.php:642](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L642)
 ```php
 apply_filters( 'mc_single_event_title', $event_title, $event )
 ```

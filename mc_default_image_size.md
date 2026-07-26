@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'mc_default_image_size', 'thumbnail' )
 ```
 
-- [my-calendar-output.php:773](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L773)
+- [my-calendar-output.php:774](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L774)
 ```php
 apply_filters( 'mc_default_image_size', $default_size )
 ```

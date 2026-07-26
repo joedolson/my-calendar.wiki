@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1762](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1762)
+- [my-calendar-output.php:1763](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1763)
 ```php
 apply_filters( 'mc_grid_header_wrapper', 'th', $params['format'] )
 ```

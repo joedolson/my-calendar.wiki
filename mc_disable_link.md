@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:454](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L454)
+- [my-calendar-output.php:455](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L455)
 ```php
 apply_filters( 'mc_disable_link', false, $tags )
 ```
 
-- [my-calendar-output.php:996](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L996)
+- [my-calendar-output.php:997](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L997)
 ```php
 apply_filters( 'mc_disable_link', false, array() )
 ```

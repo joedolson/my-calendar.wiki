@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:678](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L678)
+- [my-calendar-output.php:679](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L679)
 ```php
 apply_filters( 'mc_close_button', "<span class='dashicons dashicons-dismiss' aria-hidden='true'></span><span class='screen-reader-text'>Close</span>" )
 ```
