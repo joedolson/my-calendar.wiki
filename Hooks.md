@@ -299,7 +299,6 @@
 - [`mc_before_event_no_details`](mc_before_event_no_details) Filter container before event details when view details panel is disabled.
 - [`mc_body_classes`](mc_body_classes) Filter classes used on the main My Calendar wrapper element.
 - [`mc_calendar_attributes`](mc_calendar_attributes) Filter calendar view attributes.
-- [`mc_close_button`](mc_close_button) Filter event modal close button label.
 - [`mc_disable_link`](mc_disable_link) Display details links globally from main calendar view.
 - [`mc_display_format`](mc_display_format) Filter the display format.
 - [`mc_event_classes`](mc_event_classes) Filter event classes.

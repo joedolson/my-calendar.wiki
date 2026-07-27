@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1131](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1131)
+- [my-calendar-output.php:1102](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1102)
 ```php
 apply_filters( 'mc_list_title_title', strip_tags( wp_unslash( $now->event_title ), mc_strip_tags() ), $now )
 ```

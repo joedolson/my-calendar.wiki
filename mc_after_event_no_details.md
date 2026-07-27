@@ -35,7 +35,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:282](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L282)
+- [my-calendar-output.php:281](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L281)
 ```php
 apply_filters( 'mc_after_event_no_details', '', $event, $type, $time, $process_date )
 ```

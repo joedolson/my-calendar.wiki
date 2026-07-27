@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:972](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L972)
+- [my-calendar-output.php:943](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L943)
 ```php
 apply_filters( 'mc_event_classes', array_unique( $classes ), $event, $uid, $type )
 ```

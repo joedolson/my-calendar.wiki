@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-settings.php:332](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L332)
+- [my-calendar-settings.php:336](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L336)
 ```php
 apply_filters( 'mc_capabilities', $caps )
 ```
