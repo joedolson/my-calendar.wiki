@@ -469,8 +469,9 @@
 
 ## screen-options.php
 
+- [`mc_column_defaults`](mc_column_defaults)
 - [`mc_input_defaults`](mc_input_defaults)
-- [`mc_num_per_page_default`](mc_num_per_page_default)
+- [`mc_num_per_page_default`](mc_num_per_page_default) Filter the default number of events to show per page in the event management screen.
 
 ## tribe.php
 
