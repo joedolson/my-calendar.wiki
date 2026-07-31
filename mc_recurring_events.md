@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1492](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1492)
+- [my-calendar-output.php:1497](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1497)
 ```php
 apply_filters( 'mc_recurring_events', '', $results )
 ```

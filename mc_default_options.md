@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-install.php:459](https://github.com/joedolson/my-calendar/blob/master/my-calendar-install.php#L459)
+- [my-calendar-install.php:460](https://github.com/joedolson/my-calendar/blob/master/my-calendar-install.php#L460)
 ```php
 apply_filters( 'mc_default_options', $options )
 ```

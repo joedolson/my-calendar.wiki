@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-settings.php:686](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L686)
+- [my-calendar-settings.php:688](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L688)
 ```php
 do_action( 'mc_save_settings', '', $post )
 ```

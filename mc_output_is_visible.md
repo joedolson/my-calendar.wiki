@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [includes/conditionals.php:348](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L348)
+- [includes/conditionals.php:350](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L350)
 ```php
 apply_filters( 'mc_output_is_visible', $return, $feature, $type, $event )
 ```

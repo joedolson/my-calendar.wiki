@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1176](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1176)
+- [my-calendar-output.php:1181](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1181)
 ```php
 apply_filters( 'mc_list_titles_separator', ', ' )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:798](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L798)
+- [my-calendar-output.php:803](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L803)
 ```php
 apply_filters( 'mc_event_image_alt', $alt, $event )
 ```
