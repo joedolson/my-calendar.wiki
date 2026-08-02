@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-event-manager.php:211](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L211)
+- [my-calendar-event-manager.php:218](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L218)
 ```php
 do_action( 'mc_mass_' . $action . '_events', $ids )
 ```

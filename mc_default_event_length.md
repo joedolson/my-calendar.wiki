@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:2412](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2412)
+- [my-calendar-event-editor.php:2418](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2418)
 ```php
 apply_filters( 'mc_default_event_length', '1 hour' )
 ```

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-manager.php:413](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L413)
+- [my-calendar-event-manager.php:411](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L411)
 ```php
 apply_filters( 'mc_filter_admin_grid_args', $calendar )
 ```

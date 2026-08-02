@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-manager.php:486](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L486)
+- [my-calendar-event-manager.php:484](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L484)
 ```php
 apply_filters( 'mc_bulk_actions', $bulk_actions )
 ```
