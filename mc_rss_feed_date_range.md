@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:493](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L493)
+- [my-calendar-events.php:505](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L505)
 ```php
 apply_filters( 'mc_rss_feed_date_range', 90 )
 ```

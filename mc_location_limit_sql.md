@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-limits.php:318](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L318)
+- [my-calendar-limits.php:319](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L319)
 ```php
 apply_filters( 'mc_location_limit_sql', $limit_string, $ltype, $lvalue )
 ```

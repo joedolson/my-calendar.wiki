@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:272](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L272)
+- [my-calendar-output.php:266](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L266)
 ```php
 apply_filters( 'mc_before_event_no_details', '', $event, $type, $time )
 ```

@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:838](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L838)
+- [my-calendar-output.php:832](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L832)
 ```php
 apply_filters( 'mc_override_featured_image', $return, $event, $data )
 ```

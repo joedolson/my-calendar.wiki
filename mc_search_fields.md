@@ -33,7 +33,7 @@ apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,
 apply_filters( 'mc_search_fields', 'location_label' )
 ```
 
-- [my-calendar-limits.php:43](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L43)
+- [my-calendar-limits.php:44](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L44)
 ```php
 apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
 ```

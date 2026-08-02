@@ -31,12 +31,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:327](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L327)
+- [my-calendar-events.php:333](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L333)
 ```php
 apply_filters( 'mc_filter_events', $arr_events, $args, 'my_calendar_get_events' )
 ```
 
-- [my-calendar-events.php:439](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L439)
+- [my-calendar-events.php:451](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L451)
 ```php
 apply_filters( 'mc_filter_events', $events, $args, 'mc_get_all_events' )
 ```

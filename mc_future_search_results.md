@@ -37,7 +37,7 @@ apply_filters( 'mc_future_search_results', 20, 'basic' )
 apply_filters( 'mc_future_search_results', 20, 'advanced' )
 ```
 
-- [my-calendar-events.php:578](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L578)
+- [my-calendar-events.php:590](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L590)
 ```php
 apply_filters( 'mc_future_search_results', 15 )
 ```
