@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/event-utilities.php:162](https://github.com/joedolson/my-calendar/blob/master/includes/event-utilities.php#L162)
+- [includes/event-utilities.php:166](https://github.com/joedolson/my-calendar/blob/master/includes/event-utilities.php#L166)
 ```php
 apply_filters( 'mc_event_states', $states )
 ```

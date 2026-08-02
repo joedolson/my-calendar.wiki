@@ -180,7 +180,6 @@
 - [`mc_show_block`](mc_show_block) Filter the content of an editing block.
 - [`mc_time_max`](mc_time_max) Set the latest time an event can be scheduled for.
 - [`mc_time_min`](mc_time_min) Set the earliest time an event can be scheduled for.
-- [`mc_transition_event`](mc_transition_event) Execute an action when an event changes status.
 - [`mc_twitter_text`](mc_twitter_text)
 - [`mc_update_event_post`](mc_update_event_post) Execute action when an event's post is updated.
 - [`mcs_check_conflicts`](mcs_check_conflicts) Filter the results of a check for time/location conflicts.
@@ -466,6 +465,7 @@
 - [`mc_location_exclude_from_search`](mc_location_exclude_from_search) Should location posts be excluded from search? Default true.
 - [`mc_location_post_type_args`](mc_location_post_type_args) Filter post type arguments for My Calendar locations (mc-locations).
 - [`mc_show_custom_posts_in_menu`](mc_show_custom_posts_in_menu) Should My Calendar post types be shown in admin menus. Default false.
+- [`mc_transition_event`](mc_transition_event) Execute an action when an event changes status.
 
 ## screen-options.php
 

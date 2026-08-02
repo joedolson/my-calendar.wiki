@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:3795](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3795)
+- [my-calendar-event-editor.php:3884](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3884)
 ```php
 apply_filters( 'mc_insert_recurring', false, $data, $id, $context )
 ```

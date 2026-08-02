@@ -30,7 +30,12 @@ add_action(
 
 ## Files
 
-- [my-calendar-event-editor.php:834](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L834)
+- [includes/post-types.php:582](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L582)
+```php
+do_action( 'mc_transition_event', $previous_status, 1, 'edit', array(), $event_id )
+```
+
+- [my-calendar-event-editor.php:898](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L898)
 ```php
 do_action( 'mc_transition_event', (int) $post['prev_event_status'], $new_event_status, $action, $update, $event_id )
 ```

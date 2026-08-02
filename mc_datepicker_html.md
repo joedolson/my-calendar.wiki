@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1187](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1187)
+- [my-calendar-event-editor.php:1255](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1255)
 ```php
 apply_filters( 'mc_datepicker_html', $output, $args )
 ```
