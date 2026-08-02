@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1432](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1432)
+- [my-calendar-output.php:1442](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1442)
 ```php
 apply_filters( 'mc_event_post_content', $new_content, $content, $post )
 ```
