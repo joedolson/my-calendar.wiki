@@ -38,7 +38,7 @@ add_filter(
 apply_filters( 'mc_event_registration', '', true, $data, 'admin' )
 ```
 
-- [my-calendar-event-editor.php:1586](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1586)
+- [my-calendar-event-editor.php:1585](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1585)
 ```php
 apply_filters( 'mc_event_registration', '', $has_data, $data, 'admin' )
 ```

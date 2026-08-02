@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/screen-options.php:179](https://github.com/joedolson/my-calendar/blob/master/includes/screen-options.php#L179)
+- [includes/screen-options.php:185](https://github.com/joedolson/my-calendar/blob/master/includes/screen-options.php#L185)
 ```php
 apply_filters(
 		'mc_column_defaults',
