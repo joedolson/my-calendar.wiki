@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:312](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L312)
+- [my-calendar-navigation.php:313](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L313)
 ```php
 apply_filters( 'mc_previous_link', '<li class="my-calendar-prev"><button type="button" class="mc-navigation-button" id="mc_previous_' . $id . '" data-href="' . $prev_link . '"><span class="mc-icon" aria-hidden="true"></span>' . wp_kses_post( $prev['label'] ) . '</button></li>', $prev )
 ```
