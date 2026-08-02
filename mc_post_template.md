@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:91](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L91)
+- [my-calendar-event-editor.php:92](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L92)
 ```php
 apply_filters( 'mc_post_template', 'details', $terms )
 ```
 
-- [my-calendar-event-editor.php:298](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L298)
+- [my-calendar-event-editor.php:299](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L299)
 ```php
 apply_filters( 'mc_post_template', 'details', $terms )
 ```

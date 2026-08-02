@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1711](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1711)
+- [my-calendar-event-editor.php:1713](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1713)
 ```php
 apply_filters( 'mc_before_event_form', '', $event_id )
 ```

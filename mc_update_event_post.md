@@ -30,12 +30,12 @@ add_action(
 
 ## Files
 
-- [my-calendar-event-editor.php:159](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L159)
+- [my-calendar-event-editor.php:160](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L160)
 ```php
 do_action( 'mc_update_event_post', $post_id, $post, $data, $event_id, $action )
 ```
 
-- [my-calendar-event-editor.php:364](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L364)
+- [my-calendar-event-editor.php:366](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L366)
 ```php
 do_action( 'mc_update_event_post', $post_id, $post, $data, $event_id, 'add' )
 ```
