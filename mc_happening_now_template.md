@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:943](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L943)
+- [my-calendar-events.php:944](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L944)
 ```php
 apply_filters( 'mc_happening_now_template', $template, $event )
 ```

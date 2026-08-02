@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:624](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L624)
+- [my-calendar-events.php:625](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L625)
 ```php
 apply_filters( 'mc_search_attributes', $args, $search )
 ```
