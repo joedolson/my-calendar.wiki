@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1821](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1821)
+- [my-calendar-event-editor.php:1822](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1822)
 ```php
 apply_filters( 'mc_insert_custom_fields', '', $has_data, $data )
 ```

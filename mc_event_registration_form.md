@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:3199](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3199)
+- [my-calendar-event-editor.php:3200](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3200)
 ```php
 apply_filters( 'mc_event_registration_form', $form, $has_data, $data, 'admin' )
 ```
