@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1402](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1402)
+- [my-calendar-templates.php:1407](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1407)
 ```php
 apply_filters( 'mc_map_width', '100%', $event )
 ```

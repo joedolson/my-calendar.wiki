@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:141](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L141)
+- [includes/post-types.php:147](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L147)
 ```php
 apply_filters( 'mc_location_post_type_args', $loc_arguments )
 ```

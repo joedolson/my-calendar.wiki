@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:2337](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2337)
+- [my-calendar-templates.php:2342](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2342)
 ```php
 apply_filters( 'mc_details_grid_link', $more, $event )
 ```

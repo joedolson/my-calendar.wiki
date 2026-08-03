@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1815](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1815)
+- [my-calendar-templates.php:1820](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1820)
 ```php
 apply_filters( 'mc_post_thumbnail_atts', array( 'class' => 'mc-image' ) )
 ```

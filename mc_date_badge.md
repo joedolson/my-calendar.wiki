@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1203](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1203)
+- [my-calendar-templates.php:1208](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1208)
 ```php
 apply_filters( 'mc_date_badge', $badge, $time, $date )
 ```

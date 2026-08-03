@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1835](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1835)
+- [my-calendar-event-editor.php:1841](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1841)
 ```php
 apply_filters( 'mc_twitter_text', '', $data )
 ```

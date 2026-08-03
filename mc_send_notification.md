@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1566](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1566)
+- [my-calendar-core.php:1571](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1571)
 ```php
 apply_filters( 'mc_send_notification', $send_email_option, $details )
 ```
