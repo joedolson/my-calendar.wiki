@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-shortcodes.php:705](https://github.com/joedolson/my-calendar/blob/master/my-calendar-shortcodes.php#L705)
+- [my-calendar-shortcodes.php:709](https://github.com/joedolson/my-calendar/blob/master/my-calendar-shortcodes.php#L709)
 ```php
 apply_filters( 'mc_jumpbox_future_years', 5, '' )
 ```
 
-- [my-calendar-navigation.php:1118](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1118)
+- [my-calendar-navigation.php:1114](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1114)
 ```php
 apply_filters( 'mc_jumpbox_future_years', $future, $cid )
 ```

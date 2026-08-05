@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:1156](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1156)
+- [my-calendar-navigation.php:1152](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1152)
 ```php
 apply_filters( 'mc_jumpbox', $date_switcher, $type, $time )
 ```
