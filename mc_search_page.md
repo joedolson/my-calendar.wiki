@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2714](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2714)
+- [my-calendar-output.php:2717](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2717)
 ```php
 apply_filters( 'mc_search_page', $url )
 ```

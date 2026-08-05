@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1851](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1851)
+- [my-calendar-output.php:1854](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1854)
 ```php
 apply_filters( 'mc_heading_level', 'h2', $params['format'], $params['time'], $template )
 ```

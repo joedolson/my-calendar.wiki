@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1777](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1777)
+- [my-calendar-output.php:1780](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1780)
 ```php
 apply_filters( 'mc_show_week_number', false, $params )
 ```
 
-- [my-calendar-output.php:2486](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2486)
+- [my-calendar-output.php:2489](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2489)
 ```php
 apply_filters( 'mc_show_week_number', false, $args )
 ```
