@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2336](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2336)
+- [my-calendar-output.php:2335](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2335)
 ```php
 apply_filters( 'mc_hide_past_dates', $hide_past_dates, $params )
 ```
