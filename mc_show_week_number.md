@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mc_show_week_number', false, $params )
 ```
 
-- [my-calendar-output.php:2596](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2596)
+- [my-calendar-output.php:2597](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2597)
 ```php
 apply_filters( 'mc_show_week_number', false, $args )
 ```
