@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2510](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2510)
+- [my-calendar-output.php:2546](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2546)
 ```php
 apply_filters( 'my_calendar_body', $body )
 ```

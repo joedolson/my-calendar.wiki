@@ -38,7 +38,7 @@ add_filter(
 apply_filters( 'mc_heading', date_i18n( $date_format, $current ), $params['format'], $params['time'] )
 ```
 
-- [my-calendar-output.php:2198](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2198)
+- [my-calendar-output.php:2019](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2019)
 ```php
 apply_filters( 'mc_heading', $heading, $params['format'], $params['time'], $template )
 ```
