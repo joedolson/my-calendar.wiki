@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2863](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2863)
+- [my-calendar-output.php:2915](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2915)
 ```php
 apply_filters( 'mc_location_list', $output, $locations )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2185](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2185)
+- [my-calendar-output.php:2237](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2237)
 ```php
 apply_filters( 'mc_all_list_dates', false, $args )
 ```
