@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:337](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L337)
+- [my-calendar-navigation.php:352](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L352)
 ```php
 apply_filters( 'mc_next_link', '<li class="my-calendar-next"><button type="button" class="mc-navigation-button" id="mc_next_' . $id . '" data-href="' . $next_link . '">' . wp_kses_post( $next['label'] ) . '<span class="mc-icon" aria-hidden="true"></span></button></li>', $next )
 ```

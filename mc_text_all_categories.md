@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:468](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L468)
+- [my-calendar-navigation.php:483](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L483)
 ```php
 apply_filters( 'mc_text_all_categories', __( 'All Categories', 'my-calendar' ) )
 ```
