@@ -30,7 +30,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:127](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L127)
+- [my-calendar-navigation.php:125](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L125)
 ```php
 apply_filters( 'mc_footer_navigation', $mc_bottomorder, $used, $params )
 ```

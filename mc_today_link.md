@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:378](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L378)
+- [my-calendar-navigation.php:376](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L376)
 ```php
 apply_filters( 'mc_today_link', '<li class="my-calendar-today"><button type="button" id="mc_today_' . $id . '" data-href="' . $today . '" class="mc-navigation-button today' . $active . '"' . $current . '><span class="mc-icon" aria-hidden="true"></span>' . wp_kses_post( $today_text ) . '</button></li>' )
 ```

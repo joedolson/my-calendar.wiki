@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:502](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L502)
+- [my-calendar-navigation.php:500](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L500)
 ```php
 apply_filters( 'mc_category_key', $key, $categories )
 ```
