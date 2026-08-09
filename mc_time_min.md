@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:3027](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3027)
+- [my-calendar-event-editor.php:3025](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3025)
 ```php
 apply_filters( 'mc_time_min', '00:00' )
 ```
