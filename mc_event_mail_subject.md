@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1641](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1641)
+- [my-calendar-core.php:1639](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1639)
 ```php
 apply_filters( 'mc_event_mail_subject', mc_get_option( 'event_mail_subject' ), $details )
 ```

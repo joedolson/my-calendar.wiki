@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1683](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1683)
+- [my-calendar-core.php:1681](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1681)
 ```php
 apply_filters( 'mc_disable_spam_checking', false, $post )
 ```
