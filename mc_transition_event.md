@@ -35,7 +35,7 @@ add_action(
 do_action( 'mc_transition_event', (int) $post['prev_event_status'], $new_event_status, $action, $update, $event_id )
 ```
 
-- [includes/post-types.php:672](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L672)
+- [includes/post-types.php:673](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L673)
 ```php
 do_action( 'mc_transition_event', $previous_status, 1, 'edit', array(), $event_id )
 ```

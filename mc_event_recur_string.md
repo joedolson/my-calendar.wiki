@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1937](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1937)
+- [my-calendar-templates.php:1938](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1938)
 ```php
 apply_filters( 'mc_event_recur_string', $event_recur, $event )
 ```

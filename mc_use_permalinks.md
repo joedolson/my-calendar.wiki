@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```
 
-- [my-calendar-templates.php:1065](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1065)
+- [my-calendar-templates.php:1066](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1066)
 ```php
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```

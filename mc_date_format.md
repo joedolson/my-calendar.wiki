@@ -36,12 +36,12 @@ add_filter(
 apply_filters( 'mc_date_format', $date_format, $params['format'], $params['time'] )
 ```
 
-- [my-calendar-templates.php:1560](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1560)
+- [my-calendar-templates.php:1561](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1561)
 ```php
 apply_filters( 'mc_date_format', mc_date_format(), 'date_span_begin' )
 ```
 
-- [my-calendar-templates.php:1571](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1571)
+- [my-calendar-templates.php:1572](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1572)
 ```php
 apply_filters( 'mc_date_format', mc_date_format(), 'date_span_end' )
 ```
