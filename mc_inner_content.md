@@ -22,25 +22,25 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$detail` HTML with event data.
+- *`string`* `$detail` Event details.
 - *`object`* `$event` My Calendar event object.
 - *`string`* `$type` View type.
-- *`string`* `$time` View timeframe.
+- *`string`* `$time` View timeframe. Empty when run as a pre-templating filter.
 
 ## Returns
 
-`string` Returning any non-empty string will shortcircuit template drawing.
+`string` 
 
 ## Files
-
-- [my-calendar-templates.php:77](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L77)
-```php
-apply_filters( 'mc_inner_content', $data[ $field ], $event, $meta_type, '' )
-```
 
 - [templates/legacy-functions.php:344](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L344)
 ```php
 apply_filters( 'mc_inner_content', $details, $event, $type, $time )
+```
+
+- [my-calendar-templates.php:77](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L77)
+```php
+apply_filters( 'mc_inner_content', $data[ $field ], $event, $meta_type, '' )
 ```
 
 
