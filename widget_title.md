@@ -18,7 +18,7 @@ add_filter(
 
 ## Parameters
 
-- `$today_title` Other variable names: `$title`, `$my_calendar_mini_title`, `$widget_title`
+- `$today_title` Other variable names: `$my_calendar_mini_title`, `$widget_title`, `$title`
 - `$instance`
 - `$args`
 
@@ -29,14 +29,14 @@ add_filter(
 apply_filters( 'widget_title', $today_title, $instance, $args )
 ```
 
-- [includes/widgets/class-my-calendar-simple-search.php:54](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-simple-search.php#L54)
-```php
-apply_filters( 'widget_title', $instance['title'], $instance, $args )
-```
-
 - [includes/widgets/class-my-calendar-mini-widget.php:55](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-mini-widget.php#L55)
 ```php
 apply_filters( 'widget_title', $instance['my_calendar_mini_title'], $instance, $args )
+```
+
+- [includes/widgets/class-my-calendar-filters.php:54](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-filters.php#L54)
+```php
+apply_filters( 'widget_title', $widget_title, $instance, $args )
 ```
 
 - [includes/widgets/class-my-calendar-upcoming-widget.php:64](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-upcoming-widget.php#L64)
@@ -44,9 +44,9 @@ apply_filters( 'widget_title', $instance['my_calendar_mini_title'], $instance, $
 apply_filters( 'widget_title', $title, $instance, $args )
 ```
 
-- [includes/widgets/class-my-calendar-filters.php:54](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-filters.php#L54)
+- [includes/widgets/class-my-calendar-simple-search.php:54](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-simple-search.php#L54)
 ```php
-apply_filters( 'widget_title', $widget_title, $instance, $args )
+apply_filters( 'widget_title', $instance['title'], $instance, $args )
 ```
 
 

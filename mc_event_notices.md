@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1111](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1111)
+- [my-calendar-event-editor.php:1120](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1120)
 ```php
 apply_filters( 'mc_event_notices', '', $data, $event_id )
 ```
