@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:3286](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3286)
+- [my-calendar-event-editor.php:3285](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3285)
 ```php
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```

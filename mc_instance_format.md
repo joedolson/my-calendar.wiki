@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:3931](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3931)
+- [my-calendar-event-editor.php:3930](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3930)
 ```php
 apply_filters( 'mc_instance_format', $format, $begin, $instances )
 ```
