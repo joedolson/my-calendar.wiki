@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-api.php:53](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L53)
+- [my-calendar-api.php:54](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L54)
 ```php
 apply_filters( 'mc_api_auto_date', $range )
 ```

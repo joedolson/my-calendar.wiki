@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-api.php:83](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L83)
+- [my-calendar-api.php:84](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L84)
 ```php
 apply_filters( 'mc_filter_api_args', $args, $request )
 ```

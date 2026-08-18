@@ -1,5 +1,6 @@
 
-Filter to test access to the event API. Default 'true'.
+Filter to control access to the event API. Default 'true'.
+API key can be defined in settings, or handled via alternate means.
 
 ## Auto-generated Example
 
@@ -23,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-api.php:33](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L33)
+- [my-calendar-api.php:34](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L34)
 ```php
 apply_filters( 'mc_api_key', true )
 ```

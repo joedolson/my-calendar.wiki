@@ -98,7 +98,7 @@
 ## my-calendar-api.php
 
 - [`mc_api_auto_date`](mc_api_auto_date) Default date for API 'to' parameter. Default '+ 7 days'.
-- [`mc_api_key`](mc_api_key) Filter to test access to the event API. Default 'true'.
+- [`mc_api_key`](mc_api_key) Filter to control access to the event API. Default 'true'.
 - [`mc_filter_api_args`](mc_filter_api_args) Filter arguments submitted to the API.
 - [`mc_ical_attributes`](mc_ical_attributes) Filter calendar arguments for iCal output.
 - [`mc_ical_download_from`](mc_ical_download_from) Filter iCal download 'from' date.
