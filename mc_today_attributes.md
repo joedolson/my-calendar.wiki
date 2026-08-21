@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:757](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L757)
+- [my-calendar-widgets.php:756](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L756)
 ```php
 apply_filters( 'mc_today_attributes', $args, $params )
 ```
