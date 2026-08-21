@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mc_return_uri', mc_get_uri( $event ), $event )
 ```
 
-- [my-calendar-templates.php:2469](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2469)
+- [my-calendar-templates.php:2470](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2470)
 ```php
 apply_filters( 'mc_return_uri', mc_get_uri( $event ), $event )
 ```

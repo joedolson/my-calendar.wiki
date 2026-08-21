@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:612](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L612)
+- [my-calendar-templates.php:613](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L613)
 ```php
 apply_filters( 'mc_filter_image_data', $e, $event )
 ```

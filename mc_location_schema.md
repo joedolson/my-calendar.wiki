@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:2043](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2043)
+- [my-calendar-templates.php:2044](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2044)
 ```php
 apply_filters( 'mc_location_schema', $schema, $location )
 ```

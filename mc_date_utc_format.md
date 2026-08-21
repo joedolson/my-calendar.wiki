@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:641](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L641)
+- [my-calendar-templates.php:642](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L642)
 ```php
 apply_filters( 'mc_date_utc_format', $date_format, 'template_begin_ts' )
 ```
 
-- [my-calendar-templates.php:652](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L652)
+- [my-calendar-templates.php:653](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L653)
 ```php
 apply_filters( 'mc_date_utc_format', $date_format, 'template_end_ts' )
 ```
