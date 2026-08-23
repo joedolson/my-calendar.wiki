@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:2527](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L2527)
+- [my-calendar-core.php:2518](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L2518)
 ```php
 apply_filters( 'mc_setup_allowed_sites', array(), $origin )
 ```
