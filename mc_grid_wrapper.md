@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mc_grid_wrapper', 'table', $params['format'] )
 ```
 
-- [my-calendar-output.php:2251](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2251)
+- [my-calendar-output.php:2252](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2252)
 ```php
 apply_filters( 'mc_grid_wrapper', 'table', $params['format'] )
 ```

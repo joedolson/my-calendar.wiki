@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2155](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2155)
+- [my-calendar-output.php:2156](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2156)
 ```php
 apply_filters( 'mc_date_format', $date_format, $params['format'], $params['time'] )
 ```
