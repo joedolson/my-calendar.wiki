@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:409](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L409)
+- [includes/post-types.php:408](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L408)
 ```php
 apply_filters( 'mc_event_access_slug', 'mc-event-access' )
 ```

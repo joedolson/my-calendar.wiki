@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1625](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1625)
+- [my-calendar-core.php:1624](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1624)
 ```php
 apply_filters( 'mc_customize_email_headers', $headers, $event )
 ```
