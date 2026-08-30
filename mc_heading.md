@@ -33,12 +33,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1917](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1917)
+- [my-calendar-output.php:1921](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1921)
 ```php
 apply_filters( 'mc_heading', date_i18n( $date_format, $current ), $params['format'], $params['time'] )
 ```
 
-- [my-calendar-output.php:2019](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2019)
+- [my-calendar-output.php:2023](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2023)
 ```php
 apply_filters( 'mc_heading', $heading, $params['format'], $params['time'], $template )
 ```

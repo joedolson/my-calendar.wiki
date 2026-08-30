@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1557](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1557)
+- [my-calendar-output.php:1561](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1561)
 ```php
 apply_filters( 'mc_related_event_limit', 50 )
 ```

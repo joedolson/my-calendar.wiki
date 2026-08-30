@@ -31,12 +31,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1132](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1132)
+- [my-calendar-output.php:1136](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1136)
 ```php
 apply_filters( 'mc_list_event_title_hint', $cstate, $now, $events )
 ```
 
-- [my-calendar-output.php:1160](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1160)
+- [my-calendar-output.php:1164](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1164)
 ```php
 apply_filters( 'mc_list_event_title_hint', strip_tags( wp_unslash( $now->event_title ), mc_strip_tags() ), $now, $events )
 ```

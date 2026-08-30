@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2305](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2305)
+- [my-calendar-output.php:2309](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2309)
 ```php
 apply_filters( 'mc_grid_date', 'j', $params )
 ```
