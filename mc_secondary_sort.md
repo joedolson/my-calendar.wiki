@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mc_secondary_sort', 'event_title ASC', 'my_calendar_get_events' )
 ```
 
-- [my-calendar-events.php:898](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L898)
+- [my-calendar-events.php:899](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L899)
 ```php
 apply_filters( 'mc_secondary_sort', 'event_title ASC', 'my_calendar_events_now' )
 ```
