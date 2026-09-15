@@ -324,6 +324,7 @@
 - [`mc_heading_level_table`](mc_heading_level_table) Filter default event heading when in a table.
 - [`mc_hide_nextmonth`](mc_hide_nextmonth) Hide events in next or previous month in grid view.
 - [`mc_hide_past_dates`](mc_hide_past_dates) Filter whether past dates are hidden in the initial list view. Dates are only hidden when no date parameters are set in the URL.
+- [`mc_inside_table_cell_header`](mc_inside_table_cell_header) Filter for inserting content inside the table cell's date heading container.
 - [`mc_legacy_templates_enabled`](mc_legacy_templates_enabled) Filter legacy templates status. New templates are intended for release with version 3.5.0 and will be in alpha at least through then.
 - [`mc_list_event_title_hint`](mc_list_event_title_hint) Format a single title for display in multiple titles on list view.
 - [`mc_list_title_title`](mc_list_title_title) Format a single title for display in single titles on list view.

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2778](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2778)
+- [my-calendar-output.php:2811](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2811)
 ```php
 apply_filters( 'mc_process_shortcodes', 'true' )
 ```
