@@ -9,20 +9,22 @@ add_filter(
     function(
         string string,
         string $date_is,
+        array $params,
         array $events_array
     ) {
         // Your code here.
         return string;
     },
     10,
-    3
+    4
 );
 ```
 
 ## Parameters
 
-- *`string`* `string` $content     The current content inside the table cell's date heading container. Other variable names: `$value`
+- *`string`* `string` $content      The current content inside the table cell's date heading container. Other variable names: `$value`
 - *`string`* `$date_is` The current date being processed.
+- *`array`* `$params` The current view parameters.
 - *`array`* `$events_array` The array of events for the current date.
 
 ## Returns
@@ -31,14 +33,14 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2471](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2471)
+- [my-calendar-output.php:2472](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2472)
 ```php
-apply_filters( 'mc_inside_table_cell_header', '', $date_is, $events_array )
+apply_filters( 'mc_inside_table_cell_header', '', $date_is, $params, $events_array )
 ```
 
-- [my-calendar-output.php:2503](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2503)
+- [my-calendar-output.php:2505](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2505)
 ```php
-apply_filters( 'mc_inside_table_cell_header', '', $date_is, array() )
+apply_filters( 'mc_inside_table_cell_header', '', $date_is, $params, array() )
 ```
 
 
