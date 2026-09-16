@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:2504](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2504)
+- [my-calendar-event-editor.php:2505](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2505)
 ```php
 apply_filters( 'mc_set_primary_category', $primary, $cats, $post )
 ```
