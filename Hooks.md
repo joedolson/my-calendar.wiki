@@ -147,6 +147,7 @@
 
 ## my-calendar-event-editor.php
 
+- [`mc_api_can_approve_event`](mc_api_can_approve_event) Filter whether the API can approve the event.
 - [`mc_before_delete_event`](mc_before_delete_event) Action run just before an event is deleted.
 - [`mc_before_event_form`](mc_before_event_form) Insert content before the event form. Not in the form.
 - [`mc_before_save_insert`](mc_before_save_insert) Filter updated event data prior to saving.
