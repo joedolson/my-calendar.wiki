@@ -1,5 +1,5 @@
 
-Filter number of future search results to return. Default 15.
+Number of future results to show. Default `20`.
 
 ## Auto-generated Example
 
@@ -18,14 +18,19 @@ add_filter(
 
 ## Parameters
 
-- *`int`* `$after` Number of results.
+- *`int`* `$after` Number of future results to display.
 - *`string`* `string` $context 'advanced' for advanced search results. Other variable names: `string $context 'basic' for basic search results.`, `$basic`, `$advanced`
 
 ## Returns
 
-`string` 
+`int` 
 
 ## Files
+
+- [my-calendar-events.php:591](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L591)
+```php
+apply_filters( 'mc_future_search_results', 15 )
+```
 
 - [my-calendar-search.php:46](https://github.com/joedolson/my-calendar/blob/master/my-calendar-search.php#L46)
 ```php
@@ -35,11 +40,6 @@ apply_filters( 'mc_future_search_results', 20, 'basic' )
 - [my-calendar-search.php:96](https://github.com/joedolson/my-calendar/blob/master/my-calendar-search.php#L96)
 ```php
 apply_filters( 'mc_future_search_results', 20, 'advanced' )
-```
-
-- [my-calendar-events.php:591](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L591)
-```php
-apply_filters( 'mc_future_search_results', 15 )
 ```
 
 
