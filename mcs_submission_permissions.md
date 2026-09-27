@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar.php:544](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L544)
+- [my-calendar.php:525](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L525)
 ```php
 apply_filters( 'mcs_submission_permissions', $capability )
 ```
