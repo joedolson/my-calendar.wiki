@@ -1,9 +1,6 @@
 
 Filter the order in which navigation elements are shown at the bottom of the calendar.
 
-Insert custom navigation elements by adding a value into the array with a callable function as a value.
-E.g. `my_custom_nav`, that expects the $params array as an argument.
-
 ## Auto-generated Example
 
 ```php
@@ -30,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:125](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L125)
+- [my-calendar-navigation.php:119](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L119)
 ```php
 apply_filters( 'mc_footer_navigation', $mc_bottomorder, $used, $params )
 ```

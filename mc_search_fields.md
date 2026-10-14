@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-limits.php:44](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L44)
+- [my-calendar-limits.php:48](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L48)
 ```php
 apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
 ```
