@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:606](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L606)
+- [my-calendar-templates.php:607](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L607)
 ```php
 apply_filters( 'mc_insert_author_data', $e, $event )
 ```

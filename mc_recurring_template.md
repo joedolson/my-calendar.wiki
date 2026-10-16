@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:840](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L840)
+- [my-calendar-templates.php:841](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L841)
 ```php
 apply_filters( 'mc_recurring_template', '{date}, {time}', $event )
 ```

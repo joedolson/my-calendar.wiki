@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:2242](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2242)
+- [my-calendar-templates.php:2243](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2243)
 ```php
 apply_filters( 'mc_subheading_level', $sublevel, $type, $time, 'php' )
 ```
 
-- [my-calendar-templates.php:2290](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2290)
+- [my-calendar-templates.php:2291](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2291)
 ```php
 apply_filters( 'mc_subheading_level', $sublevel, 'php', '', '' )
 ```
