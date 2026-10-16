@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:344](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L344)
+- [templates/legacy-functions.php:345](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L345)
 ```php
 apply_filters( 'mc_inner_content', $details, $event, $type, $time )
 ```

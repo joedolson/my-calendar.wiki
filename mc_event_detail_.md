@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:327](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L327)
+- [templates/legacy-functions.php:328](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L328)
 ```php
 apply_filters( 'mc_event_detail_' . sanitize_title( $value ), ${$value}, $event )
 ```

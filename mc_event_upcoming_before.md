@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:405](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L405)
+- [templates/legacy-functions.php:406](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L406)
 ```php
 apply_filters( 'mc_event_upcoming_before', $prepend, $classes, $date )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:445](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L445)
+- [templates/legacy-functions.php:446](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L446)
 ```php
 apply_filters( 'mc_event_upcoming', $prepend . $item . $append, $event )
 ```

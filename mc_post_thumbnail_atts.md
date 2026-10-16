@@ -27,12 +27,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:776](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L776)
+- [my-calendar-output.php:779](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L779)
 ```php
 apply_filters( 'mc_post_thumbnail_atts', array( 'class' => 'mc-image photo ' . $shape ), $event )
 ```
 
-- [my-calendar-templates.php:1821](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1821)
+- [my-calendar-templates.php:1826](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1826)
 ```php
 apply_filters( 'mc_post_thumbnail_atts', array( 'class' => 'mc-image' ) )
 ```

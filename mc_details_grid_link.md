@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:176](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L176)
+- [templates/legacy-functions.php:177](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L177)
 ```php
 apply_filters( 'mc_details_grid_link', $more, $event )
 ```
 
-- [my-calendar-templates.php:2343](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2343)
+- [my-calendar-templates.php:2348](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2348)
 ```php
 apply_filters( 'mc_details_grid_link', $more, $event )
 ```

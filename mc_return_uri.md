@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:256](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L256)
+- [templates/legacy-functions.php:257](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L257)
 ```php
 apply_filters( 'mc_return_uri', mc_get_uri( $event ), $event )
 ```
 
-- [my-calendar-templates.php:2469](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2469)
+- [my-calendar-templates.php:2474](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2474)
 ```php
 apply_filters( 'mc_return_uri', mc_get_uri( $event ), $event )
 ```

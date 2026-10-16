@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:972](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L972)
+- [my-calendar-templates.php:977](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L977)
 ```php
 apply_filters( 'mc_filter_shortcodes', $e, $event )
 ```

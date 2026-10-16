@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:430](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L430)
+- [templates/legacy-functions.php:431](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L431)
 ```php
 apply_filters( 'mc_draw_upcoming_event', '', $details, $template, $type )
 ```

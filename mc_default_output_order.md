@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:313](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L313)
+- [templates/legacy-functions.php:314](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L314)
 ```php
 apply_filters( 'mc_default_output_order', $order, $event )
 ```

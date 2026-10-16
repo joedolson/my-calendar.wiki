@@ -33,12 +33,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2472](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2472)
+- [my-calendar-output.php:2475](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2475)
 ```php
 apply_filters( 'mc_inside_table_cell_header', '', $date_is, $params, $events_array )
 ```
 
-- [my-calendar-output.php:2505](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2505)
+- [my-calendar-output.php:2508](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2508)
 ```php
 apply_filters( 'mc_inside_table_cell_header', '', $date_is, $params, array() )
 ```

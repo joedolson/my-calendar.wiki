@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1066](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1066)
+- [my-calendar-templates.php:1071](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1071)
 ```php
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```

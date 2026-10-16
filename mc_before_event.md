@@ -33,12 +33,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:584](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L584)
+- [my-calendar-output.php:587](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L587)
 ```php
 apply_filters( 'mc_before_event', $container, $event, $type, $time )
 ```
 
-- [my-calendar-output.php:1404](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1404)
+- [my-calendar-output.php:1407](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1407)
 ```php
 apply_filters( 'mc_before_event', '', $event, 'single', $time )
 ```

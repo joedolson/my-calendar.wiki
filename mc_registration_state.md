@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [templates/legacy-functions.php:245](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L245)
+- [templates/legacy-functions.php:246](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L246)
 ```php
 apply_filters( 'mc_registration_state', '', $event )
 ```

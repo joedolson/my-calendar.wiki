@@ -8,12 +8,14 @@ add_action(
    'mc_create_tags',
     function(
         object $object,
-        string $context
+        string $context,
+        string $type,
+        string $process_date
     ) {
         // Your code here.
     },
     10,
-    2
+    4
 );
 ```
 
@@ -21,12 +23,14 @@ add_action(
 
 - *`object`* `$object` Event object.
 - *`string`* `$context` Current execution context.
+- *`string`* `$type` Current view type.
+- *`string`* `$process_date` Date being processed.
 
 ## Files
 
-- [my-calendar-templates.php:584](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L584)
+- [my-calendar-templates.php:588](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L588)
 ```php
-do_action( 'mc_create_tags', $event, $context )
+do_action( 'mc_create_tags', $event, $context, $type, $process_date )
 ```
 
 
