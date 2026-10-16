@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:687](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L687)
+- [my-calendar-templates.php:688](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L688)
 ```php
 apply_filters( 'mc_daterange_begin_format', $date_format, 'template_begin' )
 ```

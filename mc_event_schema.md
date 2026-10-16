@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:2000](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2000)
+- [my-calendar-templates.php:2001](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2001)
 ```php
 apply_filters( 'mc_event_schema', $schema, $e, $event )
 ```

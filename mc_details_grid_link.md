@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mc_details_grid_link', $more, $event )
 ```
 
-- [my-calendar-templates.php:2349](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2349)
+- [my-calendar-templates.php:2350](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2350)
 ```php
 apply_filters( 'mc_details_grid_link', $more, $event )
 ```

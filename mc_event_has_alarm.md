@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/ical.php:97](https://github.com/joedolson/my-calendar/blob/master/includes/ical.php#L97)
+- [includes/ical.php:104](https://github.com/joedolson/my-calendar/blob/master/includes/ical.php#L104)
 ```php
 apply_filters( 'mc_event_has_alarm', array(), $event->event_id, $tags['post'] )
 ```
