@@ -30,7 +30,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-gamajo-template-loader.php:203](https://github.com/joedolson/my-calendar/blob/master/includes/class-gamajo-template-loader.php#L203)
+- [includes/class-gamajo-template-loader.php:207](https://github.com/joedolson/my-calendar/blob/master/includes/class-gamajo-template-loader.php#L207)
 ```php
 apply_filters( $this->filter_prefix . '_get_template_part', $templates, $slug, $name )
 ```

@@ -19,7 +19,7 @@ add_action(
 
 ## Files
 
-- [includes/class-gamajo-template-loader.php:112](https://github.com/joedolson/my-calendar/blob/master/includes/class-gamajo-template-loader.php#L112)
+- [includes/class-gamajo-template-loader.php:116](https://github.com/joedolson/my-calendar/blob/master/includes/class-gamajo-template-loader.php#L116)
 ```php
 do_action( 'get_template_part_' . $slug, $slug, $name )
 ```
