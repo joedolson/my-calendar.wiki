@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:2116](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2116)
+- [my-calendar-event-editor.php:2117](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2117)
 ```php
 apply_filters( 'mc_convert_locations_select_to_autocomplete', 90 )
 ```
