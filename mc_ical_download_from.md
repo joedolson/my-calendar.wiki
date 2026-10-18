@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-api.php:317](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L317)
+- [my-calendar-api.php:320](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L320)
 ```php
 apply_filters( 'mc_ical_download_from', $from, $p )
 ```
