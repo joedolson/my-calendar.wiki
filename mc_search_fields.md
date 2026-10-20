@@ -23,14 +23,14 @@ add_filter(
 
 ## Files
 
-- [my-calendar-limits.php:48](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L48)
-```php
-apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
-```
-
 - [my-calendar-locations.php:1467](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1467)
 ```php
 apply_filters( 'mc_search_fields', 'location_label' )
+```
+
+- [my-calendar-limits.php:48](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L48)
+```php
+apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
 ```
 
 - [my-calendar-location-manager.php:289](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L289)
