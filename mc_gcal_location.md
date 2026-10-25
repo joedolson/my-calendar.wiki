@@ -31,7 +31,7 @@ add_filter(
 
 - [my-calendar-templates.php:349](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L349)
 ```php
-apply_filters( 'mc_gcal_location', '&location=' . urlencode( trim( $location ) ), $location )
+apply_filters( 'mc_gcal_location', '&location=' . rawurlencode( trim( $location ) ), $location )
 ```
 
 
