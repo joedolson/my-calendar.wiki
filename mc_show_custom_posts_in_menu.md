@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/post-types.php:99](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L99)
+- [includes/post-types.php:118](https://github.com/joedolson/my-calendar/blob/master/includes/post-types.php#L118)
 ```php
 apply_filters( 'mc_show_custom_posts_in_menu', false )
 ```
