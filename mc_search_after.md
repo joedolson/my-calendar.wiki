@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-search.php:181](https://github.com/joedolson/my-calendar/blob/master/my-calendar-search.php#L181)
+- [my-calendar-search.php:182](https://github.com/joedolson/my-calendar/blob/master/my-calendar-search.php#L182)
 ```php
 apply_filters( 'mc_search_after', '</ol>', $term )
 ```
