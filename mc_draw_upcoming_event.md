@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:194](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L194)
+- [my-calendar-widgets.php:192](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L192)
 ```php
 apply_filters( 'mc_draw_upcoming_event', $item, $details, $args['template'], $args )
 ```

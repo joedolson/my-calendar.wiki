@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:445](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L445)
+- [my-calendar-widgets.php:441](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L441)
 ```php
 apply_filters( 'mc_include_today_in_total', 'yes' )
 ```

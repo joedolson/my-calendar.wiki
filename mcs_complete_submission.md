@@ -28,7 +28,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-event-manager.php:101](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L101)
+- [my-calendar-event-manager.php:100](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L100)
 ```php
 do_action( 'mcs_complete_submission', $name, $email, $id, 'edit' )
 ```

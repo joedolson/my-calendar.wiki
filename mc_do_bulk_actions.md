@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-event-manager.php:114](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L114)
+- [my-calendar-event-manager.php:113](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L113)
 ```php
 do_action( 'mc_do_bulk_actions', $action, $ids )
 ```

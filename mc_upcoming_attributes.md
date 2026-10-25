@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:148](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L148)
+- [my-calendar-widgets.php:147](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L147)
 ```php
 apply_filters( 'mc_upcoming_attributes', $query, $args )
 ```

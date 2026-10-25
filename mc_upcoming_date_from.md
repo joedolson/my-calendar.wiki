@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:113](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L113)
+- [my-calendar-widgets.php:112](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L112)
 ```php
 apply_filters( 'mc_upcoming_date_from', $args['from'], $args )
 ```

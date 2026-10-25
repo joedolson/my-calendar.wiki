@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:254](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L254)
+- [my-calendar-widgets.php:250](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L250)
 ```php
 apply_filters( 'mc_upcoming_events_header', $header )
 ```
