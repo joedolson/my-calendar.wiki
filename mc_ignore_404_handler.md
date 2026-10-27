@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar.php:243](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L243)
+- [my-calendar.php:242](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L242)
 ```php
 apply_filters( 'mc_ignore_404_handler', false )
 ```

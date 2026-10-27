@@ -31,7 +31,7 @@ add_filter(
 
 - [my-calendar-locations.php:61](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L61)
 ```php
-apply_filters( 'mc_update_location_post', $post_id, $_POST, $data, $location_id )
+apply_filters( 'mc_update_location_post', $post_id, $post, $data, $location_id )
 ```
 
 

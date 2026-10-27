@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/general-utilities.php:460](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L460)
+- [includes/general-utilities.php:432](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L432)
 ```php
 apply_filters( 'mc_get_users', false, $group, $blog_id )
 ```

@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:437](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L437)
+- [my-calendar-locations.php:434](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L434)
 ```php
 apply_filters( 'mc_modify_location', $where, $update, $_POST )
 ```

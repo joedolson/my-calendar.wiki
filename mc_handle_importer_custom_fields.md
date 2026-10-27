@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-migrate.php:43](https://github.com/joedolson/my-calendar/blob/master/my-calendar-migrate.php#L43)
+- [my-calendar-migrate.php:40](https://github.com/joedolson/my-calendar/blob/master/my-calendar-migrate.php#L40)
 ```php
 do_action( 'mc_handle_importer_custom_fields', $source )
 ```

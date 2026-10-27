@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar.php:359](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L359)
+- [my-calendar.php:358](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L358)
 ```php
 apply_filters( 'mc_custom_admin_panels', $add )
 ```

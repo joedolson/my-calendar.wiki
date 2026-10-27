@@ -1,5 +1,5 @@
 
-Execute a custom debug action during an mc_debug call. Runs if MC_DEBUG_METHOD is not 'email'.
+Execute a custom debug action during an mc_debug call.
 
 ## Auto-generated Example
 
@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [includes/general-utilities.php:393](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L393)
+- [includes/deprecated.php:219](https://github.com/joedolson/my-calendar/blob/master/includes/deprecated.php#L219)
 ```php
 do_action( 'mc_debug', $subject, $body )
 ```
