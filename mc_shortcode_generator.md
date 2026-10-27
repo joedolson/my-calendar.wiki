@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-generator.php:40](https://github.com/joedolson/my-calendar/blob/master/my-calendar-generator.php#L40)
+- [my-calendar-generator.php:37](https://github.com/joedolson/my-calendar/blob/master/my-calendar-generator.php#L37)
 ```php
 apply_filters( 'mc_shortcode_generator', '', $_POST )
 ```
