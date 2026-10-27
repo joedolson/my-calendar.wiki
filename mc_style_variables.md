@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:262](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L262)
+- [my-calendar-core.php:264](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L264)
 ```php
 apply_filters( 'mc_style_variables', $styles )
 ```

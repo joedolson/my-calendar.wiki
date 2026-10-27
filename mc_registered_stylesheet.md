@@ -23,17 +23,17 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:287](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L287)
+- [my-calendar-core.php:289](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L289)
 ```php
 apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'css_file' ), 'url' ) )
 ```
 
-- [my-calendar-core.php:791](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L791)
+- [my-calendar-core.php:793](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L793)
 ```php
 apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'css_file' ), 'url' ) )
 ```
 
-- [my-calendar-core.php:917](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L917)
+- [my-calendar-core.php:919](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L919)
 ```php
 apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'css_file' ), 'url' ) )
 ```
