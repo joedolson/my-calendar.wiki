@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:2117](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2117)
+- [my-calendar-core.php:1986](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1986)
 ```php
 apply_filters( 'mc_convert_locations_select_to_autocomplete', 90 )
 ```
 
-- [my-calendar-core.php:1986](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1986)
+- [my-calendar-event-editor.php:2117](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2117)
 ```php
 apply_filters( 'mc_convert_locations_select_to_autocomplete', 90 )
 ```
