@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1422](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1422)
+- [my-calendar-output.php:1425](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1425)
 ```php
 apply_filters( 'mc_single_event_shortcode', $shortcode )
 ```
