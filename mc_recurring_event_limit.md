@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1503](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1503)
+- [my-calendar-output.php:1512](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1512)
 ```php
 apply_filters( 'mc_recurring_event_limit', 50 )
 ```
