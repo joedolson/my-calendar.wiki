@@ -29,7 +29,7 @@ add_filter(
 
 - [my-calendar-locations.php:434](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L434)
 ```php
-apply_filters( 'mc_modify_location', $where, $update, $_POST )
+apply_filters( 'mc_modify_location', $where, $update, $post )
 ```
 
 
