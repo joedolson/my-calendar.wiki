@@ -35,7 +35,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:555](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L555)
+- [my-calendar-templates.php:554](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L554)
 ```php
 apply_filters( 'mc_hcard', $hcard, $event, $address, $map, $source )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:349](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L349)
+- [my-calendar-templates.php:347](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L347)
 ```php
 apply_filters( 'mc_gcal_location', '&location=' . rawurlencode( trim( $location ) ), $location )
 ```

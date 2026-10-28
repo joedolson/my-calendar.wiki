@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1449](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1449)
+- [my-calendar-templates.php:1444](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1444)
 ```php
 apply_filters( 'mc_map_icon', '//maps.google.com/mapfiles/marker_green.png', $location, 'location' )
 ```

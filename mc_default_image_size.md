@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1853](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1853)
+- [my-calendar-templates.php:1848](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1848)
 ```php
 apply_filters( 'mc_default_image_size', 'thumbnail' )
 ```

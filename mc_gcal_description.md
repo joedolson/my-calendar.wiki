@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:361](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L361)
+- [my-calendar-templates.php:359](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L359)
 ```php
 apply_filters( 'mc_gcal_description', '&details=' . rawurlencode( wp_unslash( trim( $description ) ) ), $description )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1312](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1312)
+- [my-calendar-templates.php:1308](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1308)
 ```php
 apply_filters( 'mc_event_expired_link', '', $event )
 ```

@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:182](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L182)
+- [my-calendar-templates.php:180](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L180)
 ```php
 apply_filters( 'mc_preset_template', $template, $type )
 ```

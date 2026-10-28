@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1683](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1683)
+- [my-calendar-templates.php:1675](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1675)
 ```php
 apply_filters( 'mc_excerpt_length', 55 )
 ```
