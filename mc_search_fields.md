@@ -1,5 +1,5 @@
 
-Customize admin search MATCH columns when db is MyISAM.
+Filter the fields used to handle MATCH queries in location searches on MyISAM dbs.
 
 ## Auto-generated Example
 
@@ -15,7 +15,7 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$fields` Comma-separated list of column names.
+- *`string`* `$fields` Table columns in locations table.
 
 ## Returns
 
@@ -23,9 +23,9 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:1462](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1462)
+- [my-calendar-location-manager.php:289](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L289)
 ```php
-apply_filters( 'mc_search_fields', 'location_label' )
+apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,location_region,location_country,location_street,location_street2,location_phone' )
 ```
 
 - [my-calendar-limits.php:48](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L48)
@@ -33,9 +33,9 @@ apply_filters( 'mc_search_fields', 'location_label' )
 apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
 ```
 
-- [my-calendar-location-manager.php:289](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L289)
+- [my-calendar-locations.php:1461](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1461)
 ```php
-apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,location_region,location_country,location_street,location_street2,location_phone' )
+apply_filters( 'mc_search_fields', 'location_label' )
 ```
 
 

@@ -78,6 +78,7 @@
 
 - [`mc_custom_template`](mc_custom_template) Filter My Calendar view output. Returning any content will shortcircuit drawing event output.
 - [`mc_default_output_order`](mc_default_output_order) Filter the order in which event template display elements are appended.
+- [`mc_draw_upcoming_event`](mc_draw_upcoming_event) Draw a custom template for upcoming events. Returning any non-empty string short circuits other template settings.
 - [`mc_event_content`](mc_event_content) Filter details output.
 - [`mc_event_detail_`](mc_event_detail_) Filter individual display output items. Variable filter name based on `array( 'close', 'inner_title', 'list_title', 'time_html', 'img', 'description', 'short', 'location', 'access', 'link', 'status', 'tickets', 'author', 'host', 'sharing', 'return' );`
 - [`mc_event_upcoming`](mc_event_upcoming) Filter upcoming events list item output.
@@ -118,6 +119,7 @@
 - [`mc_add_events_url`](mc_add_events_url) Filter URL displayed for 'Add Event' link in adminbar. Return empty value to disable.
 - [`mc_adminbar_uri`](mc_adminbar_uri) Filter URL displayed for 'My Calendar' link in adminbar.
 - [`mc_ajax_js`](mc_ajax_js) Filter to replace scripts used on front-end for AJAX behavior. Default empty string.
+- [`mc_convert_locations_select_to_autocomplete`](mc_convert_locations_select_to_autocomplete) Filter the number of locations required to trigger a switch between a select input and an autocomplete.
 - [`mc_custom_dirs`](mc_custom_dirs) Filter My Calendar's array of directories to check for custom files. Use to define where your custom templates and styles will be found.
 - [`mc_custom_spam_status`](mc_custom_spam_status) Test spam status before Akismet runs. Returns immediately and shortcircuits tests.
 - [`mc_customize_email_headers`](mc_customize_email_headers) Filter event notification email headers.
@@ -153,7 +155,6 @@
 - [`mc_before_save_insert`](mc_before_save_insert) Filter updated event data prior to saving.
 - [`mc_before_save_update`](mc_before_save_update) Filter updated event data prior to saving.
 - [`mc_cached_pages_to_refresh`](mc_cached_pages_to_refresh) Filter URLS that should be refreshed in caches.
-- [`mc_convert_locations_select_to_autocomplete`](mc_convert_locations_select_to_autocomplete) Filter the number of locations required to trigger a switch between a select input and an autocomplete.
 - [`mc_custom_content_editor`](mc_custom_content_editor) Filter the editor to use a custom content editor field.
 - [`mc_datepicker_html`](mc_datepicker_html) Filter the My Calendar datepicker output.
 - [`mc_datetime_inputs`](mc_datetime_inputs) Filter My Calendar default date/time inputs.
@@ -181,7 +182,6 @@
 - [`mc_show_block`](mc_show_block) Filter the content of an editing block.
 - [`mc_time_max`](mc_time_max) Set the latest time an event can be scheduled for.
 - [`mc_time_min`](mc_time_min) Set the earliest time an event can be scheduled for.
-- [`mc_transition_event`](mc_transition_event) Execute an action when an event changes status.
 - [`mc_twitter_text`](mc_twitter_text)
 - [`mc_update_event_post`](mc_update_event_post) Execute action when an event's post is updated.
 - [`mcs_check_conflicts`](mcs_check_conflicts) Filter the results of a check for time/location conflicts.
@@ -247,6 +247,7 @@
 - [`mc_location_manager_cells`](mc_location_manager_cells) Add custom column table cells to Location Manager.
 - [`mc_location_manager_headers`](mc_location_manager_headers) Add custom column table headers to Location Manager.
 - [`mc_mass_delete_locations`](mc_mass_delete_locations) Run when multiple locations are deleted.
+- [`mc_search_fields`](mc_search_fields) Filter the fields used to handle MATCH queries in location searches on MyISAM dbs.
 
 ## my-calendar-locations.php
 
@@ -265,7 +266,6 @@
 - [`mc_modify_location`](mc_modify_location) Executed an action when a location is modified.
 - [`mc_order_location_fields`](mc_order_location_fields) Filter available custom fields & set display order.
 - [`mc_save_location`](mc_save_location) Execute an action when a location is saved.
-- [`mc_search_fields`](mc_search_fields) Customize admin search MATCH columns when db is MyISAM.
 - [`mc_update_location_post`](mc_update_location_post) Executed an action when a location post is updated.
 
 ## my-calendar-migrate.php
@@ -432,7 +432,6 @@
 ## my-calendar-widgets.php
 
 - [`mc_draw_todays_event`](mc_draw_todays_event) Draw a custom template for today's events. Returning any non-empty string short circuits other template settings.
-- [`mc_draw_upcoming_event`](mc_draw_upcoming_event) Draw a custom template for upcoming events. Returning any non-empty string short circuits other template settings.
 - [`mc_event_today`](mc_event_today) Filter the array of events listed in today's events lists.
 - [`mc_include_today_in_total`](mc_include_today_in_total) Should today's events be counted towards total number of upcoming events. Default `yes`. Any value other than 'no' will be interpreted as 'yes'.
 - [`mc_today_attributes`](mc_today_attributes) Modify the arguments used to generate today's events.
@@ -468,6 +467,7 @@
 - [`mc_location_exclude_from_search`](mc_location_exclude_from_search) Should location posts be excluded from search? Default true.
 - [`mc_location_post_type_args`](mc_location_post_type_args) Filter post type arguments for My Calendar locations (mc-locations).
 - [`mc_show_custom_posts_in_menu`](mc_show_custom_posts_in_menu) Should My Calendar post types be shown in admin menus. Default false.
+- [`mc_transition_event`](mc_transition_event) Execute an action when an event changes status.
 
 ## screen-options.php
 
