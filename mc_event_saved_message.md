@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:950](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L950)
+- [my-calendar-event-editor.php:936](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L936)
 ```php
 apply_filters( 'mc_event_saved_message', $saved_response )
 ```

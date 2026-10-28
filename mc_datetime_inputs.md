@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1896](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1896)
+- [my-calendar-event-editor.php:1882](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1882)
 ```php
 apply_filters( 'mc_datetime_inputs', '', $has_data, $data, 'admin' )
 ```
