@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/urls.php:82](https://github.com/joedolson/my-calendar/blob/master/includes/urls.php#L82)
+- [includes/urls.php:79](https://github.com/joedolson/my-calendar/blob/master/includes/urls.php#L79)
 ```php
 apply_filters( 'mc_use_embed_targets', false, $url )
 ```
