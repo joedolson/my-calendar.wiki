@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-manager.php:1183](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L1183)
+- [my-calendar-event-manager.php:1177](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L1177)
 ```php
 apply_filters( 'mc_user_permissions', $permissions, $category, $user )
 ```
