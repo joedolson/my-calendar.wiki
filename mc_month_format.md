@@ -35,12 +35,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:613](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L613)
+- [my-calendar-navigation.php:612](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L612)
 ```php
 apply_filters( 'mc_month_format', 'F', $date, $format, $time, $month )
 ```
 
-- [my-calendar-navigation.php:725](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L725)
+- [my-calendar-navigation.php:724](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L724)
 ```php
 apply_filters( 'mc_month_format', 'F', $date, $format, $time, $month )
 ```
