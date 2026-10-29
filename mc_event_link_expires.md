@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/general-utilities.php:176](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L176)
+- [includes/general-utilities.php:177](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L177)
 ```php
 apply_filters( 'mc_event_link_expires', $return )
 ```

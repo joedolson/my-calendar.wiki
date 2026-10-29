@@ -29,9 +29,9 @@ add_filter(
 
 ## Files
 
-- [my-calendar-api.php:357](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L357)
+- [my-calendar-api.php:358](https://github.com/joedolson/my-calendar/blob/master/my-calendar-api.php#L358)
 ```php
-apply_filters( 'mc_ical_attributes', $args, map_deep( $_GET, 'sanitize_text_field' ) )
+apply_filters( 'mc_ical_attributes', $args, $get )
 ```
 
 

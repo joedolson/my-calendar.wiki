@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [includes/general-utilities.php:392](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L392)
+- [includes/general-utilities.php:393](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L393)
 ```php
 apply_filters( 'mc_custom_user_select', '', $selected, $group, $return_type )
 ```

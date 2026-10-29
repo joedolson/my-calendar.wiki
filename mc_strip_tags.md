@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/general-utilities.php:134](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L134)
+- [includes/general-utilities.php:135](https://github.com/joedolson/my-calendar/blob/master/includes/general-utilities.php#L135)
 ```php
 apply_filters( 'mc_strip_tags', '<strong><em><i><b><span><br><a><time><img>' )
 ```
