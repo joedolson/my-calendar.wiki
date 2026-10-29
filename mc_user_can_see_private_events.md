@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/conditionals.php:307](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L307)
+- [includes/conditionals.php:309](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L309)
 ```php
 apply_filters( 'mc_user_can_see_private_events', is_user_logged_in(), $event )
 ```

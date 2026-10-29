@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar.php:456](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L456)
+- [my-calendar.php:449](https://github.com/joedolson/my-calendar/blob/master/my-calendar.php#L449)
 ```php
 apply_filters( 'mc_modify_default_cb', 'my_calendar_edit' )
 ```

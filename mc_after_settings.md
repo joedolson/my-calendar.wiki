@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-settings.php:2233](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L2233)
+- [my-calendar-settings.php:2235](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L2235)
 ```php
 apply_filters( 'mc_after_settings', '' )
 ```
