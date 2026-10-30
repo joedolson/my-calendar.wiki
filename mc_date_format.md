@@ -41,7 +41,7 @@ apply_filters( 'mc_date_format', mc_date_format(), 'date_span_begin' )
 apply_filters( 'mc_date_format', mc_date_format(), 'date_span_end' )
 ```
 
-- [my-calendar-output.php:2168](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2168)
+- [my-calendar-output.php:2171](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2171)
 ```php
 apply_filters( 'mc_date_format', $date_format, $params['format'], $params['time'] )
 ```
