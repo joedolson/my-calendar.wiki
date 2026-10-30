@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:2714](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2714)
+- [my-calendar-event-editor.php:2711](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2711)
 ```php
 apply_filters( 'mc_fields_required', $errors, $submit )
 ```
