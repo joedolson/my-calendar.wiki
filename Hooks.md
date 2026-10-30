@@ -420,7 +420,6 @@
 - [`mc_phone_format`](mc_phone_format) Format a phone number for display in template tags.
 - [`mc_post_thumbnail_atts`](mc_post_thumbnail_atts) Customize featured image attributes.
 - [`mc_preset_template`](mc_preset_template) Filter the HTML output of default list presets.
-- [`mc_recurring_template`](mc_recurring_template) HTML format for displaying recurring events on a single event view. Default `{date}, {time}`.
 - [`mc_related_template`](mc_related_template) HTML format for displaying related events on a single event view. Default `{date}, {time}`.
 - [`mc_return_uri`](mc_return_uri) Filter URL appended on single event view to return to calendar.
 - [`mc_subheading_level`](mc_subheading_level) Filter subheading levels inside event content.
