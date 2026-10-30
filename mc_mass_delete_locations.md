@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-location-manager.php:217](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L217)
+- [my-calendar-location-manager.php:211](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L211)
 ```php
 do_action( 'mc_mass_delete_locations', $deleted, $failed )
 ```
