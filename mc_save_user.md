@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-categories.php:1063](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1063)
+- [my-calendar-categories.php:1067](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1067)
 ```php
 do_action( 'mc_save_user', $edit_id, $_POST )
 ```

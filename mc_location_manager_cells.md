@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-location-manager.php:490](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L490)
+- [my-calendar-location-manager.php:491](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L491)
 ```php
 apply_filters( 'mc_location_manager_cells', '', $location )
 ```
