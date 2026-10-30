@@ -35,7 +35,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:3998](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3998)
+- [my-calendar-event-editor.php:3985](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3985)
 ```php
 apply_filters( 'mc_cached_pages_to_refresh', array( $mc_uri_id ), $action, $data, $event_id, $result )
 ```

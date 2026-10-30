@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/date-utilities.php:491](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L491)
+- [includes/date-utilities.php:489](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L489)
 ```php
 apply_filters( 'mc_private_event', $status, $event )
 ```

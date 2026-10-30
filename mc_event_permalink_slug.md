@@ -25,12 +25,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:103](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L103)
+- [my-calendar-event-editor.php:115](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L115)
 ```php
 apply_filters( 'mc_event_permalink_slug', $title, $data )
 ```
 
-- [my-calendar-event-editor.php:318](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L318)
+- [my-calendar-event-editor.php:322](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L322)
 ```php
 apply_filters( 'mc_event_permalink_slug', $title, $data )
 ```

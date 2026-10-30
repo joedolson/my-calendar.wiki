@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:3398](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3398)
+- [my-calendar-event-editor.php:3385](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3385)
 ```php
 apply_filters( 'mc_filter_event_controls', $controls, $mode, $event, $position = 'header' )
 ```

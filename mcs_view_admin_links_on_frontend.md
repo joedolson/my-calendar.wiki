@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1039](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1039)
+- [my-calendar-output.php:1033](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1033)
 ```php
 apply_filters( 'mcs_view_admin_links_on_frontend', 'manage_options', $event )
 ```

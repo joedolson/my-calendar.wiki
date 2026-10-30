@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [includes/date-utilities.php:615](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L615)
+- [includes/date-utilities.php:613](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L613)
 ```php
 apply_filters( 'mc_get_week_days', $return, $params )
 ```

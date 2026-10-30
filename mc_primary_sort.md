@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:233](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L233)
+- [my-calendar-events.php:234](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L234)
 ```php
 apply_filters( 'mc_primary_sort', 'occur_begin', 'my_calendar_get_events' )
 ```
 
-- [my-calendar-events.php:888](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L888)
+- [my-calendar-events.php:889](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L889)
 ```php
 apply_filters( 'mc_primary_sort', 'occur_begin', 'my_calendar_events_now' )
 ```

@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/date-utilities.php:790](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L790)
+- [includes/date-utilities.php:788](https://github.com/joedolson/my-calendar/blob/master/includes/date-utilities.php#L788)
 ```php
 apply_filters( 'mc_from_date', $dates['from'], $dates['to'], $params )
 ```

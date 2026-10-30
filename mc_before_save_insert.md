@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:696](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L696)
+- [my-calendar-event-editor.php:700](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L700)
 ```php
 apply_filters( 'mc_before_save_insert', $add )
 ```

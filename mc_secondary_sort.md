@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:244](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L244)
+- [my-calendar-events.php:245](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L245)
 ```php
 apply_filters( 'mc_secondary_sort', 'event_title ASC', 'my_calendar_get_events' )
 ```
 
-- [my-calendar-events.php:899](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L899)
+- [my-calendar-events.php:900](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L900)
 ```php
 apply_filters( 'mc_secondary_sort', 'event_title ASC', 'my_calendar_events_now' )
 ```

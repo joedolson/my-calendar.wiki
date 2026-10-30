@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:660](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L660)
+- [my-calendar-events.php:661](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L661)
 ```php
 apply_filters( 'mc_searched_events', $event_array, $args )
 ```

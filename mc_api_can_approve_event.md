@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:2508](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2508)
+- [my-calendar-event-editor.php:2497](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2497)
 ```php
 apply_filters( 'mc_api_can_approve_event', false, $event_author, $post )
 ```
