@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:1805](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1805)
+- [my-calendar-locations.php:1803](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1803)
 ```php
 apply_filters( 'mc_countries_filters', $countries )
 ```
