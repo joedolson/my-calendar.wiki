@@ -10,13 +10,13 @@ add_filter(
         string $output,
         bool $has_data,
         object $data,
-        string $context
+        string $context = null
     ) {
         // Your code here.
         return $output;
     },
     10,
-    4
+    3
 );
 ```
 
@@ -33,9 +33,9 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1868](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1868)
+- [my-calendar-event-editor.php:1871](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1871)
 ```php
-apply_filters( 'mc_datetime_inputs', '', $has_data, $data, 'admin' )
+apply_filters( 'mc_datetime_inputs', '', $has_data, $data )
 ```
 
 

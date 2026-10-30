@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1554](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1554)
+- [my-calendar-event-editor.php:1557](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1557)
 ```php
 apply_filters( 'mc_event_access_fields', '', $has_data, $data )
 ```

@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-group-manager.php:637](https://github.com/joedolson/my-calendar/blob/master/my-calendar-group-manager.php#L637)
+- [my-calendar-group-manager.php:638](https://github.com/joedolson/my-calendar/blob/master/my-calendar-group-manager.php#L638)
 ```php
 apply_filters( 'mc_groups_pre_checkdata', $post, $action )
 ```
