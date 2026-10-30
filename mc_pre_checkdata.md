@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:2320](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2320)
+- [my-calendar-event-editor.php:2318](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2318)
 ```php
 apply_filters( 'mc_pre_checkdata', $post, $action, $i )
 ```

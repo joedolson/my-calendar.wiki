@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-categories.php:1500](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1500)
+- [my-calendar-categories.php:1487](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1487)
 ```php
 apply_filters( 'mc_override_category_icon', false, $event_or_category )
 ```

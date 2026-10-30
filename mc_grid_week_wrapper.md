@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2277](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2277)
+- [my-calendar-output.php:2275](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2275)
 ```php
 apply_filters( 'mc_grid_week_wrapper', 'tr', $params['format'] )
 ```

@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1607](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1607)
+- [my-calendar-event-editor.php:1605](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1605)
 ```php
 apply_filters( 'mc_show_block', $return, $data, $field, $has_data )
 ```

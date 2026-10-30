@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:1697](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1697)
+- [my-calendar-output.php:1695](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1695)
 ```php
 apply_filters( 'mc_display_format', $format, $args )
 ```

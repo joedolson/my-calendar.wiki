@@ -40,7 +40,7 @@ add_filter(
 apply_filters( 'mc_after_event', '', $event, $type, $time, $process_date )
 ```
 
-- [my-calendar-output.php:1441](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1441)
+- [my-calendar-output.php:1439](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L1439)
 ```php
 apply_filters( 'mc_after_event', '', $event, 'single', $time, $date )
 ```

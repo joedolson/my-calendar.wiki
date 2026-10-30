@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2384](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2384)
+- [my-calendar-output.php:2382](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2382)
 ```php
 apply_filters( 'mc_hide_nextmonth', false )
 ```
