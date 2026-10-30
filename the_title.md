@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:2341](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L2341)
+- [my-calendar-core.php:2343](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L2343)
 ```php
 apply_filters( 'the_title', $event['title'], $event['post'] )
 ```
 
-- [my-calendar-core.php:2374](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L2374)
+- [my-calendar-core.php:2376](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L2376)
 ```php
 apply_filters( 'the_title', $event['title'], $event['post'] )
 ```
