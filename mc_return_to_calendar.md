@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-print.php:139](https://github.com/joedolson/my-calendar/blob/master/my-calendar-print.php#L139)
+- [my-calendar-print.php:94](https://github.com/joedolson/my-calendar/blob/master/my-calendar-print.php#L94)
 ```php
 apply_filters( 'mc_return_to_calendar', mc_build_url( $add, array( 'feed', 'cid', 'href', 'searched' ), $return_url ), $add )
 ```

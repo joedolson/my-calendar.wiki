@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-print.php:105](https://github.com/joedolson/my-calendar/blob/master/my-calendar-print.php#L105)
+- [templates/my-calendar-print.php:35](https://github.com/joedolson/my-calendar/blob/master/templates/my-calendar-print.php#L35)
 ```php
 do_action( 'mc_print_view_head', '' )
 ```

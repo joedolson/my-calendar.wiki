@@ -35,7 +35,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-print.php:66](https://github.com/joedolson/my-calendar/blob/master/my-calendar-print.php#L66)
+- [my-calendar-print.php:62](https://github.com/joedolson/my-calendar/blob/master/my-calendar-print.php#L62)
 ```php
 apply_filters( 'mc_print_return_url', $return_url, $category, $time, $ltype, $lvalue )
 ```
