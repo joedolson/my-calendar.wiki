@@ -36,7 +36,7 @@ add_filter(
 apply_filters( 'mc_filter_events', $arr_events, $args, 'my_calendar_get_events' )
 ```
 
-- [my-calendar-events.php:453](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L453)
+- [my-calendar-events.php:459](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L459)
 ```php
 apply_filters( 'mc_filter_events', $events, $args, 'mc_get_all_events' )
 ```
