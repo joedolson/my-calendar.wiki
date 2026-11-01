@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-navigation.php:1337](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1337)
+- [my-calendar-navigation.php:1367](https://github.com/joedolson/my-calendar/blob/master/my-calendar-navigation.php#L1367)
 ```php
 apply_filters( 'mc_format_toggle_html', $toggle, $format, $time )
 ```
