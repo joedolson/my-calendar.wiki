@@ -284,6 +284,7 @@
 - [`mc_header_navigation`](mc_header_navigation) Filter the order in which navigation elements are shown on the top of the calendar.
 - [`mc_jumpbox`](mc_jumpbox) Filter the HTML for the date jumpbox controls.
 - [`mc_jumpbox_future_years`](mc_jumpbox_future_years) How many years into the future should be shown in the navigation jumpbox. Default '5'.
+- [`mc_location_selector`](mc_location_selector) Filter the output HTML of the location selector.
 - [`mc_month_format`](mc_month_format) Filter the date format used for previous link if the previous link is in the same year.
 - [`mc_month_year_format`](mc_month_year_format) Filter the date format used for previous link if the prev link is in a different year.
 - [`mc_next_link`](mc_next_link) Filter HTML output for navigation 'next' link.
@@ -333,7 +334,6 @@
 - [`mc_list_title_title`](mc_list_title_title) Format a single title for display in single titles on list view.
 - [`mc_list_titles_separator`](mc_list_titles_separator) Filter separator used to separate a collection of event titles on the list view day while collapsed.
 - [`mc_location_list`](mc_location_list) Filter the output HTML of the location list.
-- [`mc_location_selector`](mc_location_selector) Filter the output HTML of the location selector.
 - [`mc_override_featured_image`](mc_override_featured_image) Fires when displaying an event image in the default template. Return false to show the template image rather than the theme's featured image.
 - [`mc_process_shortcodes`](mc_process_shortcodes) Disable shortcode parsing in content. Default 'true'.
 - [`mc_recurring_event_limit`](mc_recurring_event_limit) How many recurring events should there be before they are not shown? Default `50`.
