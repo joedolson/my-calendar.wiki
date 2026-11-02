@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:806](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L806)
+- [my-calendar-widgets.php:822](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L822)
 ```php
 apply_filters( 'mc_todays_events_before', "<li class='$classes'>", $classes, $args['category'] )
 ```
