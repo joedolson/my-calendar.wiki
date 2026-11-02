@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:848](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L848)
+- [my-calendar-widgets.php:862](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L862)
 ```php
 apply_filters( 'mc_todays_events_after', '</li>' )
 ```

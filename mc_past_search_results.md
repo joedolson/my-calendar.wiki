@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:588](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L588)
+- [my-calendar-events.php:589](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L589)
 ```php
 apply_filters( 'mc_past_search_results', 0 )
 ```
