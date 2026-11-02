@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:873](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L873)
+- [my-calendar-widgets.php:875](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L875)
 ```php
 apply_filters( 'mc_todays_events_footer', $footer )
 ```
