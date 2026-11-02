@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:876](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L876)
+- [my-calendar-widgets.php:919](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L919)
 ```php
 apply_filters( 'mc_draw_todays_event', '', $event_details, $args['template'], $args )
 ```
