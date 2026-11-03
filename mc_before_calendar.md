@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-output.php:2113](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2113)
+- [my-calendar-output.php:2114](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2114)
 ```php
 apply_filters( 'mc_before_calendar', '', $params )
 ```

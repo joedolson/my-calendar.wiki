@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-categories.php:1031](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1031)
+- [my-calendar-categories.php:1035](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1035)
 ```php
 apply_filters( 'mc_user_fields', '', $user_edit )
 ```

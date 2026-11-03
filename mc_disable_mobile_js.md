@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:756](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L756)
+- [my-calendar-core.php:760](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L760)
 ```php
 apply_filters( 'mc_disable_mobile_js', false )
 ```
