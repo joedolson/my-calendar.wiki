@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:446](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L446)
+- [my-calendar-core.php:447](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L447)
 ```php
 apply_filters( 'mc_ajax_js', '' )
 ```
