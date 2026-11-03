@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-categories.php:1555](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1555)
+- [my-calendar-categories.php:1558](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L1558)
 ```php
 apply_filters( 'mc_category_icon', $image, $event_or_category )
 ```
