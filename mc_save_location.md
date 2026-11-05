@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:352](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L352)
+- [my-calendar-locations.php:382](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L382)
 ```php
 apply_filters( 'mc_save_location', $insert_id, $add, $post )
 ```
