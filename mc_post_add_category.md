@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-categories.php:425](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L425)
+- [my-calendar-categories.php:428](https://github.com/joedolson/my-calendar/blob/master/my-calendar-categories.php#L428)
 ```php
 do_action( 'mc_post_add_category', $add, $cat_id, $category )
 ```
