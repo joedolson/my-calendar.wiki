@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-event-editor.php:1029](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1029)
+- [my-calendar-event-editor.php:1044](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1044)
 ```php
 do_action( 'mc_delete_event', $event_id, $post_id )
 ```

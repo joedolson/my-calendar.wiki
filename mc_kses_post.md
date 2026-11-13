@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/kses.php:205](https://github.com/joedolson/my-calendar/blob/master/includes/kses.php#L205)
+- [includes/kses.php:238](https://github.com/joedolson/my-calendar/blob/master/includes/kses.php#L238)
 ```php
 apply_filters( 'mc_kses_post', $tags )
 ```

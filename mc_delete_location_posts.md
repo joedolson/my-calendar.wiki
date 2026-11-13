@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-locations.php:186](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L186)
+- [my-calendar-locations.php:265](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L265)
 ```php
 do_action( 'mc_delete_location_posts', $location_id, $post )
 ```

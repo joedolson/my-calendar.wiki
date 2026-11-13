@@ -31,12 +31,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1550](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1550)
+- [my-calendar-templates.php:1551](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1551)
 ```php
 apply_filters( 'mc_date_format', mc_date_format(), 'date_span_begin' )
 ```
 
-- [my-calendar-templates.php:1561](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1561)
+- [my-calendar-templates.php:1562](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1562)
 ```php
 apply_filters( 'mc_date_format', mc_date_format(), 'date_span_end' )
 ```

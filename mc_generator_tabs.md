@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-generator.php:167](https://github.com/joedolson/my-calendar/blob/master/my-calendar-generator.php#L167)
+- [my-calendar-generator.php:169](https://github.com/joedolson/my-calendar/blob/master/my-calendar-generator.php#L169)
 ```php
 apply_filters( 'mc_generator_tabs', '' )
 ```

@@ -9,13 +9,14 @@ add_filter(
     function(
         int|false $results,
         array $add,
-        array $post
+        array $post,
+        bool $status
     ) {
         // Your code here.
         return $results;
     },
     10,
-    3
+    4
 );
 ```
 
@@ -24,6 +25,7 @@ add_filter(
 - *`int|false`* `$results` Result of database insertion. Row ID or false.
 - *`array`* `$add` Array of location parameters to add.
 - *`array`* `$post` POST array.
+- *`bool`* `$status` Whether the location should be published. Default true.
 
 ## Returns
 
@@ -31,9 +33,9 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:382](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L382)
+- [my-calendar-locations.php:463](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L463)
 ```php
-apply_filters( 'mc_save_location', $insert_id, $add, $post )
+apply_filters( 'mc_save_location', $insert_id, $add, $post, $status )
 ```
 
 

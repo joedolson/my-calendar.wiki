@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1390](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1390)
+- [my-calendar-core.php:1395](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1395)
 ```php
 apply_filters( 'mc_adminbar_uri', mc_get_uri() )
 ```

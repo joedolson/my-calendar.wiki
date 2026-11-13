@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1061](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1061)
+- [my-calendar-templates.php:1062](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1062)
 ```php
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```
 
-- [my-calendar-event-editor.php:3271](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3271)
+- [my-calendar-event-editor.php:3314](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3314)
 ```php
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```

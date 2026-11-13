@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-location-manager.php:279](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L279)
+- [my-calendar-location-manager.php:281](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L281)
 ```php
 apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,location_region,location_country,location_street,location_street2,location_phone' )
 ```
@@ -33,7 +33,7 @@ apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,
 apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
 ```
 
-- [my-calendar-locations.php:1494](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1494)
+- [my-calendar-locations.php:1600](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1600)
 ```php
 apply_filters( 'mc_search_fields', 'location_label' )
 ```

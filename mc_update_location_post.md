@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:61](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L61)
+- [my-calendar-locations.php:134](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L134)
 ```php
 apply_filters( 'mc_update_location_post', $post_id, $post, $data, $location_id )
 ```
