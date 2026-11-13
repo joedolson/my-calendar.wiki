@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:1410](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1410)
+- [my-calendar-locations.php:1411](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1411)
 ```php
 apply_filters( 'mc_order_location_fields', $fields, $context )
 ```

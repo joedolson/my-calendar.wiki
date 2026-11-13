@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-locations.php:945](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L945)
+- [my-calendar-locations.php:946](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L946)
 ```php
 apply_filters( 'mc_controlled_field', $return, $this_field, $controls )
 ```

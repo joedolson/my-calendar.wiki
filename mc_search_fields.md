@@ -33,7 +33,7 @@ apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,
 apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
 ```
 
-- [my-calendar-locations.php:1600](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1600)
+- [my-calendar-locations.php:1601](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1601)
 ```php
 apply_filters( 'mc_search_fields', 'location_label' )
 ```
