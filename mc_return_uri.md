@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:2466](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2466)
+- [my-calendar-templates.php:2469](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2469)
 ```php
 apply_filters( 'mc_return_uri', mc_get_uri( $event ), $event )
 ```

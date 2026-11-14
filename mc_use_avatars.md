@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:2063](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2063)
+- [my-calendar-templates.php:2066](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2066)
 ```php
 apply_filters( 'mc_use_avatars', true, $event )
 ```
