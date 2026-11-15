@@ -33,12 +33,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-widgets.php:192](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L192)
+- [my-calendar-widgets.php:193](https://github.com/joedolson/my-calendar/blob/master/my-calendar-widgets.php#L193)
 ```php
 apply_filters( 'mc_draw_upcoming_event', $item, $details, $args['template'], $args )
 ```
 
-- [templates/legacy-functions.php:431](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L431)
+- [templates/legacy-functions.php:432](https://github.com/joedolson/my-calendar/blob/master/templates/legacy-functions.php#L432)
 ```php
 apply_filters( 'mc_draw_upcoming_event', '', $details, $template, $type )
 ```

@@ -33,7 +33,7 @@ apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'cs
 apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'css_file' ), 'url' ) )
 ```
 
-- [my-calendar-core.php:933](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L933)
+- [my-calendar-core.php:931](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L931)
 ```php
 apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'css_file' ), 'url' ) )
 ```

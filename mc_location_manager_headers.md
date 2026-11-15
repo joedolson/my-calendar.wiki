@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-location-manager.php:368](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L368)
+- [my-calendar-location-manager.php:370](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L370)
 ```php
 apply_filters( 'mc_location_manager_headers', '' )
 ```

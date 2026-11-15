@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-location-manager.php:281](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L281)
+- [my-calendar-location-manager.php:283](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L283)
 ```php
 apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,location_region,location_country,location_street,location_street2,location_phone' )
 ```

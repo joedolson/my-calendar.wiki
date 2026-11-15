@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-group-manager.php:189](https://github.com/joedolson/my-calendar/blob/master/my-calendar-group-manager.php#L189)
+- [my-calendar-group-manager.php:195](https://github.com/joedolson/my-calendar/blob/master/my-calendar-group-manager.php#L195)
 ```php
 do_action( 'mc_save_grouped_events', $result, $event_id, $update )
 ```

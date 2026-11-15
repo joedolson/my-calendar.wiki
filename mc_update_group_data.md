@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-group-manager.php:169](https://github.com/joedolson/my-calendar/blob/master/my-calendar-group-manager.php#L169)
+- [my-calendar-group-manager.php:175](https://github.com/joedolson/my-calendar/blob/master/my-calendar-group-manager.php#L175)
 ```php
 apply_filters( 'mc_update_group_data', $update, $event_author, $action, $event_id )
 ```

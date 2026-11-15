@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-events.php:832](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L832)
+- [my-calendar-events.php:835](https://github.com/joedolson/my-calendar/blob/master/my-calendar-events.php#L835)
 ```php
 apply_filters( 'my_calendar_events_args', $args )
 ```

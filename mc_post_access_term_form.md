@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-access-terms.php:282](https://github.com/joedolson/my-calendar/blob/master/my-calendar-access-terms.php#L282)
+- [my-calendar-access-terms.php:284](https://github.com/joedolson/my-calendar/blob/master/my-calendar-access-terms.php#L284)
 ```php
 do_action( 'mc_post_access_term_form', $current, $view )
 ```

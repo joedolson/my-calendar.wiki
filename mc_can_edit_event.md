@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-manager.php:1270](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L1270)
+- [my-calendar-event-manager.php:1272](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-manager.php#L1272)
 ```php
 apply_filters( 'mc_can_edit_event', $return, $event_id )
 ```
