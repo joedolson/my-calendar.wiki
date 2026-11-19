@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:392](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L392)
+- [my-calendar-core.php:397](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L397)
 ```php
 apply_filters( 'mc_grid_js', '' )
 ```

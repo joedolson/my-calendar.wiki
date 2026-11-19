@@ -28,12 +28,12 @@ add_filter(
 apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'css_file' ), 'url' ) )
 ```
 
-- [my-calendar-core.php:802](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L802)
+- [my-calendar-core.php:807](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L807)
 ```php
 apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'css_file' ), 'url' ) )
 ```
 
-- [my-calendar-core.php:931](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L931)
+- [my-calendar-core.php:936](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L936)
 ```php
 apply_filters( 'mc_registered_stylesheet', mc_get_style_path( mc_get_option( 'css_file' ), 'url' ) )
 ```
