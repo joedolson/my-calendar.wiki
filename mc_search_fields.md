@@ -1,27 +1,32 @@
 
-Filter the fields used to handle MATCH queries in location searches on MyISAM dbs.
+Customize the MATCH fields for a MyISAM boolean search query.
 
 ## Auto-generated Example
 
 ```php
 add_filter(
    'mc_search_fields',
-    function( string $fields ) {
+    function( string $values ) {
         // Your code here.
-        return $fields;
+        return $values;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$fields` Table columns in locations table.
+- *`string`* `$values` Comma-separated list of columns.
 
 ## Returns
 
 `string` 
 
 ## Files
+
+- [my-calendar-locations.php:1601](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1601)
+```php
+apply_filters( 'mc_search_fields', 'location_label' )
+```
 
 - [my-calendar-location-manager.php:283](https://github.com/joedolson/my-calendar/blob/master/my-calendar-location-manager.php#L283)
 ```php
@@ -31,11 +36,6 @@ apply_filters( 'mc_search_fields', 'location_label,location_city,location_state,
 - [my-calendar-limits.php:48](https://github.com/joedolson/my-calendar/blob/master/my-calendar-limits.php#L48)
 ```php
 apply_filters( 'mc_search_fields', 'event_title,event_desc,event_short,event_registration' )
-```
-
-- [my-calendar-locations.php:1601](https://github.com/joedolson/my-calendar/blob/master/my-calendar-locations.php#L1601)
-```php
-apply_filters( 'mc_search_fields', 'location_label' )
 ```
 
 

@@ -11,7 +11,7 @@
 - [`_template_paths`](_template_paths) Allow ordered list of template paths to be amended.
 - [`get_template_part_{$slug}`](get_template_part_{$slug})
 
-## class-my-calendar-filters.php
+## class-my-calendar-today-widget.php
 
 - [`widget_title`](widget_title)
 
@@ -78,6 +78,7 @@
 
 - [`mc_custom_template`](mc_custom_template) Filter My Calendar view output. Returning any content will shortcircuit drawing event output.
 - [`mc_default_output_order`](mc_default_output_order) Filter the order in which event template display elements are appended.
+- [`mc_draw_upcoming_event`](mc_draw_upcoming_event) Draw a custom template for upcoming events. Returning any non-empty string short circuits other template settings.
 - [`mc_event_content`](mc_event_content) Filter details output.
 - [`mc_event_detail_`](mc_event_detail_) Filter individual display output items. Variable filter name based on `array( 'close', 'inner_title', 'list_title', 'time_html', 'img', 'description', 'short', 'location', 'access', 'link', 'status', 'tickets', 'author', 'host', 'sharing', 'return' );`
 - [`mc_event_upcoming`](mc_event_upcoming) Filter upcoming events list item output.
@@ -165,7 +166,6 @@
 - [`mc_event_details`](mc_event_details) Render custom fields in the admin.
 - [`mc_event_notices`](mc_event_notices) Filter notices. This is really handled and used as an action, but is still labeled a filter for backwards compatibility.
 - [`mc_event_permalink_slug`](mc_event_permalink_slug) Filter the permalink slug for My Calendar events. Return value will be run through `sanitize_title()`.
-- [`mc_event_registration`](mc_event_registration) Filter event registration fields.
 - [`mc_event_registration_form`](mc_event_registration_form) Filter event registration form for event input.
 - [`mc_event_saved_message`](mc_event_saved_message) Filter message returned to user after saving an event.
 - [`mc_fields_required`](mc_fields_required) Generate errors for required fields.
@@ -222,6 +222,7 @@
 
 ## my-calendar-group-manager.php
 
+- [`mc_event_registration`](mc_event_registration) Filter event registration fields.
 - [`mc_groups_pre_checkdata`](mc_groups_pre_checkdata) Filter posted event group data prior to running event data checks.
 - [`mc_save_grouped_events`](mc_save_grouped_events) Run action when a group of events are saved.
 - [`mc_update_group_data`](mc_update_group_data) Filter calendar update data before saving an individual event when managing groups.
@@ -246,7 +247,6 @@
 - [`mc_location_manager_cells`](mc_location_manager_cells) Add custom column table cells to Location Manager.
 - [`mc_location_manager_headers`](mc_location_manager_headers) Add custom column table headers to Location Manager.
 - [`mc_mass_delete_locations`](mc_mass_delete_locations) Run when multiple locations are deleted.
-- [`mc_search_fields`](mc_search_fields) Filter the fields used to handle MATCH queries in location searches on MyISAM dbs.
 
 ## my-calendar-locations.php
 
@@ -265,6 +265,7 @@
 - [`mc_modify_location`](mc_modify_location) Executed an action when a location is modified.
 - [`mc_order_location_fields`](mc_order_location_fields) Filter available custom fields & set display order.
 - [`mc_save_location`](mc_save_location) Execute an action when a location is saved.
+- [`mc_search_fields`](mc_search_fields) Customize the MATCH fields for a MyISAM boolean search query.
 - [`mc_update_location_post`](mc_update_location_post) Executed an action when a location post is updated.
 
 ## my-calendar-migrate.php
@@ -430,7 +431,6 @@
 ## my-calendar-widgets.php
 
 - [`mc_draw_todays_event`](mc_draw_todays_event) Draw a custom template for today's events. Returning any non-empty string short circuits other template settings.
-- [`mc_draw_upcoming_event`](mc_draw_upcoming_event) Draw a custom template for upcoming events. Returning any non-empty string short circuits other template settings.
 - [`mc_event_today`](mc_event_today) Filter the array of events listed in today's events lists.
 - [`mc_include_today_in_total`](mc_include_today_in_total) Should today's events be counted towards total number of upcoming events. Default `yes`. Any value other than 'no' will be interpreted as 'yes'.
 - [`mc_today_attributes`](mc_today_attributes) Modify the arguments used to generate today's events.

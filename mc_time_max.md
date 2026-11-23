@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:3043](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3043)
+- [my-calendar-event-editor.php:3046](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3046)
 ```php
 apply_filters( 'mc_time_max', '00:00' )
 ```
