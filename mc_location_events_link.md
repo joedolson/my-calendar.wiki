@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:497](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L497)
+- [my-calendar-templates.php:675](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L675)
 ```php
 apply_filters( 'mc_location_events_link', $events, $post, $event )
 ```

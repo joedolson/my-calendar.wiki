@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1618](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1618)
+- [my-calendar-core.php:1625](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1625)
 ```php
 apply_filters( 'mc_event_mail_bcc', mc_get_option( 'event_mail_bcc' ), $details )
 ```

@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1386](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1386)
+- [my-calendar-core.php:1393](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1393)
 ```php
 apply_filters( 'mc_add_events_url', admin_url( 'admin.php?page=my-calendar' ) )
 ```
 
-- [my-calendar-core.php:1461](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1461)
+- [my-calendar-core.php:1468](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1468)
 ```php
 apply_filters( 'mc_add_events_url', admin_url( 'admin.php?page=my-calendar' ) )
 ```

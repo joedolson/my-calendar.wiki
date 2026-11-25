@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:1056](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1056)
+- [my-calendar-core.php:1063](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L1063)
 ```php
 apply_filters( 'mc_get_current_url', $current_url )
 ```

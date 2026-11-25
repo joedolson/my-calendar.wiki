@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:774](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L774)
+- [my-calendar-templates.php:952](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L952)
 ```php
 apply_filters( 'mc_details_template', $e_template, $event )
 ```

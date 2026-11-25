@@ -39,14 +39,14 @@ apply_filters( 'widget_title', $widget_title, $instance, $args )
 apply_filters( 'widget_title', $title, $instance, $args )
 ```
 
-- [includes/widgets/class-my-calendar-mini-widget.php:55](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-mini-widget.php#L55)
-```php
-apply_filters( 'widget_title', $instance['my_calendar_mini_title'], $instance, $args )
-```
-
 - [includes/widgets/class-my-calendar-simple-search.php:54](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-simple-search.php#L54)
 ```php
 apply_filters( 'widget_title', $instance['title'], $instance, $args )
+```
+
+- [includes/widgets/class-my-calendar-mini-widget.php:55](https://github.com/joedolson/my-calendar/blob/master/includes/widgets/class-my-calendar-mini-widget.php#L55)
+```php
+apply_filters( 'widget_title', $instance['my_calendar_mini_title'], $instance, $args )
 ```
 
 

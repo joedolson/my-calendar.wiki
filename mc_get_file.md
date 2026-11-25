@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:155](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L155)
+- [my-calendar-core.php:162](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L162)
 ```php
 apply_filters( 'mc_get_file', $path, $file )
 ```

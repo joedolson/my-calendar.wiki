@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:83](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L83)
+- [my-calendar-core.php:90](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L90)
 ```php
 apply_filters( 'mc_custom_dirs', $dirs, $type )
 ```

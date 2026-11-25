@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-core.php:322](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L322)
+- [my-calendar-core.php:329](https://github.com/joedolson/my-calendar/blob/master/my-calendar-core.php#L329)
 ```php
 apply_filters( 'mc_display_css_on_archives', true, $wp_query )
 ```

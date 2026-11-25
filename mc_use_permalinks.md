@@ -19,16 +19,16 @@ add_filter(
 
 ## Returns
 
-`bool` Truthy value if permalinks are enabled.
+`string` 'true' value if permalinks are enabled.
 
 ## Files
 
-- [my-calendar-templates.php:1062](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1062)
+- [my-calendar-event-editor.php:3317](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3317)
 ```php
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```
 
-- [my-calendar-event-editor.php:3317](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L3317)
+- [my-calendar-templates.php:1240](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1240)
 ```php
 apply_filters( 'mc_use_permalinks', mc_get_option( 'use_permalinks' ) )
 ```

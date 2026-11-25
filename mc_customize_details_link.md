@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1103](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1103)
+- [my-calendar-templates.php:1281](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1281)
 ```php
 apply_filters( 'mc_customize_details_link', $permalink, $event )
 ```

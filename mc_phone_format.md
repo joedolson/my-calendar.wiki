@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:865](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L865)
+- [my-calendar-templates.php:1043](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1043)
 ```php
 apply_filters( 'mc_phone_format', wp_unslash( $location->location_phone ), 'phone' )
 ```
 
-- [my-calendar-templates.php:876](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L876)
+- [my-calendar-templates.php:1054](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1054)
 ```php
 apply_filters( 'mc_phone_format', wp_unslash( $location->location_phone2 ), 'phone2' )
 ```

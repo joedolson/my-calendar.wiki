@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-templates.php:977](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L977)
+- [my-calendar-templates.php:1155](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1155)
 ```php
 do_action( 'mc_tags_created', $event, $context )
 ```
