@@ -1,36 +1,36 @@
 
-Customize default image size for event output. Default is 'large' if it exists, 'medium' if not.
+Default image size used for event listings when 'large' image not available. Default 'thumbnail'.
 
 ## Auto-generated Example
 
 ```php
 add_filter(
    'mc_default_image_size',
-    function( string $default_size ) {
+    function( string $size ) {
         // Your code here.
-        return $default_size;
+        return $size;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$default_size` Image size designator.
+- *`string`* `$size` Default image size
 
 ## Returns
 
-`string` Image size description key.
+`string` 
 
 ## Files
-
-- [my-calendar-templates.php:2020](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2020)
-```php
-apply_filters( 'mc_default_image_size', 'thumbnail' )
-```
 
 - [my-calendar-output.php:756](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L756)
 ```php
 apply_filters( 'mc_default_image_size', $default_size )
+```
+
+- [my-calendar-templates.php:2020](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L2020)
+```php
+apply_filters( 'mc_default_image_size', 'thumbnail' )
 ```
 
 
