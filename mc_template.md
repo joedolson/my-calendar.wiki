@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:142](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L142)
+- [my-calendar-templates.php:144](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L144)
 ```php
 apply_filters( 'mc_template', $template, $data, $meta_type, $event )
 ```

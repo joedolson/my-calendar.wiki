@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1003](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1003)
+- [my-calendar-templates.php:1005](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1005)
 ```php
 apply_filters( 'mc_related_template', '{date}, {time}', $event )
 ```

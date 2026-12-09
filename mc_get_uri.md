@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1330](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1330)
+- [my-calendar-templates.php:1332](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1332)
 ```php
 apply_filters( 'mc_get_uri', $uri, $event, $args )
 ```

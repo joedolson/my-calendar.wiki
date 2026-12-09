@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-settings.php:924](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L924)
+- [my-calendar-settings.php:927](https://github.com/joedolson/my-calendar/blob/master/my-calendar-settings.php#L927)
 ```php
 apply_filters( 'mc_settings_section_links', '' )
 ```

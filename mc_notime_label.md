@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-templates.php:1187](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1187)
+- [my-calendar-templates.php:1189](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1189)
 ```php
 apply_filters( 'mc_notime_label', $notime, $event )
 ```
