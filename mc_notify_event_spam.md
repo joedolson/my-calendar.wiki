@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [my-calendar-event-editor.php:733](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L733)
+- [my-calendar-event-editor.php:732](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L732)
 ```php
 do_action( 'mc_notify_event_spam', $event )
 ```

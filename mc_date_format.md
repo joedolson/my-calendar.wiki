@@ -1,5 +1,5 @@
 
-End date format used in 'date', 'datespan', and 'multidate' template tags. Default from My Calendar settings.
+Filter date format in main calendar view.
 
 ## Auto-generated Example
 
@@ -7,12 +7,12 @@ End date format used in 'date', 'datespan', and 'multidate' template tags. Defau
 add_filter(
    'mc_date_format',
     function(
-        string $format,
+        string $date_format,
         string $format,
         string $time = null
     ) {
         // Your code here.
-        return $format;
+        return $date_format;
     },
     10,
     2
@@ -21,20 +21,15 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$format` Date Format in PHP date format.
+- *`string`* `$date_format` Date format in PHP date format structure.
 - *`string`* `$format` Current view format.
 - *`string`* `$time` Current view time frame.
 
 ## Returns
 
-`string` 
+`string` Date format.
 
 ## Files
-
-- [my-calendar-output.php:2172](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2172)
-```php
-apply_filters( 'mc_date_format', $date_format, $params['format'], $params['time'] )
-```
 
 - [my-calendar-templates.php:1731](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1731)
 ```php
@@ -44,6 +39,11 @@ apply_filters( 'mc_date_format', mc_date_format(), 'date_span_begin' )
 - [my-calendar-templates.php:1742](https://github.com/joedolson/my-calendar/blob/master/my-calendar-templates.php#L1742)
 ```php
 apply_filters( 'mc_date_format', mc_date_format(), 'date_span_end' )
+```
+
+- [my-calendar-output.php:2172](https://github.com/joedolson/my-calendar/blob/master/my-calendar-output.php#L2172)
+```php
+apply_filters( 'mc_date_format', $date_format, $params['format'], $params['time'] )
 ```
 
 

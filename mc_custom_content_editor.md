@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [my-calendar-event-editor.php:1341](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1341)
+- [my-calendar-event-editor.php:1340](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L1340)
 ```php
 apply_filters( 'mc_custom_content_editor', false, $value, $data )
 ```

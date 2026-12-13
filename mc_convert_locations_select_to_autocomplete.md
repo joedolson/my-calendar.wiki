@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'mc_convert_locations_select_to_autocomplete', 90 )
 ```
 
-- [my-calendar-event-editor.php:2108](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2108)
+- [my-calendar-event-editor.php:2107](https://github.com/joedolson/my-calendar/blob/master/my-calendar-event-editor.php#L2107)
 ```php
 apply_filters( 'mc_convert_locations_select_to_autocomplete', 90 )
 ```
