@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/conditionals.php:293](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L293)
+- [includes/conditionals.php:298](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L298)
 ```php
 apply_filters( 'mc_user_can_see_this_event', $can_see, $event )
 ```

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/conditionals.php:102](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L102)
+- [includes/conditionals.php:107](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L107)
 ```php
 apply_filters( 'mc_is_mobile', $mobile )
 ```

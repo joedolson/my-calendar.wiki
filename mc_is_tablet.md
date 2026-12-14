@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/conditionals.php:120](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L120)
+- [includes/conditionals.php:125](https://github.com/joedolson/my-calendar/blob/master/includes/conditionals.php#L125)
 ```php
 apply_filters( 'mc_is_tablet', false )
 ```
