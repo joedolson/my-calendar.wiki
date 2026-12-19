@@ -11,7 +11,7 @@
 - [`_template_paths`](_template_paths) Allow ordered list of template paths to be amended.
 - [`get_template_part_{$slug}`](get_template_part_{$slug})
 
-## class-my-calendar-today-widget.php
+## class-my-calendar-mini-widget.php
 
 - [`widget_title`](widget_title)
 
@@ -78,7 +78,6 @@
 
 - [`mc_custom_template`](mc_custom_template) Filter My Calendar view output. Returning any content will shortcircuit drawing event output.
 - [`mc_default_output_order`](mc_default_output_order) Filter the order in which event template display elements are appended.
-- [`mc_draw_upcoming_event`](mc_draw_upcoming_event) Draw a custom template for upcoming events. Returning any non-empty string short circuits other template settings.
 - [`mc_event_content`](mc_event_content) Filter details output.
 - [`mc_event_detail_`](mc_event_detail_) Filter individual display output items. Variable filter name based on `array( 'close', 'inner_title', 'list_title', 'time_html', 'img', 'description', 'short', 'location', 'access', 'link', 'status', 'tickets', 'author', 'host', 'sharing', 'return' );`
 - [`mc_event_upcoming`](mc_event_upcoming) Filter upcoming events list item output.
@@ -182,6 +181,7 @@
 - [`mc_show_block`](mc_show_block) Filter the content of an editing block.
 - [`mc_time_max`](mc_time_max) Set the latest time an event can be scheduled for.
 - [`mc_time_min`](mc_time_min) Set the earliest time an event can be scheduled for.
+- [`mc_transition_event`](mc_transition_event) Execute an action when an event changes status.
 - [`mc_twitter_text`](mc_twitter_text)
 - [`mc_update_event_post`](mc_update_event_post) Execute action when an event's post is updated.
 - [`mcs_check_conflicts`](mcs_check_conflicts) Filter the results of a check for time/location conflicts.
@@ -247,6 +247,7 @@
 - [`mc_location_manager_cells`](mc_location_manager_cells) Add custom column table cells to Location Manager.
 - [`mc_location_manager_headers`](mc_location_manager_headers) Add custom column table headers to Location Manager.
 - [`mc_mass_delete_locations`](mc_mass_delete_locations) Run when multiple locations are deleted.
+- [`mc_search_fields`](mc_search_fields) Customize the MATCH fields for a MyISAM boolean search query.
 
 ## my-calendar-locations.php
 
@@ -265,7 +266,6 @@
 - [`mc_modify_location`](mc_modify_location) Executed an action when a location is modified.
 - [`mc_order_location_fields`](mc_order_location_fields) Filter available custom fields & set display order.
 - [`mc_save_location`](mc_save_location) Execute an action when a location is saved.
-- [`mc_search_fields`](mc_search_fields) Customize the MATCH fields for a MyISAM boolean search query.
 - [`mc_update_location_post`](mc_update_location_post) Executed an action when a location post is updated.
 
 ## my-calendar-migrate.php
@@ -304,6 +304,8 @@
 - [`mc_before_event_no_details`](mc_before_event_no_details) Filter container before event details when view details panel is disabled.
 - [`mc_body_classes`](mc_body_classes) Filter classes used on the main My Calendar wrapper element.
 - [`mc_calendar_attributes`](mc_calendar_attributes) Filter calendar view attributes.
+- [`mc_date_format`](mc_date_format) End date format used in 'date', 'datespan', and 'multidate' template tags. Default from My Calendar settings.
+- [`mc_default_image_size`](mc_default_image_size) Default image size used for event listings when 'large' image not available. Default 'thumbnail'.
 - [`mc_disable_link`](mc_disable_link) Display details links globally from main calendar view.
 - [`mc_display_format`](mc_display_format) Filter the display format.
 - [`mc_event_classes`](mc_event_classes) Filter event classes.
@@ -335,6 +337,7 @@
 - [`mc_list_titles_separator`](mc_list_titles_separator) Filter separator used to separate a collection of event titles on the list view day while collapsed.
 - [`mc_location_list`](mc_location_list) Filter the output HTML of the location list.
 - [`mc_override_featured_image`](mc_override_featured_image) Fires when displaying an event image in the default template. Return false to show the template image rather than the theme's featured image.
+- [`mc_post_thumbnail_atts`](mc_post_thumbnail_atts) Attributes added to My Calendar event images. Default `array( 'class' => 'mc-image' )`. See `get_the_post_thumbnail()` docs at WordPress.org.
 - [`mc_process_shortcodes`](mc_process_shortcodes) Disable shortcode parsing in content. Default 'true'.
 - [`mc_recurring_event_limit`](mc_recurring_event_limit) How many recurring events should there be before they are not shown? Default `50`.
 - [`mc_recurring_events`](mc_recurring_events) For large lists of recurring events, recurring events are not shown by default.
@@ -386,11 +389,9 @@
 - [`mc_create_tags`](mc_create_tags) Execute action before tags are created.
 - [`mc_customize_details_link`](mc_customize_details_link) URL to an event's permalink page.
 - [`mc_date_badge`](mc_date_badge) Filter the date badge HTML.
-- [`mc_date_format`](mc_date_format) Filter date format in main calendar view.
 - [`mc_date_utc_format`](mc_date_utc_format) End date format used in 'date_end_utc'. Default from My Calendar settings.
 - [`mc_daterange_begin_format`](mc_daterange_begin_format) Start date format used in 'date' and 'daterange' template tags. Fallback value for `datespan`. Default from My Calendar settings.
 - [`mc_daterange_end_format`](mc_daterange_end_format) End date format used in 'enddate' and 'daterange' template tags. Default from My Calendar settings.
-- [`mc_default_image_size`](mc_default_image_size) Customize default image size for event output. Default is 'large' if it exists, 'medium' if not.
 - [`mc_details_grid_link`](mc_details_grid_link) Filter link to event details in grid.
 - [`mc_details_template`](mc_details_template) Filter template for the `{details}` output. Default: `Details about {title}`.
 - [`mc_event_expired`](mc_event_expired) Execute action once an event is over.
@@ -418,7 +419,6 @@
 - [`mc_map_width`](mc_map_width) Default map width. Default value `100%`.
 - [`mc_notime_label`](mc_notime_label) Label to use in place of time for an event with no fixed time.
 - [`mc_phone_format`](mc_phone_format) Format a phone number for display in template tags.
-- [`mc_post_thumbnail_atts`](mc_post_thumbnail_atts) Customize featured image attributes.
 - [`mc_preset_template`](mc_preset_template) Filter the HTML output of default list presets.
 - [`mc_related_template`](mc_related_template) HTML format for displaying related events on a single event view. Default `{date}, {time}`.
 - [`mc_return_uri`](mc_return_uri) Filter URL appended on single event view to return to calendar.
@@ -431,6 +431,7 @@
 ## my-calendar-widgets.php
 
 - [`mc_draw_todays_event`](mc_draw_todays_event) Draw a custom template for today's events. Returning any non-empty string short circuits other template settings.
+- [`mc_draw_upcoming_event`](mc_draw_upcoming_event) Draw a custom template for upcoming events. Returning any non-empty string short circuits other template settings.
 - [`mc_event_today`](mc_event_today) Filter the array of events listed in today's events lists.
 - [`mc_include_today_in_total`](mc_include_today_in_total) Should today's events be counted towards total number of upcoming events. Default `yes`. Any value other than 'no' will be interpreted as 'yes'.
 - [`mc_today_attributes`](mc_today_attributes) Modify the arguments used to generate today's events.
@@ -466,7 +467,6 @@
 - [`mc_location_exclude_from_search`](mc_location_exclude_from_search) Should location posts be excluded from search? Default true.
 - [`mc_location_post_type_args`](mc_location_post_type_args) Filter post type arguments for My Calendar locations (mc-locations).
 - [`mc_show_custom_posts_in_menu`](mc_show_custom_posts_in_menu) Should My Calendar post types be shown in admin menus. Default false.
-- [`mc_transition_event`](mc_transition_event) Execute an action when an event changes status.
 
 ## screen-options.php
 
